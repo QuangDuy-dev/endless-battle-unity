@@ -1,0 +1,727 @@
+fileFormatVersion: 2
+guid: 5632b67f828479a45be04fd1ea8ba0dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6176690740072924238
+    second: pfx_hit_spark_0
+  - first:
+      213: 8019575128873282228
+    second: pfx_hit_spark_1
+  - first:
+      213: 5677488717543278318
+    second: pfx_hit_spark_2
+  - first:
+      213: -8276802366441909138
+    second: pfx_hit_spark_3
+  - first:
+      213: 4935752805353287122
+    second: pfx_hit_spark_4
+  - first:
+      213: 5423919094111797537
+    second: pfx_hit_spark_5
+  - first:
+      213: 6913978917526574351
+    second: pfx_hit_spark_6
+  - first:
+      213: -8091314553930545585
+    second: pfx_hit_spark_7
+  - first:
+      213: -6617405279092865353
+    second: pfx_hit_spark_8
+  - first:
+      213: -5858735515858057121
+    second: pfx_hit_spark_9
+  - first:
+      213: -9171023862580304340
+    second: pfx_hit_spark_10
+  - first:
+      213: -3318920946881644649
+    second: pfx_hit_spark_11
+  - first:
+      213: -6651144549100271200
+    second: pfx_hit_spark_12
+  - first:
+      213: 8467250788868908426
+    second: pfx_hit_spark_13
+  - first:
+      213: -4331645386309491540
+    second: pfx_hit_spark_14
+  - first:
+      213: -3637600085640796957
+    second: pfx_hit_spark_15
+  - first:
+      213: -8168343130064588195
+    second: pfx_hit_spark_16
+  - first:
+      213: 371943646968710961
+    second: pfx_hit_spark_17
+  - first:
+      213: 973945249101761219
+    second: pfx_hit_spark_18
+  - first:
+      213: -6631009801847576487
+    second: pfx_hit_spark_19
+  - first:
+      213: -6309170400001303117
+    second: pfx_hit_spark_20
+  - first:
+      213: -8969483926654335831
+    second: pfx_hit_spark_21
+  - first:
+      213: -6300369929689164830
+    second: pfx_hit_spark_22
+  - first:
+      213: 8004274407267949583
+    second: pfx_hit_spark_23
+  - first:
+      213: 7357031588506001239
+    second: pfx_hit_spark_24
+  - first:
+      213: -8876887202046661165
+    second: pfx_hit_spark_25
+  - first:
+      213: -5602698056703362836
+    second: pfx_hit_spark_26
+  - first:
+      213: 6587368751974485892
+    second: pfx_hit_spark_27
+  - first:
+      213: -5122866653608924029
+    second: pfx_hit_spark_28
+  - first:
+      213: 6647050099225911347
+    second: pfx_hit_spark_29
+  - first:
+      213: 3418284914518323710
+    second: pfx_hit_spark_30
+  - first:
+      213: -405118366355632087
+    second: pfx_hit_spark_31
+  - first:
+      213: -9000838721548037014
+    second: pfx_hit_spark_32
+  - first:
+      213: -4069638444620747339
+    second: pfx_hit_spark_33
+  - first:
+      213: -3338461968237004097
+    second: pfx_hit_spark_34
+  - first:
+      213: -4127880962753377810
+    second: pfx_hit_spark_35
+  - first:
+      213: -6740633380392964772
+    second: pfx_hit_spark_36
+  - first:
+      213: -1134546894834099173
+    second: pfx_hit_spark_37
+  - first:
+      213: -8397436208436301912
+    second: pfx_hit_spark_38
+  - first:
+      213: 6538130546486116810
+    second: pfx_hit_spark_39
+  - first:
+      213: -5154761520518747434
+    second: pfx_hit_spark_40
+  - first:
+      213: 2665426651660636125
+    second: pfx_hit_spark_41
+  - first:
+      213: -2253672477339457624
+    second: pfx_hit_spark_42
+  - first:
+      213: 5566072088128213699
+    second: pfx_hit_spark_43
+  - first:
+      213: 4440004025497933430
+    second: pfx_hit_spark_44
+  - first:
+      213: -3254053972079616597
+    second: pfx_hit_spark_45
+  - first:
+      213: -1487929937354197256
+    second: pfx_hit_spark_46
+  - first:
+      213: 180907190923321809
+    second: pfx_hit_spark_47
+  - first:
+      213: -5661477559810353839
+    second: pfx_hit_spark_000
+  - first:
+      213: 3616728652397711601
+    second: pfx_hit_spark_001
+  - first:
+      213: -769040477386167827
+    second: pfx_hit_spark_002
+  - first:
+      213: -328352302025782550
+    second: pfx_hit_spark_003
+  - first:
+      213: -1854914634605507877
+    second: pfx_hit_spark_004
+  - first:
+      213: -6562790391843751149
+    second: pfx_hit_spark_005
+  - first:
+      213: -7075675176298695761
+    second: pfx_hit_spark_006
+  - first:
+      213: 9102289912909007697
+    second: pfx_hit_spark_007
+  - first:
+      213: -7377837923659076138
+    second: pfx_hit_spark_008
+  - first:
+      213: 2215440294018138980
+    second: pfx_hit_spark_009
+  - first:
+      213: 3336517531838864215
+    second: pfx_hit_spark_010
+  - first:
+      213: 822293542656934813
+    second: pfx_hit_spark_011
+  - first:
+      213: 137798024937666099
+    second: pfx_hit_spark_012
+  - first:
+      213: -287484537256329310
+    second: pfx_hit_spark_013
+  - first:
+      213: 6755968763880185480
+    second: pfx_hit_spark_014
+  - first:
+      213: -2282210025864186463
+    second: pfx_hit_spark_015
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pfx_hit_spark_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15598a7b7246e61b0800000000000000
+      internalID: -5661477559810353839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_001
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 240
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0942f0c83313230800000000000000
+      internalID: 3616728652397711601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 240
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de92087a2c1d355f0800000000000000
+      internalID: -769040477386167827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_003
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 240
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea429c2255717bf0800000000000000
+      internalID: -328352302025782550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda4aa3b7f40246e0800000000000000
+      internalID: -1854914634605507877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_005
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 160
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b7ec6e8e84ce4a0800000000000000
+      internalID: -6562790391843751149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_006
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 160
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3baaa6ae62ecd90800000000000000
+      internalID: -7075675176298695761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_007
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 160
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b00952374d15e70800000000000000
+      internalID: 9102289912909007697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd25e57f77ac9990800000000000000
+      internalID: -7377837923659076138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_009
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 80
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463c902a533debe10800000000000000
+      internalID: 2215440294018138980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_010
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 80
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b5e108401bd4e20800000000000000
+      internalID: 3336517531838864215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_011
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 80
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d930a2fce9f596b00800000000000000
+      internalID: 822293542656934813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336f827d29e89e100800000000000000
+      internalID: 137798024937666099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_013
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af3b662656a20cf0800000000000000
+      internalID: -287484537256329310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_014
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e96bccbc502cd50800000000000000
+      internalID: 6755968763880185480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_hit_spark_015
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 136
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5b789b216f350e0800000000000000
+      internalID: -2282210025864186463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pfx_hit_spark_0: -6176690740072924238
+      pfx_hit_spark_000: -5661477559810353839
+      pfx_hit_spark_001: 3616728652397711601
+      pfx_hit_spark_002: -769040477386167827
+      pfx_hit_spark_003: -328352302025782550
+      pfx_hit_spark_004: -1854914634605507877
+      pfx_hit_spark_005: -6562790391843751149
+      pfx_hit_spark_006: -7075675176298695761
+      pfx_hit_spark_007: 9102289912909007697
+      pfx_hit_spark_008: -7377837923659076138
+      pfx_hit_spark_009: 2215440294018138980
+      pfx_hit_spark_010: 3336517531838864215
+      pfx_hit_spark_011: 822293542656934813
+      pfx_hit_spark_012: 137798024937666099
+      pfx_hit_spark_013: -287484537256329310
+      pfx_hit_spark_014: 6755968763880185480
+      pfx_hit_spark_015: -2282210025864186463
+      pfx_hit_spark_1: 8019575128873282228
+      pfx_hit_spark_10: -9171023862580304340
+      pfx_hit_spark_11: -3318920946881644649
+      pfx_hit_spark_12: -6651144549100271200
+      pfx_hit_spark_13: 8467250788868908426
+      pfx_hit_spark_14: -4331645386309491540
+      pfx_hit_spark_15: -3637600085640796957
+      pfx_hit_spark_16: -8168343130064588195
+      pfx_hit_spark_17: 371943646968710961
+      pfx_hit_spark_18: 973945249101761219
+      pfx_hit_spark_19: -6631009801847576487
+      pfx_hit_spark_2: 5677488717543278318
+      pfx_hit_spark_20: -6309170400001303117
+      pfx_hit_spark_21: -8969483926654335831
+      pfx_hit_spark_22: -6300369929689164830
+      pfx_hit_spark_23: 8004274407267949583
+      pfx_hit_spark_24: 7357031588506001239
+      pfx_hit_spark_25: -8876887202046661165
+      pfx_hit_spark_26: -5602698056703362836
+      pfx_hit_spark_27: 6587368751974485892
+      pfx_hit_spark_28: -5122866653608924029
+      pfx_hit_spark_29: 6647050099225911347
+      pfx_hit_spark_3: -8276802366441909138
+      pfx_hit_spark_30: 3418284914518323710
+      pfx_hit_spark_31: -405118366355632087
+      pfx_hit_spark_32: -9000838721548037014
+      pfx_hit_spark_33: -4069638444620747339
+      pfx_hit_spark_34: -3338461968237004097
+      pfx_hit_spark_35: -4127880962753377810
+      pfx_hit_spark_36: -6740633380392964772
+      pfx_hit_spark_37: -1134546894834099173
+      pfx_hit_spark_38: -8397436208436301912
+      pfx_hit_spark_39: 6538130546486116810
+      pfx_hit_spark_4: 4935752805353287122
+      pfx_hit_spark_40: -5154761520518747434
+      pfx_hit_spark_41: 2665426651660636125
+      pfx_hit_spark_42: -2253672477339457624
+      pfx_hit_spark_43: 5566072088128213699
+      pfx_hit_spark_44: 4440004025497933430
+      pfx_hit_spark_45: -3254053972079616597
+      pfx_hit_spark_46: -1487929937354197256
+      pfx_hit_spark_47: 180907190923321809
+      pfx_hit_spark_5: 5423919094111797537
+      pfx_hit_spark_6: 6913978917526574351
+      pfx_hit_spark_7: -8091314553930545585
+      pfx_hit_spark_8: -6617405279092865353
+      pfx_hit_spark_9: -5858735515858057121
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

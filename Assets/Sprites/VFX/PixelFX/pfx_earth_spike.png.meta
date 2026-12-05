@@ -1,0 +1,4455 @@
+fileFormatVersion: 2
+guid: 991785a310b687c4abfbd34f939f90ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7981398658922135663
+    second: pfx_earth_spike_0
+  - first:
+      213: -2585696615425296926
+    second: pfx_earth_spike_1
+  - first:
+      213: 4341696456334500719
+    second: pfx_earth_spike_2
+  - first:
+      213: -6226823606243170721
+    second: pfx_earth_spike_3
+  - first:
+      213: -5219241009843167152
+    second: pfx_earth_spike_4
+  - first:
+      213: 2534171096916969696
+    second: pfx_earth_spike_5
+  - first:
+      213: 2739252365345795437
+    second: pfx_earth_spike_6
+  - first:
+      213: -9027187966274398490
+    second: pfx_earth_spike_7
+  - first:
+      213: -366388910634804029
+    second: pfx_earth_spike_8
+  - first:
+      213: 5631232438089083484
+    second: pfx_earth_spike_9
+  - first:
+      213: -2671172737692244922
+    second: pfx_earth_spike_10
+  - first:
+      213: 9126173822673864746
+    second: pfx_earth_spike_11
+  - first:
+      213: 9034614268616417104
+    second: pfx_earth_spike_12
+  - first:
+      213: -7238400925430502517
+    second: pfx_earth_spike_13
+  - first:
+      213: -3270598256643791530
+    second: pfx_earth_spike_14
+  - first:
+      213: 5310286226805891064
+    second: pfx_earth_spike_15
+  - first:
+      213: -7767613756148644721
+    second: pfx_earth_spike_16
+  - first:
+      213: -7138965307358415509
+    second: pfx_earth_spike_17
+  - first:
+      213: 1073895039703048403
+    second: pfx_earth_spike_18
+  - first:
+      213: 5650070037742863086
+    second: pfx_earth_spike_19
+  - first:
+      213: 4303150157040374128
+    second: pfx_earth_spike_20
+  - first:
+      213: 6589907494515370633
+    second: pfx_earth_spike_21
+  - first:
+      213: 7589250398836644666
+    second: pfx_earth_spike_22
+  - first:
+      213: 3451883068205182930
+    second: pfx_earth_spike_23
+  - first:
+      213: 2325769148377809134
+    second: pfx_earth_spike_24
+  - first:
+      213: 8995079148796923925
+    second: pfx_earth_spike_25
+  - first:
+      213: -2508717981235961217
+    second: pfx_earth_spike_26
+  - first:
+      213: 207003090250446541
+    second: pfx_earth_spike_27
+  - first:
+      213: -2125716222726137304
+    second: pfx_earth_spike_28
+  - first:
+      213: 7787703480058808962
+    second: pfx_earth_spike_29
+  - first:
+      213: -1407104823227222861
+    second: pfx_earth_spike_30
+  - first:
+      213: 6187847951871404201
+    second: pfx_earth_spike_31
+  - first:
+      213: 3077174799078229041
+    second: pfx_earth_spike_32
+  - first:
+      213: 3917974281259517876
+    second: pfx_earth_spike_33
+  - first:
+      213: 7520350784732210614
+    second: pfx_earth_spike_34
+  - first:
+      213: -5980462369297427894
+    second: pfx_earth_spike_35
+  - first:
+      213: -1897222478586835648
+    second: pfx_earth_spike_36
+  - first:
+      213: 7172886571551700247
+    second: pfx_earth_spike_37
+  - first:
+      213: -7989311021182879984
+    second: pfx_earth_spike_38
+  - first:
+      213: 403271326831475652
+    second: pfx_earth_spike_39
+  - first:
+      213: 8017058238502007791
+    second: pfx_earth_spike_40
+  - first:
+      213: 2849112370809483453
+    second: pfx_earth_spike_41
+  - first:
+      213: 6956819044205642447
+    second: pfx_earth_spike_42
+  - first:
+      213: 4966174452690619817
+    second: pfx_earth_spike_43
+  - first:
+      213: 1735246358790845053
+    second: pfx_earth_spike_44
+  - first:
+      213: -2300868411384110577
+    second: pfx_earth_spike_45
+  - first:
+      213: 1307272606858453468
+    second: pfx_earth_spike_46
+  - first:
+      213: -2295317424692655348
+    second: pfx_earth_spike_47
+  - first:
+      213: 8134669154522242744
+    second: pfx_earth_spike_48
+  - first:
+      213: 3503909408538632122
+    second: pfx_earth_spike_49
+  - first:
+      213: -1030130247454863105
+    second: pfx_earth_spike_50
+  - first:
+      213: 1483410744272431748
+    second: pfx_earth_spike_51
+  - first:
+      213: -6841829828029070213
+    second: pfx_earth_spike_52
+  - first:
+      213: -6130269333307805766
+    second: pfx_earth_spike_53
+  - first:
+      213: -5887454026646438535
+    second: pfx_earth_spike_54
+  - first:
+      213: 4739527855114656916
+    second: pfx_earth_spike_55
+  - first:
+      213: -3549373137028498177
+    second: pfx_earth_spike_56
+  - first:
+      213: 1911079694871219499
+    second: pfx_earth_spike_57
+  - first:
+      213: 6049799245232173306
+    second: pfx_earth_spike_58
+  - first:
+      213: -8480243338066896382
+    second: pfx_earth_spike_59
+  - first:
+      213: -1130582644812427182
+    second: pfx_earth_spike_60
+  - first:
+      213: 7225172083418999288
+    second: pfx_earth_spike_61
+  - first:
+      213: -7882982729889542313
+    second: pfx_earth_spike_62
+  - first:
+      213: 5638552222436984410
+    second: pfx_earth_spike_63
+  - first:
+      213: -3352545704772233438
+    second: pfx_earth_spike_64
+  - first:
+      213: -8965988760264220706
+    second: pfx_earth_spike_65
+  - first:
+      213: -8577320957447835384
+    second: pfx_earth_spike_66
+  - first:
+      213: -7433981052715727354
+    second: pfx_earth_spike_67
+  - first:
+      213: -3693540645957223399
+    second: pfx_earth_spike_68
+  - first:
+      213: -2680527632119676742
+    second: pfx_earth_spike_69
+  - first:
+      213: -8243791615591111649
+    second: pfx_earth_spike_70
+  - first:
+      213: -8754240790620716700
+    second: pfx_earth_spike_71
+  - first:
+      213: -6067970434857346761
+    second: pfx_earth_spike_72
+  - first:
+      213: 8728237428276452127
+    second: pfx_earth_spike_73
+  - first:
+      213: -5221328350464900050
+    second: pfx_earth_spike_74
+  - first:
+      213: 2439439963803021968
+    second: pfx_earth_spike_75
+  - first:
+      213: 4897002832592342907
+    second: pfx_earth_spike_76
+  - first:
+      213: 5439593286872549686
+    second: pfx_earth_spike_77
+  - first:
+      213: -3239652899095065808
+    second: pfx_earth_spike_78
+  - first:
+      213: -4157284750470387134
+    second: pfx_earth_spike_79
+  - first:
+      213: 1459471572433539080
+    second: pfx_earth_spike_80
+  - first:
+      213: -920180110526483623
+    second: pfx_earth_spike_81
+  - first:
+      213: -7105550758940071738
+    second: pfx_earth_spike_82
+  - first:
+      213: 522456224229733313
+    second: pfx_earth_spike_83
+  - first:
+      213: -5739530418935560875
+    second: pfx_earth_spike_84
+  - first:
+      213: -3072520985272362816
+    second: pfx_earth_spike_85
+  - first:
+      213: 7213730165460382150
+    second: pfx_earth_spike_86
+  - first:
+      213: -4259003450209503406
+    second: pfx_earth_spike_87
+  - first:
+      213: 787439474775286051
+    second: pfx_earth_spike_88
+  - first:
+      213: 1828302709650373566
+    second: pfx_earth_spike_89
+  - first:
+      213: 8158188766056594650
+    second: pfx_earth_spike_90
+  - first:
+      213: -8682337980011170007
+    second: pfx_earth_spike_91
+  - first:
+      213: -3008048858933204436
+    second: pfx_earth_spike_92
+  - first:
+      213: 3374892427517772100
+    second: pfx_earth_spike_93
+  - first:
+      213: 5821216009371204514
+    second: pfx_earth_spike_94
+  - first:
+      213: 5614832607783965778
+    second: pfx_earth_spike_95
+  - first:
+      213: -4336968389508209290
+    second: pfx_earth_spike_96
+  - first:
+      213: 5225938137808884390
+    second: pfx_earth_spike_97
+  - first:
+      213: -1337356350445332278
+    second: pfx_earth_spike_98
+  - first:
+      213: 5806582567356358282
+    second: pfx_earth_spike_99
+  - first:
+      213: 6388187298489695572
+    second: pfx_earth_spike_100
+  - first:
+      213: 4886933262580297427
+    second: pfx_earth_spike_101
+  - first:
+      213: 7612508216075467796
+    second: pfx_earth_spike_102
+  - first:
+      213: -5540083486655689831
+    second: pfx_earth_spike_103
+  - first:
+      213: -8293203605765528883
+    second: pfx_earth_spike_104
+  - first:
+      213: 8218243061239818356
+    second: pfx_earth_spike_105
+  - first:
+      213: 5899032545484274172
+    second: pfx_earth_spike_106
+  - first:
+      213: 4554639084996016031
+    second: pfx_earth_spike_107
+  - first:
+      213: -3707466496845994347
+    second: pfx_earth_spike_108
+  - first:
+      213: -1867255126293200036
+    second: pfx_earth_spike_109
+  - first:
+      213: 6425652736057702414
+    second: pfx_earth_spike_110
+  - first:
+      213: 8520303867164792603
+    second: pfx_earth_spike_111
+  - first:
+      213: -887248146333867291
+    second: pfx_earth_spike_112
+  - first:
+      213: -2169603349791919912
+    second: pfx_earth_spike_113
+  - first:
+      213: -6723228128191327660
+    second: pfx_earth_spike_114
+  - first:
+      213: -349389233164406920
+    second: pfx_earth_spike_115
+  - first:
+      213: -2098564647686363114
+    second: pfx_earth_spike_116
+  - first:
+      213: -3507002512724527218
+    second: pfx_earth_spike_117
+  - first:
+      213: 1376270436755533540
+    second: pfx_earth_spike_118
+  - first:
+      213: -4719369679187509331
+    second: pfx_earth_spike_119
+  - first:
+      213: 9052666961267874645
+    second: pfx_earth_spike_120
+  - first:
+      213: 6739074827364931806
+    second: pfx_earth_spike_121
+  - first:
+      213: -525746475209384799
+    second: pfx_earth_spike_122
+  - first:
+      213: -5140120865320938689
+    second: pfx_earth_spike_123
+  - first:
+      213: -7556073673091103950
+    second: pfx_earth_spike_124
+  - first:
+      213: -6467249433494028928
+    second: pfx_earth_spike_125
+  - first:
+      213: -6829216441559316431
+    second: pfx_earth_spike_126
+  - first:
+      213: 4554520065795987138
+    second: pfx_earth_spike_127
+  - first:
+      213: -5524678788321800000
+    second: pfx_earth_spike_128
+  - first:
+      213: -6598262764576197627
+    second: pfx_earth_spike_129
+  - first:
+      213: -7480520495959915312
+    second: pfx_earth_spike_130
+  - first:
+      213: -4742532469613356304
+    second: pfx_earth_spike_131
+  - first:
+      213: 2503277772847370695
+    second: pfx_earth_spike_132
+  - first:
+      213: -8498844135729205875
+    second: pfx_earth_spike_133
+  - first:
+      213: -6658395971869638762
+    second: pfx_earth_spike_134
+  - first:
+      213: -8499286173628292526
+    second: pfx_earth_spike_135
+  - first:
+      213: -7489191520457873897
+    second: pfx_earth_spike_136
+  - first:
+      213: 4086631574470017615
+    second: pfx_earth_spike_137
+  - first:
+      213: -5677993954107918054
+    second: pfx_earth_spike_138
+  - first:
+      213: 5298892295092333948
+    second: pfx_earth_spike_139
+  - first:
+      213: -4936687764587000640
+    second: pfx_earth_spike_140
+  - first:
+      213: 12262851867829803
+    second: pfx_earth_spike_141
+  - first:
+      213: 7770056472764162406
+    second: pfx_earth_spike_142
+  - first:
+      213: 4177725076768709562
+    second: pfx_earth_spike_143
+  - first:
+      213: -6793210783907505356
+    second: pfx_earth_spike_144
+  - first:
+      213: 302366726066067793
+    second: pfx_earth_spike_145
+  - first:
+      213: 415383125898108723
+    second: pfx_earth_spike_146
+  - first:
+      213: 7689856119729300800
+    second: pfx_earth_spike_147
+  - first:
+      213: -5680496459545020374
+    second: pfx_earth_spike_148
+  - first:
+      213: 6547677615157507196
+    second: pfx_earth_spike_149
+  - first:
+      213: -5542085444544247803
+    second: pfx_earth_spike_150
+  - first:
+      213: -8124111002025338893
+    second: pfx_earth_spike_151
+  - first:
+      213: -4577938585349740595
+    second: pfx_earth_spike_152
+  - first:
+      213: 8650373795031933181
+    second: pfx_earth_spike_153
+  - first:
+      213: -1911093745760115829
+    second: pfx_earth_spike_154
+  - first:
+      213: -7866860114649377100
+    second: pfx_earth_spike_155
+  - first:
+      213: 5820719330824970998
+    second: pfx_earth_spike_156
+  - first:
+      213: -2901175174107030375
+    second: pfx_earth_spike_157
+  - first:
+      213: 6225642951682268291
+    second: pfx_earth_spike_158
+  - first:
+      213: -8888198879435811807
+    second: pfx_earth_spike_159
+  - first:
+      213: -1837529702070611956
+    second: pfx_earth_spike_160
+  - first:
+      213: -8716638063079171093
+    second: pfx_earth_spike_161
+  - first:
+      213: -6197827940277562957
+    second: pfx_earth_spike_162
+  - first:
+      213: -4144002030254114649
+    second: pfx_earth_spike_163
+  - first:
+      213: -3593120193475748021
+    second: pfx_earth_spike_164
+  - first:
+      213: 8984826858877220323
+    second: pfx_earth_spike_165
+  - first:
+      213: 8099193190592755964
+    second: pfx_earth_spike_166
+  - first:
+      213: -2791967707059039363
+    second: pfx_earth_spike_167
+  - first:
+      213: 5944532991370360082
+    second: pfx_earth_spike_168
+  - first:
+      213: 7802376253312209817
+    second: pfx_earth_spike_169
+  - first:
+      213: 2226554406789209812
+    second: pfx_earth_spike_170
+  - first:
+      213: 2862892242969844291
+    second: pfx_earth_spike_171
+  - first:
+      213: 3513022776120519529
+    second: pfx_earth_spike_172
+  - first:
+      213: -8034292746486126804
+    second: pfx_earth_spike_173
+  - first:
+      213: -6662588010427660159
+    second: pfx_earth_spike_174
+  - first:
+      213: 3323101335904298075
+    second: pfx_earth_spike_175
+  - first:
+      213: -3294174656266659652
+    second: pfx_earth_spike_176
+  - first:
+      213: -7640558883730608800
+    second: pfx_earth_spike_177
+  - first:
+      213: -177934686364817811
+    second: pfx_earth_spike_178
+  - first:
+      213: -2481365198526490407
+    second: pfx_earth_spike_179
+  - first:
+      213: -6500995746704988249
+    second: pfx_earth_spike_180
+  - first:
+      213: -5079149607490496448
+    second: pfx_earth_spike_181
+  - first:
+      213: 3921854819201759745
+    second: pfx_earth_spike_182
+  - first:
+      213: 3363194064083723831
+    second: pfx_earth_spike_183
+  - first:
+      213: -881170806134351863
+    second: pfx_earth_spike_184
+  - first:
+      213: -3245204381247036416
+    second: pfx_earth_spike_185
+  - first:
+      213: -6549513030212931642
+    second: pfx_earth_spike_186
+  - first:
+      213: 464658749806848011
+    second: pfx_earth_spike_187
+  - first:
+      213: 9104637772728800533
+    second: pfx_earth_spike_188
+  - first:
+      213: 7259717826819875943
+    second: pfx_earth_spike_189
+  - first:
+      213: 7864684899238610258
+    second: pfx_earth_spike_190
+  - first:
+      213: 8153324049087413238
+    second: pfx_earth_spike_191
+  - first:
+      213: -6516662402701936155
+    second: pfx_earth_spike_192
+  - first:
+      213: 5922770102049133865
+    second: pfx_earth_spike_193
+  - first:
+      213: -1476661978255990857
+    second: pfx_earth_spike_194
+  - first:
+      213: -3084209773494732440
+    second: pfx_earth_spike_195
+  - first:
+      213: 3325509966863651742
+    second: pfx_earth_spike_196
+  - first:
+      213: 6358966493756541933
+    second: pfx_earth_spike_197
+  - first:
+      213: -3741623107546057143
+    second: pfx_earth_spike_198
+  - first:
+      213: 3888495547556338681
+    second: pfx_earth_spike_199
+  - first:
+      213: -2697421028444629424
+    second: pfx_earth_spike_200
+  - first:
+      213: 8542225591064133103
+    second: pfx_earth_spike_201
+  - first:
+      213: -6674707514232311130
+    second: pfx_earth_spike_202
+  - first:
+      213: 7523760924949403261
+    second: pfx_earth_spike_203
+  - first:
+      213: -5847932134679511357
+    second: pfx_earth_spike_204
+  - first:
+      213: -4847273025414393235
+    second: pfx_earth_spike_205
+  - first:
+      213: -1333856520111242856
+    second: pfx_earth_spike_206
+  - first:
+      213: 6813432749782505216
+    second: pfx_earth_spike_207
+  - first:
+      213: -3524266719679489478
+    second: pfx_earth_spike_208
+  - first:
+      213: 3186297499962519075
+    second: pfx_earth_spike_209
+  - first:
+      213: -1068040490612549222
+    second: pfx_earth_spike_210
+  - first:
+      213: -3511436450568793148
+    second: pfx_earth_spike_211
+  - first:
+      213: 8696151255654169237
+    second: pfx_earth_spike_212
+  - first:
+      213: 1735826538582508522
+    second: pfx_earth_spike_213
+  - first:
+      213: -493788906781010304
+    second: pfx_earth_spike_214
+  - first:
+      213: -2471103960410051186
+    second: pfx_earth_spike_215
+  - first:
+      213: -7620897882146699852
+    second: pfx_earth_spike_216
+  - first:
+      213: -7972680576271604455
+    second: pfx_earth_spike_217
+  - first:
+      213: -1725209639775357842
+    second: pfx_earth_spike_218
+  - first:
+      213: -8232129111026279443
+    second: pfx_earth_spike_219
+  - first:
+      213: 6954922715676403425
+    second: pfx_earth_spike_220
+  - first:
+      213: 7102418302299583967
+    second: pfx_earth_spike_221
+  - first:
+      213: -556727991286622228
+    second: pfx_earth_spike_222
+  - first:
+      213: 6439125935159402850
+    second: pfx_earth_spike_223
+  - first:
+      213: 7241021142002891872
+    second: pfx_earth_spike_224
+  - first:
+      213: -2317632161425918369
+    second: pfx_earth_spike_225
+  - first:
+      213: -3823800835562303988
+    second: pfx_earth_spike_226
+  - first:
+      213: 6376848211736801672
+    second: pfx_earth_spike_227
+  - first:
+      213: -7914363304446791806
+    second: pfx_earth_spike_228
+  - first:
+      213: 9042383925429010064
+    second: pfx_earth_spike_229
+  - first:
+      213: 7260627708821343727
+    second: pfx_earth_spike_230
+  - first:
+      213: -7816680117788804431
+    second: pfx_earth_spike_231
+  - first:
+      213: 3527816970710535252
+    second: pfx_earth_spike_232
+  - first:
+      213: 8426436349095270372
+    second: pfx_earth_spike_233
+  - first:
+      213: 6120845415560783127
+    second: pfx_earth_spike_234
+  - first:
+      213: 7196294692589745234
+    second: pfx_earth_spike_235
+  - first:
+      213: -5903303238465148042
+    second: pfx_earth_spike_236
+  - first:
+      213: 6495921405205500614
+    second: pfx_earth_spike_237
+  - first:
+      213: -1376719477943809929
+    second: pfx_earth_spike_238
+  - first:
+      213: 7854487574519994387
+    second: pfx_earth_spike_239
+  - first:
+      213: -9045461935186622991
+    second: pfx_earth_spike_240
+  - first:
+      213: 2238116647112049543
+    second: pfx_earth_spike_241
+  - first:
+      213: 7157811352979774368
+    second: pfx_earth_spike_242
+  - first:
+      213: 3710214874090564961
+    second: pfx_earth_spike_243
+  - first:
+      213: -7501926511473554834
+    second: pfx_earth_spike_244
+  - first:
+      213: -6342204792735721636
+    second: pfx_earth_spike_245
+  - first:
+      213: -2440075208516863252
+    second: pfx_earth_spike_246
+  - first:
+      213: 1135195397182730109
+    second: pfx_earth_spike_247
+  - first:
+      213: -8073956150593509389
+    second: pfx_earth_spike_248
+  - first:
+      213: -4489786972618865788
+    second: pfx_earth_spike_249
+  - first:
+      213: 11935505631463601
+    second: pfx_earth_spike_250
+  - first:
+      213: -2989543784506414545
+    second: pfx_earth_spike_251
+  - first:
+      213: 2505057838497586047
+    second: pfx_earth_spike_252
+  - first:
+      213: -6429445972586015290
+    second: pfx_earth_spike_253
+  - first:
+      213: -577950849089940202
+    second: pfx_earth_spike_254
+  - first:
+      213: -1975662355770460842
+    second: pfx_earth_spike_255
+  - first:
+      213: 4006483870316508171
+    second: pfx_earth_spike_256
+  - first:
+      213: 348723797275177484
+    second: pfx_earth_spike_257
+  - first:
+      213: -6130255415197700141
+    second: pfx_earth_spike_258
+  - first:
+      213: -7205835510653172985
+    second: pfx_earth_spike_259
+  - first:
+      213: -4501812521835114252
+    second: pfx_earth_spike_260
+  - first:
+      213: 1892414659369841825
+    second: pfx_earth_spike_261
+  - first:
+      213: 1696945838434246100
+    second: pfx_earth_spike_262
+  - first:
+      213: 3195101582107936953
+    second: pfx_earth_spike_263
+  - first:
+      213: -8801798809761184566
+    second: pfx_earth_spike_264
+  - first:
+      213: 9147633324393623495
+    second: pfx_earth_spike_265
+  - first:
+      213: 3623995193136308932
+    second: pfx_earth_spike_266
+  - first:
+      213: -1501409333716373220
+    second: pfx_earth_spike_267
+  - first:
+      213: 605552346220823895
+    second: pfx_earth_spike_268
+  - first:
+      213: -4712603475052479662
+    second: pfx_earth_spike_269
+  - first:
+      213: -803989379951664815
+    second: pfx_earth_spike_270
+  - first:
+      213: -5745640406362275034
+    second: pfx_earth_spike_271
+  - first:
+      213: 8208923941809349510
+    second: pfx_earth_spike_272
+  - first:
+      213: -6883515941770827608
+    second: pfx_earth_spike_273
+  - first:
+      213: -6590312275301882612
+    second: pfx_earth_spike_274
+  - first:
+      213: -374918940513478604
+    second: pfx_earth_spike_275
+  - first:
+      213: 8280452250624448044
+    second: pfx_earth_spike_276
+  - first:
+      213: -2760945047250449139
+    second: pfx_earth_spike_277
+  - first:
+      213: -4901652322737000087
+    second: pfx_earth_spike_278
+  - first:
+      213: 8366035895884511866
+    second: pfx_earth_spike_279
+  - first:
+      213: 5593842227807420218
+    second: pfx_earth_spike_280
+  - first:
+      213: 8873379346659879049
+    second: pfx_earth_spike_281
+  - first:
+      213: -6538688034297795972
+    second: pfx_earth_spike_282
+  - first:
+      213: 6213837819700064151
+    second: pfx_earth_spike_283
+  - first:
+      213: 4826693435497864031
+    second: pfx_earth_spike_284
+  - first:
+      213: 217222576469254378
+    second: pfx_earth_spike_285
+  - first:
+      213: 2813241372281463607
+    second: pfx_earth_spike_286
+  - first:
+      213: -8968442837538414341
+    second: pfx_earth_spike_287
+  - first:
+      213: 5033592495722201523
+    second: pfx_earth_spike_288
+  - first:
+      213: 5322406614234582705
+    second: pfx_earth_spike_289
+  - first:
+      213: -3097164462815637917
+    second: pfx_earth_spike_290
+  - first:
+      213: -4806772570825310862
+    second: pfx_earth_spike_291
+  - first:
+      213: 6595764503378431443
+    second: pfx_earth_spike_292
+  - first:
+      213: 4012226865111165812
+    second: pfx_earth_spike_293
+  - first:
+      213: 8786130890405493737
+    second: pfx_earth_spike_294
+  - first:
+      213: 2406686384650759176
+    second: pfx_earth_spike_295
+  - first:
+      213: -3663983305337572704
+    second: pfx_earth_spike_296
+  - first:
+      213: 2535745290204112763
+    second: pfx_earth_spike_297
+  - first:
+      213: -5232769528163264806
+    second: pfx_earth_spike_298
+  - first:
+      213: -1661545354379184315
+    second: pfx_earth_spike_299
+  - first:
+      213: -6575499311837664478
+    second: pfx_earth_spike_300
+  - first:
+      213: 5853041284275793607
+    second: pfx_earth_spike_301
+  - first:
+      213: -5386119087283992166
+    second: pfx_earth_spike_302
+  - first:
+      213: 6248514523419871079
+    second: pfx_earth_spike_303
+  - first:
+      213: -6348253767780986848
+    second: pfx_earth_spike_304
+  - first:
+      213: 1426540570668536697
+    second: pfx_earth_spike_305
+  - first:
+      213: -6599072471030813579
+    second: pfx_earth_spike_306
+  - first:
+      213: -692375959785370519
+    second: pfx_earth_spike_307
+  - first:
+      213: 6588014002516967273
+    second: pfx_earth_spike_308
+  - first:
+      213: 4449794180555254228
+    second: pfx_earth_spike_309
+  - first:
+      213: 2229090397170472303
+    second: pfx_earth_spike_310
+  - first:
+      213: -3890000219480897529
+    second: pfx_earth_spike_311
+  - first:
+      213: -2955903611543952120
+    second: pfx_earth_spike_312
+  - first:
+      213: -4511445781403789432
+    second: pfx_earth_spike_313
+  - first:
+      213: -2372513636006318043
+    second: pfx_earth_spike_314
+  - first:
+      213: -9145632533870479807
+    second: pfx_earth_spike_315
+  - first:
+      213: 292884467103642600
+    second: pfx_earth_spike_316
+  - first:
+      213: 119421109151093240
+    second: pfx_earth_spike_317
+  - first:
+      213: 9133186428646830088
+    second: pfx_earth_spike_318
+  - first:
+      213: -3080117389804961523
+    second: pfx_earth_spike_319
+  - first:
+      213: -401929143753031153
+    second: pfx_earth_spike_320
+  - first:
+      213: -4384203086697946787
+    second: pfx_earth_spike_321
+  - first:
+      213: -8781545928232196725
+    second: pfx_earth_spike_322
+  - first:
+      213: -4043996528890125810
+    second: pfx_earth_spike_323
+  - first:
+      213: -5003999006990667990
+    second: pfx_earth_spike_324
+  - first:
+      213: 8572160022657554638
+    second: pfx_earth_spike_325
+  - first:
+      213: 428829884011155412
+    second: pfx_earth_spike_326
+  - first:
+      213: -6865661774309492219
+    second: pfx_earth_spike_327
+  - first:
+      213: 8094577235591763563
+    second: pfx_earth_spike_328
+  - first:
+      213: -1898039241597231342
+    second: pfx_earth_spike_329
+  - first:
+      213: 3554028698713904516
+    second: pfx_earth_spike_330
+  - first:
+      213: -7888625687567854609
+    second: pfx_earth_spike_331
+  - first:
+      213: 2557684298064761734
+    second: pfx_earth_spike_332
+  - first:
+      213: 3020899485165101391
+    second: pfx_earth_spike_333
+  - first:
+      213: 7212495429798683346
+    second: pfx_earth_spike_334
+  - first:
+      213: 7382095493460914780
+    second: pfx_earth_spike_335
+  - first:
+      213: 1890229101043211364
+    second: pfx_earth_spike_336
+  - first:
+      213: 8182710219424782070
+    second: pfx_earth_spike_337
+  - first:
+      213: -7853179036721578046
+    second: pfx_earth_spike_338
+  - first:
+      213: 61985570562272041
+    second: pfx_earth_spike_339
+  - first:
+      213: -4397544981763392051
+    second: pfx_earth_spike_340
+  - first:
+      213: -5363337718125303068
+    second: pfx_earth_spike_341
+  - first:
+      213: -5933805226393018768
+    second: pfx_earth_spike_342
+  - first:
+      213: -5089972860164332889
+    second: pfx_earth_spike_343
+  - first:
+      213: -5993057358610731128
+    second: pfx_earth_spike_344
+  - first:
+      213: 4630028527594079487
+    second: pfx_earth_spike_345
+  - first:
+      213: 505066239215472571
+    second: pfx_earth_spike_346
+  - first:
+      213: 5199573603539362791
+    second: pfx_earth_spike_347
+  - first:
+      213: 514251020144845765
+    second: pfx_earth_spike_348
+  - first:
+      213: 8228158705024806587
+    second: pfx_earth_spike_349
+  - first:
+      213: 6072997573312833394
+    second: pfx_earth_spike_350
+  - first:
+      213: 2501817209537096339
+    second: pfx_earth_spike_351
+  - first:
+      213: 2535069056642680781
+    second: pfx_earth_spike_352
+  - first:
+      213: 1453622408754807845
+    second: pfx_earth_spike_353
+  - first:
+      213: -6029878847576097739
+    second: pfx_earth_spike_354
+  - first:
+      213: -5419670537938584406
+    second: pfx_earth_spike_355
+  - first:
+      213: 2172309745001512747
+    second: pfx_earth_spike_356
+  - first:
+      213: 5463962186045073211
+    second: pfx_earth_spike_357
+  - first:
+      213: -4818741468071215363
+    second: pfx_earth_spike_358
+  - first:
+      213: 8384067623049760983
+    second: pfx_earth_spike_359
+  - first:
+      213: 2681944740771953292
+    second: pfx_earth_spike_360
+  - first:
+      213: -2765417155027711777
+    second: pfx_earth_spike_361
+  - first:
+      213: -486467193190848372
+    second: pfx_earth_spike_362
+  - first:
+      213: 1531042430012109970
+    second: pfx_earth_spike_363
+  - first:
+      213: -4177631518290031466
+    second: pfx_earth_spike_364
+  - first:
+      213: -969510645240028626
+    second: pfx_earth_spike_365
+  - first:
+      213: 3404825351111673597
+    second: pfx_earth_spike_366
+  - first:
+      213: -3819735552611237673
+    second: pfx_earth_spike_367
+  - first:
+      213: 906346847022905321
+    second: pfx_earth_spike_368
+  - first:
+      213: -4317859909485605540
+    second: pfx_earth_spike_369
+  - first:
+      213: -4805666191303573003
+    second: pfx_earth_spike_370
+  - first:
+      213: 5575082657122871692
+    second: pfx_earth_spike_371
+  - first:
+      213: 251405087809421268
+    second: pfx_earth_spike_372
+  - first:
+      213: 4140322756652342085
+    second: pfx_earth_spike_373
+  - first:
+      213: -7195954402538132667
+    second: pfx_earth_spike_374
+  - first:
+      213: -3578952101328560535
+    second: pfx_earth_spike_375
+  - first:
+      213: -4177929187070312237
+    second: pfx_earth_spike_376
+  - first:
+      213: 1430386803005256113
+    second: pfx_earth_spike_377
+  - first:
+      213: 2173224521351689838
+    second: pfx_earth_spike_378
+  - first:
+      213: -4396554631764118450
+    second: pfx_earth_spike_379
+  - first:
+      213: -8061006293131457130
+    second: pfx_earth_spike_380
+  - first:
+      213: 6957031340760242810
+    second: pfx_earth_spike_381
+  - first:
+      213: -3338251933854553324
+    second: pfx_earth_spike_382
+  - first:
+      213: 7444036501989705476
+    second: pfx_earth_spike_383
+  - first:
+      213: 7524881065829462808
+    second: pfx_earth_spike_384
+  - first:
+      213: 1120912135306253138
+    second: pfx_earth_spike_385
+  - first:
+      213: -7776203791756928522
+    second: pfx_earth_spike_386
+  - first:
+      213: 1345700326841853754
+    second: pfx_earth_spike_387
+  - first:
+      213: 4637202605765877006
+    second: pfx_earth_spike_388
+  - first:
+      213: 3495244634331306837
+    second: pfx_earth_spike_389
+  - first:
+      213: -6327797775441026359
+    second: pfx_earth_spike_390
+  - first:
+      213: 7006324082275559151
+    second: pfx_earth_spike_391
+  - first:
+      213: 4673194926415204656
+    second: pfx_earth_spike_392
+  - first:
+      213: 4329397709514488267
+    second: pfx_earth_spike_393
+  - first:
+      213: -3785811952327741915
+    second: pfx_earth_spike_394
+  - first:
+      213: 6288580833425139919
+    second: pfx_earth_spike_395
+  - first:
+      213: 5411797157684525277
+    second: pfx_earth_spike_396
+  - first:
+      213: 2219430523406217154
+    second: pfx_earth_spike_397
+  - first:
+      213: 1880240622730296714
+    second: pfx_earth_spike_398
+  - first:
+      213: 2375367998233430510
+    second: pfx_earth_spike_399
+  - first:
+      213: -692799557437738758
+    second: pfx_earth_spike_400
+  - first:
+      213: 6976238134049562140
+    second: pfx_earth_spike_401
+  - first:
+      213: -2860712559514498886
+    second: pfx_earth_spike_402
+  - first:
+      213: -2270683132082188578
+    second: pfx_earth_spike_403
+  - first:
+      213: 6882039614365577614
+    second: pfx_earth_spike_404
+  - first:
+      213: 8085460978005483395
+    second: pfx_earth_spike_405
+  - first:
+      213: 2324402890348363933
+    second: pfx_earth_spike_406
+  - first:
+      213: -6271960706753308965
+    second: pfx_earth_spike_407
+  - first:
+      213: 8316871797767409471
+    second: pfx_earth_spike_408
+  - first:
+      213: 5356126474217226247
+    second: pfx_earth_spike_409
+  - first:
+      213: 6385457037393225414
+    second: pfx_earth_spike_410
+  - first:
+      213: 5444108942362008904
+    second: pfx_earth_spike_411
+  - first:
+      213: 4503185272630026283
+    second: pfx_earth_spike_412
+  - first:
+      213: -2006968014067082763
+    second: pfx_earth_spike_413
+  - first:
+      213: 802609895480154996
+    second: pfx_earth_spike_414
+  - first:
+      213: 6817148616653392818
+    second: pfx_earth_spike_415
+  - first:
+      213: 3375575316030794097
+    second: pfx_earth_spike_416
+  - first:
+      213: -2571044585951513641
+    second: pfx_earth_spike_417
+  - first:
+      213: -5547017794964743488
+    second: pfx_earth_spike_418
+  - first:
+      213: 2099044847352208237
+    second: pfx_earth_spike_419
+  - first:
+      213: 3198344416365137616
+    second: pfx_earth_spike_420
+  - first:
+      213: -5725859380428433457
+    second: pfx_earth_spike_421
+  - first:
+      213: -354703209587474514
+    second: pfx_earth_spike_422
+  - first:
+      213: -3821374150799364286
+    second: pfx_earth_spike_423
+  - first:
+      213: -5435578300303457066
+    second: pfx_earth_spike_424
+  - first:
+      213: -8335189475113240651
+    second: pfx_earth_spike_425
+  - first:
+      213: -4610455104804020780
+    second: pfx_earth_spike_426
+  - first:
+      213: 768929681313623028
+    second: pfx_earth_spike_427
+  - first:
+      213: -5125699608124692354
+    second: pfx_earth_spike_428
+  - first:
+      213: 7369671544795743867
+    second: pfx_earth_spike_429
+  - first:
+      213: -2993984845189473952
+    second: pfx_earth_spike_430
+  - first:
+      213: -8152187374974826643
+    second: pfx_earth_spike_431
+  - first:
+      213: 2025851231921195968
+    second: pfx_earth_spike_432
+  - first:
+      213: -343065419140395126
+    second: pfx_earth_spike_433
+  - first:
+      213: -684831398758472672
+    second: pfx_earth_spike_434
+  - first:
+      213: 2448017496744610858
+    second: pfx_earth_spike_435
+  - first:
+      213: 6935845248972569415
+    second: pfx_earth_spike_436
+  - first:
+      213: 1705308148570528110
+    second: pfx_earth_spike_437
+  - first:
+      213: -5569911623163128935
+    second: pfx_earth_spike_438
+  - first:
+      213: -4169999102413146085
+    second: pfx_earth_spike_439
+  - first:
+      213: -5053162320983664834
+    second: pfx_earth_spike_440
+  - first:
+      213: -6946565839928616899
+    second: pfx_earth_spike_441
+  - first:
+      213: -1955995708180076994
+    second: pfx_earth_spike_442
+  - first:
+      213: 504036271990915008
+    second: pfx_earth_spike_443
+  - first:
+      213: -3287144082650840544
+    second: pfx_earth_spike_444
+  - first:
+      213: 6729317546656685267
+    second: pfx_earth_spike_445
+  - first:
+      213: 3296138729943442481
+    second: pfx_earth_spike_446
+  - first:
+      213: 2251421860956979714
+    second: pfx_earth_spike_447
+  - first:
+      213: -714820732116265584
+    second: pfx_earth_spike_448
+  - first:
+      213: -8437810113737938358
+    second: pfx_earth_spike_449
+  - first:
+      213: -8889646590203926708
+    second: pfx_earth_spike_450
+  - first:
+      213: -851526393070932376
+    second: pfx_earth_spike_451
+  - first:
+      213: -6576340780678497099
+    second: pfx_earth_spike_452
+  - first:
+      213: 5531047644064368666
+    second: pfx_earth_spike_453
+  - first:
+      213: 6631279681540586113
+    second: pfx_earth_spike_454
+  - first:
+      213: 4040924538735530699
+    second: pfx_earth_spike_455
+  - first:
+      213: 6426400084386317330
+    second: pfx_earth_spike_456
+  - first:
+      213: 1884428922926104287
+    second: pfx_earth_spike_457
+  - first:
+      213: -4119452596244210734
+    second: pfx_earth_spike_458
+  - first:
+      213: -1656773987821649344
+    second: pfx_earth_spike_459
+  - first:
+      213: 3709048718518464959
+    second: pfx_earth_spike_460
+  - first:
+      213: -1176501430005039510
+    second: pfx_earth_spike_461
+  - first:
+      213: 2607835872712894836
+    second: pfx_earth_spike_462
+  - first:
+      213: 3145140796040587735
+    second: pfx_earth_spike_463
+  - first:
+      213: -7871097497193498688
+    second: pfx_earth_spike_464
+  - first:
+      213: -865850433176188381
+    second: pfx_earth_spike_465
+  - first:
+      213: -479818188921261315
+    second: pfx_earth_spike_466
+  - first:
+      213: 1581100034335951463
+    second: pfx_earth_spike_467
+  - first:
+      213: 2882475311159621114
+    second: pfx_earth_spike_468
+  - first:
+      213: 3240821324783604153
+    second: pfx_earth_spike_469
+  - first:
+      213: 4522825668425673291
+    second: pfx_earth_spike_470
+  - first:
+      213: 6433438801461160542
+    second: pfx_earth_spike_471
+  - first:
+      213: 8252591797820486281
+    second: pfx_earth_spike_472
+  - first:
+      213: -2457643327072208127
+    second: pfx_earth_spike_473
+  - first:
+      213: 528314552969693271
+    second: pfx_earth_spike_474
+  - first:
+      213: 1733167918598032789
+    second: pfx_earth_spike_475
+  - first:
+      213: -7633882690328180820
+    second: pfx_earth_spike_476
+  - first:
+      213: -1013608412281609596
+    second: pfx_earth_spike_477
+  - first:
+      213: 8661563996283557754
+    second: pfx_earth_spike_478
+  - first:
+      213: -8316224594954289632
+    second: pfx_earth_spike_479
+  - first:
+      213: -3512766924907755570
+    second: pfx_earth_spike_480
+  - first:
+      213: -885587775211084688
+    second: pfx_earth_spike_481
+  - first:
+      213: -4459765061356393736
+    second: pfx_earth_spike_482
+  - first:
+      213: 938414680479250080
+    second: pfx_earth_spike_483
+  - first:
+      213: -8986402749956540155
+    second: pfx_earth_spike_484
+  - first:
+      213: 5415249334525858515
+    second: pfx_earth_spike_485
+  - first:
+      213: -4713802287854705773
+    second: pfx_earth_spike_486
+  - first:
+      213: -2454142202354697854
+    second: pfx_earth_spike_487
+  - first:
+      213: 1073892751399088537
+    second: pfx_earth_spike_488
+  - first:
+      213: -1377307738345574423
+    second: pfx_earth_spike_489
+  - first:
+      213: -535674072411924135
+    second: pfx_earth_spike_490
+  - first:
+      213: 3374394370580971384
+    second: pfx_earth_spike_491
+  - first:
+      213: -5358172960630736449
+    second: pfx_earth_spike_492
+  - first:
+      213: 1017929678671857535
+    second: pfx_earth_spike_493
+  - first:
+      213: -2464289853246684975
+    second: pfx_earth_spike_494
+  - first:
+      213: -3958771480399084138
+    second: pfx_earth_spike_495
+  - first:
+      213: -7857408100825432088
+    second: pfx_earth_spike_496
+  - first:
+      213: 8947579076243805842
+    second: pfx_earth_spike_497
+  - first:
+      213: 9037702898565076463
+    second: pfx_earth_spike_498
+  - first:
+      213: 2205814120535923068
+    second: pfx_earth_spike_499
+  - first:
+      213: -2953354388479480188
+    second: pfx_earth_spike_500
+  - first:
+      213: -2160054904830929089
+    second: pfx_earth_spike_501
+  - first:
+      213: -6544086109223698387
+    second: pfx_earth_spike_502
+  - first:
+      213: -3813158298107420033
+    second: pfx_earth_spike_503
+  - first:
+      213: 6117496260827593853
+    second: pfx_earth_spike_504
+  - first:
+      213: -4098096679290042599
+    second: pfx_earth_spike_505
+  - first:
+      213: 1289716762044985990
+    second: pfx_earth_spike_506
+  - first:
+      213: 2508410432029422137
+    second: pfx_earth_spike_507
+  - first:
+      213: -3344434660796657973
+    second: pfx_earth_spike_508
+  - first:
+      213: -8636918557738976476
+    second: pfx_earth_spike_509
+  - first:
+      213: 3952738124927338833
+    second: pfx_earth_spike_510
+  - first:
+      213: 2276273205654250057
+    second: pfx_earth_spike_511
+  - first:
+      213: 2643424943482922768
+    second: pfx_earth_spike_512
+  - first:
+      213: -3706913867130225415
+    second: pfx_earth_spike_513
+  - first:
+      213: 6820519198358725847
+    second: pfx_earth_spike_514
+  - first:
+      213: 2084873877919923497
+    second: pfx_earth_spike_515
+  - first:
+      213: 8987311461677625898
+    second: pfx_earth_spike_516
+  - first:
+      213: -574027186976949878
+    second: pfx_earth_spike_517
+  - first:
+      213: -2257016072615613319
+    second: pfx_earth_spike_518
+  - first:
+      213: -874831557177407833
+    second: pfx_earth_spike_519
+  - first:
+      213: 1059204165131548685
+    second: pfx_earth_spike_520
+  - first:
+      213: -8908990326246291471
+    second: pfx_earth_spike_521
+  - first:
+      213: 5877297014917637149
+    second: pfx_earth_spike_522
+  - first:
+      213: -7145286451056185309
+    second: pfx_earth_spike_523
+  - first:
+      213: -2358205192774749875
+    second: pfx_earth_spike_524
+  - first:
+      213: 1878503112066512673
+    second: pfx_earth_spike_525
+  - first:
+      213: 1511258684431589105
+    second: pfx_earth_spike_526
+  - first:
+      213: 1963588983338535399
+    second: pfx_earth_spike_527
+  - first:
+      213: -179641115388585062
+    second: pfx_earth_spike_528
+  - first:
+      213: 6727072339192912234
+    second: pfx_earth_spike_529
+  - first:
+      213: -5104579157570646543
+    second: pfx_earth_spike_530
+  - first:
+      213: -2981573714425626707
+    second: pfx_earth_spike_531
+  - first:
+      213: 659442125606749324
+    second: pfx_earth_spike_532
+  - first:
+      213: 6906746427111896117
+    second: pfx_earth_spike_533
+  - first:
+      213: -8783295975674093877
+    second: pfx_earth_spike_534
+  - first:
+      213: -1781264873473002120
+    second: pfx_earth_spike_535
+  - first:
+      213: -7692825317934979278
+    second: pfx_earth_spike_536
+  - first:
+      213: -5696238247132286578
+    second: pfx_earth_spike_537
+  - first:
+      213: -7760728809688961720
+    second: pfx_earth_spike_000
+  - first:
+      213: 193832170204629202
+    second: pfx_earth_spike_001
+  - first:
+      213: -2402699190076500854
+    second: pfx_earth_spike_002
+  - first:
+      213: -6947086389457083596
+    second: pfx_earth_spike_003
+  - first:
+      213: -7815089952182643396
+    second: pfx_earth_spike_004
+  - first:
+      213: 5204020111001796423
+    second: pfx_earth_spike_005
+  - first:
+      213: 4701487494613622619
+    second: pfx_earth_spike_006
+  - first:
+      213: 5085073879713040507
+    second: pfx_earth_spike_007
+  - first:
+      213: 9092135587352402650
+    second: pfx_earth_spike_008
+  - first:
+      213: 5900905705167246454
+    second: pfx_earth_spike_009
+  - first:
+      213: -5186392749524345041
+    second: pfx_earth_spike_010
+  - first:
+      213: -3026838400327999254
+    second: pfx_earth_spike_011
+  - first:
+      213: 1437491977842857400
+    second: pfx_earth_spike_012
+  - first:
+      213: 6588421739664828678
+    second: pfx_earth_spike_013
+  - first:
+      213: 6112286253930528065
+    second: pfx_earth_spike_014
+  - first:
+      213: 7378398727394503399
+    second: pfx_earth_spike_015
+  - first:
+      213: -1976776067351778796
+    second: pfx_earth_spike_016
+  - first:
+      213: 5516508762228969023
+    second: pfx_earth_spike_017
+  - first:
+      213: 8227908643605994947
+    second: pfx_earth_spike_018
+  - first:
+      213: 2989943546851658547
+    second: pfx_earth_spike_019
+  - first:
+      213: -386993221204288034
+    second: pfx_earth_spike_020
+  - first:
+      213: -5084246956210491711
+    second: pfx_earth_spike_021
+  - first:
+      213: -1689070793795824062
+    second: pfx_earth_spike_022
+  - first:
+      213: 6979154445837182935
+    second: pfx_earth_spike_023
+  - first:
+      213: -7850818945061649342
+    second: pfx_earth_spike_024
+  - first:
+      213: 1352137690397944115
+    second: pfx_earth_spike_025
+  - first:
+      213: -7890162072113776969
+    second: pfx_earth_spike_026
+  - first:
+      213: -639796589825078755
+    second: pfx_earth_spike_027
+  - first:
+      213: 2986489672522027814
+    second: pfx_earth_spike_028
+  - first:
+      213: 5803377670918877231
+    second: pfx_earth_spike_029
+  - first:
+      213: -8007142860882911670
+    second: pfx_earth_spike_030
+  - first:
+      213: 5466207315625287448
+    second: pfx_earth_spike_031
+  - first:
+      213: 1584541451977226545
+    second: pfx_earth_spike_032
+  - first:
+      213: -2438847982928430113
+    second: pfx_earth_spike_033
+  - first:
+      213: 8141132318530064978
+    second: pfx_earth_spike_034
+  - first:
+      213: 3940024862278559942
+    second: pfx_earth_spike_035
+  - first:
+      213: 1061431351881471808
+    second: pfx_earth_spike_036
+  - first:
+      213: -3226901963433508695
+    second: pfx_earth_spike_037
+  - first:
+      213: -7904803560045752738
+    second: pfx_earth_spike_038
+  - first:
+      213: -6504813505496125465
+    second: pfx_earth_spike_039
+  - first:
+      213: 1192672732095087551
+    second: pfx_earth_spike_040
+  - first:
+      213: -6268919505638648638
+    second: pfx_earth_spike_041
+  - first:
+      213: -5325982997442847358
+    second: pfx_earth_spike_042
+  - first:
+      213: 5179521537822103733
+    second: pfx_earth_spike_043
+  - first:
+      213: -8446817925610372026
+    second: pfx_earth_spike_044
+  - first:
+      213: 7889719818056928657
+    second: pfx_earth_spike_045
+  - first:
+      213: 2153226997390686740
+    second: pfx_earth_spike_046
+  - first:
+      213: 6795122707240192211
+    second: pfx_earth_spike_047
+  - first:
+      213: -9036405950755019508
+    second: pfx_earth_spike_048
+  - first:
+      213: 4960903178080675172
+    second: pfx_earth_spike_049
+  - first:
+      213: 2756527976735550633
+    second: pfx_earth_spike_050
+  - first:
+      213: 8392574418157272200
+    second: pfx_earth_spike_051
+  - first:
+      213: -666921581561972037
+    second: pfx_earth_spike_052
+  - first:
+      213: -1467994074591022194
+    second: pfx_earth_spike_053
+  - first:
+      213: -6750009023182994909
+    second: pfx_earth_spike_054
+  - first:
+      213: -3325081889464123823
+    second: pfx_earth_spike_055
+  - first:
+      213: -8501361746495122586
+    second: pfx_earth_spike_056
+  - first:
+      213: -4240273674940041651
+    second: pfx_earth_spike_057
+  - first:
+      213: -7691628083315327772
+    second: pfx_earth_spike_058
+  - first:
+      213: -4887992552761578729
+    second: pfx_earth_spike_059
+  - first:
+      213: -609790850558155588
+    second: pfx_earth_spike_060
+  - first:
+      213: 2706177414677703781
+    second: pfx_earth_spike_061
+  - first:
+      213: 5031943965695373004
+    second: pfx_earth_spike_062
+  - first:
+      213: 8390229220157760935
+    second: pfx_earth_spike_063
+  - first:
+      213: -4766511373993338348
+    second: pfx_earth_spike_064
+  - first:
+      213: 3327532449562261271
+    second: pfx_earth_spike_065
+  - first:
+      213: 4326708626191489637
+    second: pfx_earth_spike_066
+  - first:
+      213: 6740518483841576907
+    second: pfx_earth_spike_067
+  - first:
+      213: -1230092351443055131
+    second: pfx_earth_spike_068
+  - first:
+      213: -3036656655241416642
+    second: pfx_earth_spike_069
+  - first:
+      213: -2916672361073033021
+    second: pfx_earth_spike_070
+  - first:
+      213: 8771370968582060984
+    second: pfx_earth_spike_071
+  - first:
+      213: 6198278985862599754
+    second: pfx_earth_spike_072
+  - first:
+      213: 2403394915124678636
+    second: pfx_earth_spike_073
+  - first:
+      213: 2883581593631451977
+    second: pfx_earth_spike_074
+  - first:
+      213: -3402180069400882012
+    second: pfx_earth_spike_075
+  - first:
+      213: 134718950443054529
+    second: pfx_earth_spike_076
+  - first:
+      213: -5231277605334084190
+    second: pfx_earth_spike_077
+  - first:
+      213: 8680185812215750299
+    second: pfx_earth_spike_078
+  - first:
+      213: 4360718444770705495
+    second: pfx_earth_spike_079
+  - first:
+      213: -2539550704479774366
+    second: pfx_earth_spike_080
+  - first:
+      213: 725847676353415110
+    second: pfx_earth_spike_081
+  - first:
+      213: -8193983697901163293
+    second: pfx_earth_spike_082
+  - first:
+      213: 7687046242900371611
+    second: pfx_earth_spike_083
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pfx_earth_spike_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1685
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d6954044a5c4490800000000000000
+      internalID: -7760728809688961720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_001
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1685
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d80713f451a0b200800000000000000
+      internalID: 193832170204629202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_002
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1685
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a841f5111d5e7aed0800000000000000
+      internalID: -2402699190076500854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_003
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1685
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433a57c6cbdf69f90800000000000000
+      internalID: -6947086389457083596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_004
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1685
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35dd6838193b8390800000000000000
+      internalID: -7815089952182643396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_005
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1685
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f304808b4683840800000000000000
+      internalID: 5204020111001796423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_006
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1685
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fd26087f90f3140800000000000000
+      internalID: 4701487494613622619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1535
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78c9e070cfc19640800000000000000
+      internalID: 5085073879713040507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_008
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1535
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adad3ddf421cd2e70800000000000000
+      internalID: 9092135587352402650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_009
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1535
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674d199797a34e150800000000000000
+      internalID: 5900905705167246454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_010
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1535
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f90f2e54b3608b0800000000000000
+      internalID: -5186392749524345041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_011
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1535
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae020f303828ef5d0800000000000000
+      internalID: -3026838400327999254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_012
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1535
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b51cc2765ff2f310800000000000000
+      internalID: 1437491977842857400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_013
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1535
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609ee2f4aa6ce6b50800000000000000
+      internalID: 6588421739664828678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1385
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d3803b6f333d450800000000000000
+      internalID: 6112286253930528065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_015
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1385
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea2b85dc86556660800000000000000
+      internalID: 7378398727394503399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_016
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1385
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ae001e3a41194e0800000000000000
+      internalID: -1976776067351778796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_017
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1385
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3eccf4dd739e8c40800000000000000
+      internalID: 5516508762228969023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_018
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1385
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd508a61576f2270800000000000000
+      internalID: 8227908643605994947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_019
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1385
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b809080d96e7920800000000000000
+      internalID: 2989943546851658547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_020
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1385
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd52a737bf11aaf0800000000000000
+      internalID: -386993221204288034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1235
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce66b0b4502179b0800000000000000
+      internalID: -5084246956210491711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_022
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1235
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2461057ef073f88e0800000000000000
+      internalID: -1689070793795824062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_023
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1235
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7a6b8cdffead060800000000000000
+      internalID: 6979154445837182935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_024
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1235
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24481bfc3c94c0390800000000000000
+      internalID: -7850818945061649342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_025
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1235
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3392693c012c3c210800000000000000
+      internalID: 1352137690397944115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_026
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1235
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6f5673663808290800000000000000
+      internalID: -7890162072113776969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_027
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1235
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a48fe246cfe17f0800000000000000
+      internalID: -639796589825078755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1085
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6235c08b884227920800000000000000
+      internalID: 2986489672522027814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_029
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1085
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20bd8c7e3db98050800000000000000
+      internalID: 5803377670918877231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_030
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1085
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ed44fddf9e0e090800000000000000
+      internalID: -8007142860882911670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_031
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1085
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f9c74a79edbdb40800000000000000
+      internalID: 5466207315625287448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_032
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1085
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139fbf82e0c6df510800000000000000
+      internalID: 1584541451977226545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_033
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1085
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb7f5c5ea8772ed0800000000000000
+      internalID: -2438847982928430113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_034
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1085
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252df6bc5bc1bf070800000000000000
+      internalID: 8141132318530064978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 935
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c82252bcb7cda630800000000000000
+      internalID: 3940024862278559942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_036
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 935
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0479b5ad036fabe00800000000000000
+      internalID: 1061431351881471808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_037
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 935
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a00988d2cdb733d0800000000000000
+      internalID: -3226901963433508695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_038
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 935
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5eca382b0f7c4290800000000000000
+      internalID: -7904803560045752738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_039
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 935
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef6dbaa4924ab5a0800000000000000
+      internalID: -6504813505496125465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_040
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 935
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb382d1e7893d8010800000000000000
+      internalID: 1192672732095087551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_041
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 935
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c414ec7ce25009a0800000000000000
+      internalID: -6268919505638648638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 785
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d16ad9eae4616b0800000000000000
+      internalID: -5325982997442847358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_043
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 785
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b81f58756b51e740800000000000000
+      internalID: 5179521537822103733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_044
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 785
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644879d89dfd6ca80800000000000000
+      internalID: -8446817925610372026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_045
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 785
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d84ac7f5aed7d60800000000000000
+      internalID: 7889719818056928657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_046
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 785
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ab04cbb8cc1ed10800000000000000
+      internalID: 2153226997390686740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_047
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 785
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d80e32a9102d4e50800000000000000
+      internalID: 6795122707240192211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_048
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 785
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05650b2aac389280800000000000000
+      internalID: -9036405950755019508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 635
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465ea9e082ba8d440800000000000000
+      internalID: 4960903178080675172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_050
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 635
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acafb21797214620800000000000000
+      internalID: 2756527976735550633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_051
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 635
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c7b41b7f9687470800000000000000
+      internalID: 8392574418157272200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_052
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 635
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbaf4f5ea5e9eb6f0800000000000000
+      internalID: -666921581561972037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_053
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 635
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83bf9bba23a0abe0800000000000000
+      internalID: -1467994074591022194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_054
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 635
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3220f767e862352a0800000000000000
+      internalID: -6750009023182994909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_055
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 635
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ef76973afead1d0800000000000000
+      internalID: -3325081889464123823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 485
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6635011a888150a80800000000000000
+      internalID: -8501361746495122586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_057
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 485
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4632cefe858725c0800000000000000
+      internalID: -4240273674940041651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_058
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 485
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec329d9209d14590800000000000000
+      internalID: -7691628083315327772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_059
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 485
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b24e3cbac5a2cb0800000000000000
+      internalID: -4887992552761578729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_060
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 485
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4a235c3769987f0800000000000000
+      internalID: -609790850558155588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_061
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 485
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56cac0d45064e8520800000000000000
+      internalID: 2706177414677703781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_062
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 485
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce61fc506e05d540800000000000000
+      internalID: 5031943965695373004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 335
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a52b9bb505107470800000000000000
+      internalID: 8390229220157760935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_064
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 335
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a944fc823f9ddb0800000000000000
+      internalID: -4766511373993338348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_065
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 335
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7177eb20225cd2e20800000000000000
+      internalID: 3327532449562261271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_066
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 335
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a13c6529e8b0c30800000000000000
+      internalID: 4326708626191489637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_067
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 335
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfe45729d12b8d50800000000000000
+      internalID: 6740518483841576907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_068
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 335
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edcf4f0685ddeee0800000000000000
+      internalID: -1230092351443055131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_069
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 335
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3072876cd0abd5d0800000000000000
+      internalID: -3036656655241416642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 185
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0ca08d0f5e587d0800000000000000
+      internalID: -2916672361073033021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_071
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 185
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbf1875c6b2ab970800000000000000
+      internalID: 8771370968582060984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_072
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 185
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44db13d5e5b40650800000000000000
+      internalID: 6198278985862599754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_073
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 185
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef8cfa01f29a5120800000000000000
+      internalID: 2403394915124678636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_074
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 185
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94be1497e2a840820800000000000000
+      internalID: 2883581593631451977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_075
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 185
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4527d904709c0d0800000000000000
+      internalID: -3402180069400882012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_076
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 185
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5fba1fb2e9ed100800000000000000
+      internalID: 134718950443054529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 35
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a51b940cb4c667b0800000000000000
+      internalID: -5231277605334084190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_078
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 35
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e5181b107367870800000000000000
+      internalID: 8680185812215750299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_079
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 35
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7504d0a4252648c30800000000000000
+      internalID: 4360718444770705495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_080
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 35
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269d362e614b1ccd0800000000000000
+      internalID: -2539550704479774366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_081
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 35
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7861ead9ab21a00800000000000000
+      internalID: 725847676353415110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_082
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 35
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec62478d3f194e80800000000000000
+      internalID: -8193983697901163293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_earth_spike_083
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 35
+        width: 272
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98e31884dfddaa60800000000000000
+      internalID: 7687046242900371611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pfx_earth_spike_0: -7981398658922135663
+      pfx_earth_spike_000: -7760728809688961720
+      pfx_earth_spike_001: 193832170204629202
+      pfx_earth_spike_002: -2402699190076500854
+      pfx_earth_spike_003: -6947086389457083596
+      pfx_earth_spike_004: -7815089952182643396
+      pfx_earth_spike_005: 5204020111001796423
+      pfx_earth_spike_006: 4701487494613622619
+      pfx_earth_spike_007: 5085073879713040507
+      pfx_earth_spike_008: 9092135587352402650
+      pfx_earth_spike_009: 5900905705167246454
+      pfx_earth_spike_010: -5186392749524345041
+      pfx_earth_spike_011: -3026838400327999254
+      pfx_earth_spike_012: 1437491977842857400
+      pfx_earth_spike_013: 6588421739664828678
+      pfx_earth_spike_014: 6112286253930528065
+      pfx_earth_spike_015: 7378398727394503399
+      pfx_earth_spike_016: -1976776067351778796
+      pfx_earth_spike_017: 5516508762228969023
+      pfx_earth_spike_018: 8227908643605994947
+      pfx_earth_spike_019: 2989943546851658547
+      pfx_earth_spike_020: -386993221204288034
+      pfx_earth_spike_021: -5084246956210491711
+      pfx_earth_spike_022: -1689070793795824062
+      pfx_earth_spike_023: 6979154445837182935
+      pfx_earth_spike_024: -7850818945061649342
+      pfx_earth_spike_025: 1352137690397944115
+      pfx_earth_spike_026: -7890162072113776969
+      pfx_earth_spike_027: -639796589825078755
+      pfx_earth_spike_028: 2986489672522027814
+      pfx_earth_spike_029: 5803377670918877231
+      pfx_earth_spike_030: -8007142860882911670
+      pfx_earth_spike_031: 5466207315625287448
+      pfx_earth_spike_032: 1584541451977226545
+      pfx_earth_spike_033: -2438847982928430113
+      pfx_earth_spike_034: 8141132318530064978
+      pfx_earth_spike_035: 3940024862278559942
+      pfx_earth_spike_036: 1061431351881471808
+      pfx_earth_spike_037: -3226901963433508695
+      pfx_earth_spike_038: -7904803560045752738
+      pfx_earth_spike_039: -6504813505496125465
+      pfx_earth_spike_040: 1192672732095087551
+      pfx_earth_spike_041: -6268919505638648638
+      pfx_earth_spike_042: -5325982997442847358
+      pfx_earth_spike_043: 5179521537822103733
+      pfx_earth_spike_044: -8446817925610372026
+      pfx_earth_spike_045: 7889719818056928657
+      pfx_earth_spike_046: 2153226997390686740
+      pfx_earth_spike_047: 6795122707240192211
+      pfx_earth_spike_048: -9036405950755019508
+      pfx_earth_spike_049: 4960903178080675172
+      pfx_earth_spike_050: 2756527976735550633
+      pfx_earth_spike_051: 8392574418157272200
+      pfx_earth_spike_052: -666921581561972037
+      pfx_earth_spike_053: -1467994074591022194
+      pfx_earth_spike_054: -6750009023182994909
+      pfx_earth_spike_055: -3325081889464123823
+      pfx_earth_spike_056: -8501361746495122586
+      pfx_earth_spike_057: -4240273674940041651
+      pfx_earth_spike_058: -7691628083315327772
+      pfx_earth_spike_059: -4887992552761578729
+      pfx_earth_spike_060: -609790850558155588
+      pfx_earth_spike_061: 2706177414677703781
+      pfx_earth_spike_062: 5031943965695373004
+      pfx_earth_spike_063: 8390229220157760935
+      pfx_earth_spike_064: -4766511373993338348
+      pfx_earth_spike_065: 3327532449562261271
+      pfx_earth_spike_066: 4326708626191489637
+      pfx_earth_spike_067: 6740518483841576907
+      pfx_earth_spike_068: -1230092351443055131
+      pfx_earth_spike_069: -3036656655241416642
+      pfx_earth_spike_070: -2916672361073033021
+      pfx_earth_spike_071: 8771370968582060984
+      pfx_earth_spike_072: 6198278985862599754
+      pfx_earth_spike_073: 2403394915124678636
+      pfx_earth_spike_074: 2883581593631451977
+      pfx_earth_spike_075: -3402180069400882012
+      pfx_earth_spike_076: 134718950443054529
+      pfx_earth_spike_077: -5231277605334084190
+      pfx_earth_spike_078: 8680185812215750299
+      pfx_earth_spike_079: 4360718444770705495
+      pfx_earth_spike_080: -2539550704479774366
+      pfx_earth_spike_081: 725847676353415110
+      pfx_earth_spike_082: -8193983697901163293
+      pfx_earth_spike_083: 7687046242900371611
+      pfx_earth_spike_1: -2585696615425296926
+      pfx_earth_spike_10: -2671172737692244922
+      pfx_earth_spike_100: 6388187298489695572
+      pfx_earth_spike_101: 4886933262580297427
+      pfx_earth_spike_102: 7612508216075467796
+      pfx_earth_spike_103: -5540083486655689831
+      pfx_earth_spike_104: -8293203605765528883
+      pfx_earth_spike_105: 8218243061239818356
+      pfx_earth_spike_106: 5899032545484274172
+      pfx_earth_spike_107: 4554639084996016031
+      pfx_earth_spike_108: -3707466496845994347
+      pfx_earth_spike_109: -1867255126293200036
+      pfx_earth_spike_11: 9126173822673864746
+      pfx_earth_spike_110: 6425652736057702414
+      pfx_earth_spike_111: 8520303867164792603
+      pfx_earth_spike_112: -887248146333867291
+      pfx_earth_spike_113: -2169603349791919912
+      pfx_earth_spike_114: -6723228128191327660
+      pfx_earth_spike_115: -349389233164406920
+      pfx_earth_spike_116: -2098564647686363114
+      pfx_earth_spike_117: -3507002512724527218
+      pfx_earth_spike_118: 1376270436755533540
+      pfx_earth_spike_119: -4719369679187509331
+      pfx_earth_spike_12: 9034614268616417104
+      pfx_earth_spike_120: 9052666961267874645
+      pfx_earth_spike_121: 6739074827364931806
+      pfx_earth_spike_122: -525746475209384799
+      pfx_earth_spike_123: -5140120865320938689
+      pfx_earth_spike_124: -7556073673091103950
+      pfx_earth_spike_125: -6467249433494028928
+      pfx_earth_spike_126: -6829216441559316431
+      pfx_earth_spike_127: 4554520065795987138
+      pfx_earth_spike_128: -5524678788321800000
+      pfx_earth_spike_129: -6598262764576197627
+      pfx_earth_spike_13: -7238400925430502517
+      pfx_earth_spike_130: -7480520495959915312
+      pfx_earth_spike_131: -4742532469613356304
+      pfx_earth_spike_132: 2503277772847370695
+      pfx_earth_spike_133: -8498844135729205875
+      pfx_earth_spike_134: -6658395971869638762
+      pfx_earth_spike_135: -8499286173628292526
+      pfx_earth_spike_136: -7489191520457873897
+      pfx_earth_spike_137: 4086631574470017615
+      pfx_earth_spike_138: -5677993954107918054
+      pfx_earth_spike_139: 5298892295092333948
+      pfx_earth_spike_14: -3270598256643791530
+      pfx_earth_spike_140: -4936687764587000640
+      pfx_earth_spike_141: 12262851867829803
+      pfx_earth_spike_142: 7770056472764162406
+      pfx_earth_spike_143: 4177725076768709562
+      pfx_earth_spike_144: -6793210783907505356
+      pfx_earth_spike_145: 302366726066067793
+      pfx_earth_spike_146: 415383125898108723
+      pfx_earth_spike_147: 7689856119729300800
+      pfx_earth_spike_148: -5680496459545020374
+      pfx_earth_spike_149: 6547677615157507196
+      pfx_earth_spike_15: 5310286226805891064
+      pfx_earth_spike_150: -5542085444544247803
+      pfx_earth_spike_151: -8124111002025338893
+      pfx_earth_spike_152: -4577938585349740595
+      pfx_earth_spike_153: 8650373795031933181
+      pfx_earth_spike_154: -1911093745760115829
+      pfx_earth_spike_155: -7866860114649377100
+      pfx_earth_spike_156: 5820719330824970998
+      pfx_earth_spike_157: -2901175174107030375
+      pfx_earth_spike_158: 6225642951682268291
+      pfx_earth_spike_159: -8888198879435811807
+      pfx_earth_spike_16: -7767613756148644721
+      pfx_earth_spike_160: -1837529702070611956
+      pfx_earth_spike_161: -8716638063079171093
+      pfx_earth_spike_162: -6197827940277562957
+      pfx_earth_spike_163: -4144002030254114649
+      pfx_earth_spike_164: -3593120193475748021
+      pfx_earth_spike_165: 8984826858877220323
+      pfx_earth_spike_166: 8099193190592755964
+      pfx_earth_spike_167: -2791967707059039363
+      pfx_earth_spike_168: 5944532991370360082
+      pfx_earth_spike_169: 7802376253312209817
+      pfx_earth_spike_17: -7138965307358415509
+      pfx_earth_spike_170: 2226554406789209812
+      pfx_earth_spike_171: 2862892242969844291
+      pfx_earth_spike_172: 3513022776120519529
+      pfx_earth_spike_173: -8034292746486126804
+      pfx_earth_spike_174: -6662588010427660159
+      pfx_earth_spike_175: 3323101335904298075
+      pfx_earth_spike_176: -3294174656266659652
+      pfx_earth_spike_177: -7640558883730608800
+      pfx_earth_spike_178: -177934686364817811
+      pfx_earth_spike_179: -2481365198526490407
+      pfx_earth_spike_18: 1073895039703048403
+      pfx_earth_spike_180: -6500995746704988249
+      pfx_earth_spike_181: -5079149607490496448
+      pfx_earth_spike_182: 3921854819201759745
+      pfx_earth_spike_183: 3363194064083723831
+      pfx_earth_spike_184: -881170806134351863
+      pfx_earth_spike_185: -3245204381247036416
+      pfx_earth_spike_186: -6549513030212931642
+      pfx_earth_spike_187: 464658749806848011
+      pfx_earth_spike_188: 9104637772728800533
+      pfx_earth_spike_189: 7259717826819875943
+      pfx_earth_spike_19: 5650070037742863086
+      pfx_earth_spike_190: 7864684899238610258
+      pfx_earth_spike_191: 8153324049087413238
+      pfx_earth_spike_192: -6516662402701936155
+      pfx_earth_spike_193: 5922770102049133865
+      pfx_earth_spike_194: -1476661978255990857
+      pfx_earth_spike_195: -3084209773494732440
+      pfx_earth_spike_196: 3325509966863651742
+      pfx_earth_spike_197: 6358966493756541933
+      pfx_earth_spike_198: -3741623107546057143
+      pfx_earth_spike_199: 3888495547556338681
+      pfx_earth_spike_2: 4341696456334500719
+      pfx_earth_spike_20: 4303150157040374128
+      pfx_earth_spike_200: -2697421028444629424
+      pfx_earth_spike_201: 8542225591064133103
+      pfx_earth_spike_202: -6674707514232311130
+      pfx_earth_spike_203: 7523760924949403261
+      pfx_earth_spike_204: -5847932134679511357
+      pfx_earth_spike_205: -4847273025414393235
+      pfx_earth_spike_206: -1333856520111242856
+      pfx_earth_spike_207: 6813432749782505216
+      pfx_earth_spike_208: -3524266719679489478
+      pfx_earth_spike_209: 3186297499962519075
+      pfx_earth_spike_21: 6589907494515370633
+      pfx_earth_spike_210: -1068040490612549222
+      pfx_earth_spike_211: -3511436450568793148
+      pfx_earth_spike_212: 8696151255654169237
+      pfx_earth_spike_213: 1735826538582508522
+      pfx_earth_spike_214: -493788906781010304
+      pfx_earth_spike_215: -2471103960410051186
+      pfx_earth_spike_216: -7620897882146699852
+      pfx_earth_spike_217: -7972680576271604455
+      pfx_earth_spike_218: -1725209639775357842
+      pfx_earth_spike_219: -8232129111026279443
+      pfx_earth_spike_22: 7589250398836644666
+      pfx_earth_spike_220: 6954922715676403425
+      pfx_earth_spike_221: 7102418302299583967
+      pfx_earth_spike_222: -556727991286622228
+      pfx_earth_spike_223: 6439125935159402850
+      pfx_earth_spike_224: 7241021142002891872
+      pfx_earth_spike_225: -2317632161425918369
+      pfx_earth_spike_226: -3823800835562303988
+      pfx_earth_spike_227: 6376848211736801672
+      pfx_earth_spike_228: -7914363304446791806
+      pfx_earth_spike_229: 9042383925429010064
+      pfx_earth_spike_23: 3451883068205182930
+      pfx_earth_spike_230: 7260627708821343727
+      pfx_earth_spike_231: -7816680117788804431
+      pfx_earth_spike_232: 3527816970710535252
+      pfx_earth_spike_233: 8426436349095270372
+      pfx_earth_spike_234: 6120845415560783127
+      pfx_earth_spike_235: 7196294692589745234
+      pfx_earth_spike_236: -5903303238465148042
+      pfx_earth_spike_237: 6495921405205500614
+      pfx_earth_spike_238: -1376719477943809929
+      pfx_earth_spike_239: 7854487574519994387
+      pfx_earth_spike_24: 2325769148377809134
+      pfx_earth_spike_240: -9045461935186622991
+      pfx_earth_spike_241: 2238116647112049543
+      pfx_earth_spike_242: 7157811352979774368
+      pfx_earth_spike_243: 3710214874090564961
+      pfx_earth_spike_244: -7501926511473554834
+      pfx_earth_spike_245: -6342204792735721636
+      pfx_earth_spike_246: -2440075208516863252
+      pfx_earth_spike_247: 1135195397182730109
+      pfx_earth_spike_248: -8073956150593509389
+      pfx_earth_spike_249: -4489786972618865788
+      pfx_earth_spike_25: 8995079148796923925
+      pfx_earth_spike_250: 11935505631463601
+      pfx_earth_spike_251: -2989543784506414545
+      pfx_earth_spike_252: 2505057838497586047
+      pfx_earth_spike_253: -6429445972586015290
+      pfx_earth_spike_254: -577950849089940202
+      pfx_earth_spike_255: -1975662355770460842
+      pfx_earth_spike_256: 4006483870316508171
+      pfx_earth_spike_257: 348723797275177484
+      pfx_earth_spike_258: -6130255415197700141
+      pfx_earth_spike_259: -7205835510653172985
+      pfx_earth_spike_26: -2508717981235961217
+      pfx_earth_spike_260: -4501812521835114252
+      pfx_earth_spike_261: 1892414659369841825
+      pfx_earth_spike_262: 1696945838434246100
+      pfx_earth_spike_263: 3195101582107936953
+      pfx_earth_spike_264: -8801798809761184566
+      pfx_earth_spike_265: 9147633324393623495
+      pfx_earth_spike_266: 3623995193136308932
+      pfx_earth_spike_267: -1501409333716373220
+      pfx_earth_spike_268: 605552346220823895
+      pfx_earth_spike_269: -4712603475052479662
+      pfx_earth_spike_27: 207003090250446541
+      pfx_earth_spike_270: -803989379951664815
+      pfx_earth_spike_271: -5745640406362275034
+      pfx_earth_spike_272: 8208923941809349510
+      pfx_earth_spike_273: -6883515941770827608
+      pfx_earth_spike_274: -6590312275301882612
+      pfx_earth_spike_275: -374918940513478604
+      pfx_earth_spike_276: 8280452250624448044
+      pfx_earth_spike_277: -2760945047250449139
+      pfx_earth_spike_278: -4901652322737000087
+      pfx_earth_spike_279: 8366035895884511866
+      pfx_earth_spike_28: -2125716222726137304
+      pfx_earth_spike_280: 5593842227807420218
+      pfx_earth_spike_281: 8873379346659879049
+      pfx_earth_spike_282: -6538688034297795972
+      pfx_earth_spike_283: 6213837819700064151
+      pfx_earth_spike_284: 4826693435497864031
+      pfx_earth_spike_285: 217222576469254378
+      pfx_earth_spike_286: 2813241372281463607
+      pfx_earth_spike_287: -8968442837538414341
+      pfx_earth_spike_288: 5033592495722201523
+      pfx_earth_spike_289: 5322406614234582705
+      pfx_earth_spike_29: 7787703480058808962
+      pfx_earth_spike_290: -3097164462815637917
+      pfx_earth_spike_291: -4806772570825310862
+      pfx_earth_spike_292: 6595764503378431443
+      pfx_earth_spike_293: 4012226865111165812
+      pfx_earth_spike_294: 8786130890405493737
+      pfx_earth_spike_295: 2406686384650759176
+      pfx_earth_spike_296: -3663983305337572704
+      pfx_earth_spike_297: 2535745290204112763
+      pfx_earth_spike_298: -5232769528163264806
+      pfx_earth_spike_299: -1661545354379184315
+      pfx_earth_spike_3: -6226823606243170721
+      pfx_earth_spike_30: -1407104823227222861
+      pfx_earth_spike_300: -6575499311837664478
+      pfx_earth_spike_301: 5853041284275793607
+      pfx_earth_spike_302: -5386119087283992166
+      pfx_earth_spike_303: 6248514523419871079
+      pfx_earth_spike_304: -6348253767780986848
+      pfx_earth_spike_305: 1426540570668536697
+      pfx_earth_spike_306: -6599072471030813579
+      pfx_earth_spike_307: -692375959785370519
+      pfx_earth_spike_308: 6588014002516967273
+      pfx_earth_spike_309: 4449794180555254228
+      pfx_earth_spike_31: 6187847951871404201
+      pfx_earth_spike_310: 2229090397170472303
+      pfx_earth_spike_311: -3890000219480897529
+      pfx_earth_spike_312: -2955903611543952120
+      pfx_earth_spike_313: -4511445781403789432
+      pfx_earth_spike_314: -2372513636006318043
+      pfx_earth_spike_315: -9145632533870479807
+      pfx_earth_spike_316: 292884467103642600
+      pfx_earth_spike_317: 119421109151093240
+      pfx_earth_spike_318: 9133186428646830088
+      pfx_earth_spike_319: -3080117389804961523
+      pfx_earth_spike_32: 3077174799078229041
+      pfx_earth_spike_320: -401929143753031153
+      pfx_earth_spike_321: -4384203086697946787
+      pfx_earth_spike_322: -8781545928232196725
+      pfx_earth_spike_323: -4043996528890125810
+      pfx_earth_spike_324: -5003999006990667990
+      pfx_earth_spike_325: 8572160022657554638
+      pfx_earth_spike_326: 428829884011155412
+      pfx_earth_spike_327: -6865661774309492219
+      pfx_earth_spike_328: 8094577235591763563
+      pfx_earth_spike_329: -1898039241597231342
+      pfx_earth_spike_33: 3917974281259517876
+      pfx_earth_spike_330: 3554028698713904516
+      pfx_earth_spike_331: -7888625687567854609
+      pfx_earth_spike_332: 2557684298064761734
+      pfx_earth_spike_333: 3020899485165101391
+      pfx_earth_spike_334: 7212495429798683346
+      pfx_earth_spike_335: 7382095493460914780
+      pfx_earth_spike_336: 1890229101043211364
+      pfx_earth_spike_337: 8182710219424782070
+      pfx_earth_spike_338: -7853179036721578046
+      pfx_earth_spike_339: 61985570562272041
+      pfx_earth_spike_34: 7520350784732210614
+      pfx_earth_spike_340: -4397544981763392051
+      pfx_earth_spike_341: -5363337718125303068
+      pfx_earth_spike_342: -5933805226393018768
+      pfx_earth_spike_343: -5089972860164332889
+      pfx_earth_spike_344: -5993057358610731128
+      pfx_earth_spike_345: 4630028527594079487
+      pfx_earth_spike_346: 505066239215472571
+      pfx_earth_spike_347: 5199573603539362791
+      pfx_earth_spike_348: 514251020144845765
+      pfx_earth_spike_349: 8228158705024806587
+      pfx_earth_spike_35: -5980462369297427894
+      pfx_earth_spike_350: 6072997573312833394
+      pfx_earth_spike_351: 2501817209537096339
+      pfx_earth_spike_352: 2535069056642680781
+      pfx_earth_spike_353: 1453622408754807845
+      pfx_earth_spike_354: -6029878847576097739
+      pfx_earth_spike_355: -5419670537938584406
+      pfx_earth_spike_356: 2172309745001512747
+      pfx_earth_spike_357: 5463962186045073211
+      pfx_earth_spike_358: -4818741468071215363
+      pfx_earth_spike_359: 8384067623049760983
+      pfx_earth_spike_36: -1897222478586835648
+      pfx_earth_spike_360: 2681944740771953292
+      pfx_earth_spike_361: -2765417155027711777
+      pfx_earth_spike_362: -486467193190848372
+      pfx_earth_spike_363: 1531042430012109970
+      pfx_earth_spike_364: -4177631518290031466
+      pfx_earth_spike_365: -969510645240028626
+      pfx_earth_spike_366: 3404825351111673597
+      pfx_earth_spike_367: -3819735552611237673
+      pfx_earth_spike_368: 906346847022905321
+      pfx_earth_spike_369: -4317859909485605540
+      pfx_earth_spike_37: 7172886571551700247
+      pfx_earth_spike_370: -4805666191303573003
+      pfx_earth_spike_371: 5575082657122871692
+      pfx_earth_spike_372: 251405087809421268
+      pfx_earth_spike_373: 4140322756652342085
+      pfx_earth_spike_374: -7195954402538132667
+      pfx_earth_spike_375: -3578952101328560535
+      pfx_earth_spike_376: -4177929187070312237
+      pfx_earth_spike_377: 1430386803005256113
+      pfx_earth_spike_378: 2173224521351689838
+      pfx_earth_spike_379: -4396554631764118450
+      pfx_earth_spike_38: -7989311021182879984
+      pfx_earth_spike_380: -8061006293131457130
+      pfx_earth_spike_381: 6957031340760242810
+      pfx_earth_spike_382: -3338251933854553324
+      pfx_earth_spike_383: 7444036501989705476
+      pfx_earth_spike_384: 7524881065829462808
+      pfx_earth_spike_385: 1120912135306253138
+      pfx_earth_spike_386: -7776203791756928522
+      pfx_earth_spike_387: 1345700326841853754
+      pfx_earth_spike_388: 4637202605765877006
+      pfx_earth_spike_389: 3495244634331306837
+      pfx_earth_spike_39: 403271326831475652
+      pfx_earth_spike_390: -6327797775441026359
+      pfx_earth_spike_391: 7006324082275559151
+      pfx_earth_spike_392: 4673194926415204656
+      pfx_earth_spike_393: 4329397709514488267
+      pfx_earth_spike_394: -3785811952327741915
+      pfx_earth_spike_395: 6288580833425139919
+      pfx_earth_spike_396: 5411797157684525277
+      pfx_earth_spike_397: 2219430523406217154
+      pfx_earth_spike_398: 1880240622730296714
+      pfx_earth_spike_399: 2375367998233430510
+      pfx_earth_spike_4: -5219241009843167152
+      pfx_earth_spike_40: 8017058238502007791
+      pfx_earth_spike_400: -692799557437738758
+      pfx_earth_spike_401: 6976238134049562140
+      pfx_earth_spike_402: -2860712559514498886
+      pfx_earth_spike_403: -2270683132082188578
+      pfx_earth_spike_404: 6882039614365577614
+      pfx_earth_spike_405: 8085460978005483395
+      pfx_earth_spike_406: 2324402890348363933
+      pfx_earth_spike_407: -6271960706753308965
+      pfx_earth_spike_408: 8316871797767409471
+      pfx_earth_spike_409: 5356126474217226247
+      pfx_earth_spike_41: 2849112370809483453
+      pfx_earth_spike_410: 6385457037393225414
+      pfx_earth_spike_411: 5444108942362008904
+      pfx_earth_spike_412: 4503185272630026283
+      pfx_earth_spike_413: -2006968014067082763
+      pfx_earth_spike_414: 802609895480154996
+      pfx_earth_spike_415: 6817148616653392818
+      pfx_earth_spike_416: 3375575316030794097
+      pfx_earth_spike_417: -2571044585951513641
+      pfx_earth_spike_418: -5547017794964743488
+      pfx_earth_spike_419: 2099044847352208237
+      pfx_earth_spike_42: 6956819044205642447
+      pfx_earth_spike_420: 3198344416365137616
+      pfx_earth_spike_421: -5725859380428433457
+      pfx_earth_spike_422: -354703209587474514
+      pfx_earth_spike_423: -3821374150799364286
+      pfx_earth_spike_424: -5435578300303457066
+      pfx_earth_spike_425: -8335189475113240651
+      pfx_earth_spike_426: -4610455104804020780
+      pfx_earth_spike_427: 768929681313623028
+      pfx_earth_spike_428: -5125699608124692354
+      pfx_earth_spike_429: 7369671544795743867
+      pfx_earth_spike_43: 4966174452690619817
+      pfx_earth_spike_430: -2993984845189473952
+      pfx_earth_spike_431: -8152187374974826643
+      pfx_earth_spike_432: 2025851231921195968
+      pfx_earth_spike_433: -343065419140395126
+      pfx_earth_spike_434: -684831398758472672
+      pfx_earth_spike_435: 2448017496744610858
+      pfx_earth_spike_436: 6935845248972569415
+      pfx_earth_spike_437: 1705308148570528110
+      pfx_earth_spike_438: -5569911623163128935
+      pfx_earth_spike_439: -4169999102413146085
+      pfx_earth_spike_44: 1735246358790845053
+      pfx_earth_spike_440: -5053162320983664834
+      pfx_earth_spike_441: -6946565839928616899
+      pfx_earth_spike_442: -1955995708180076994
+      pfx_earth_spike_443: 504036271990915008
+      pfx_earth_spike_444: -3287144082650840544
+      pfx_earth_spike_445: 6729317546656685267
+      pfx_earth_spike_446: 3296138729943442481
+      pfx_earth_spike_447: 2251421860956979714
+      pfx_earth_spike_448: -714820732116265584
+      pfx_earth_spike_449: -8437810113737938358
+      pfx_earth_spike_45: -2300868411384110577
+      pfx_earth_spike_450: -8889646590203926708
+      pfx_earth_spike_451: -851526393070932376
+      pfx_earth_spike_452: -6576340780678497099
+      pfx_earth_spike_453: 5531047644064368666
+      pfx_earth_spike_454: 6631279681540586113
+      pfx_earth_spike_455: 4040924538735530699
+      pfx_earth_spike_456: 6426400084386317330
+      pfx_earth_spike_457: 1884428922926104287
+      pfx_earth_spike_458: -4119452596244210734
+      pfx_earth_spike_459: -1656773987821649344
+      pfx_earth_spike_46: 1307272606858453468
+      pfx_earth_spike_460: 3709048718518464959
+      pfx_earth_spike_461: -1176501430005039510
+      pfx_earth_spike_462: 2607835872712894836
+      pfx_earth_spike_463: 3145140796040587735
+      pfx_earth_spike_464: -7871097497193498688
+      pfx_earth_spike_465: -865850433176188381
+      pfx_earth_spike_466: -479818188921261315
+      pfx_earth_spike_467: 1581100034335951463
+      pfx_earth_spike_468: 2882475311159621114
+      pfx_earth_spike_469: 3240821324783604153
+      pfx_earth_spike_47: -2295317424692655348
+      pfx_earth_spike_470: 4522825668425673291
+      pfx_earth_spike_471: 6433438801461160542
+      pfx_earth_spike_472: 8252591797820486281
+      pfx_earth_spike_473: -2457643327072208127
+      pfx_earth_spike_474: 528314552969693271
+      pfx_earth_spike_475: 1733167918598032789
+      pfx_earth_spike_476: -7633882690328180820
+      pfx_earth_spike_477: -1013608412281609596
+      pfx_earth_spike_478: 8661563996283557754
+      pfx_earth_spike_479: -8316224594954289632
+      pfx_earth_spike_48: 8134669154522242744
+      pfx_earth_spike_480: -3512766924907755570
+      pfx_earth_spike_481: -885587775211084688
+      pfx_earth_spike_482: -4459765061356393736
+      pfx_earth_spike_483: 938414680479250080
+      pfx_earth_spike_484: -8986402749956540155
+      pfx_earth_spike_485: 5415249334525858515
+      pfx_earth_spike_486: -4713802287854705773
+      pfx_earth_spike_487: -2454142202354697854
+      pfx_earth_spike_488: 1073892751399088537
+      pfx_earth_spike_489: -1377307738345574423
+      pfx_earth_spike_49: 3503909408538632122
+      pfx_earth_spike_490: -535674072411924135
+      pfx_earth_spike_491: 3374394370580971384
+      pfx_earth_spike_492: -5358172960630736449
+      pfx_earth_spike_493: 1017929678671857535
+      pfx_earth_spike_494: -2464289853246684975
+      pfx_earth_spike_495: -3958771480399084138
+      pfx_earth_spike_496: -7857408100825432088
+      pfx_earth_spike_497: 8947579076243805842
+      pfx_earth_spike_498: 9037702898565076463
+      pfx_earth_spike_499: 2205814120535923068
+      pfx_earth_spike_5: 2534171096916969696
+      pfx_earth_spike_50: -1030130247454863105
+      pfx_earth_spike_500: -2953354388479480188
+      pfx_earth_spike_501: -2160054904830929089
+      pfx_earth_spike_502: -6544086109223698387
+      pfx_earth_spike_503: -3813158298107420033
+      pfx_earth_spike_504: 6117496260827593853
+      pfx_earth_spike_505: -4098096679290042599
+      pfx_earth_spike_506: 1289716762044985990
+      pfx_earth_spike_507: 2508410432029422137
+      pfx_earth_spike_508: -3344434660796657973
+      pfx_earth_spike_509: -8636918557738976476
+      pfx_earth_spike_51: 1483410744272431748
+      pfx_earth_spike_510: 3952738124927338833
+      pfx_earth_spike_511: 2276273205654250057
+      pfx_earth_spike_512: 2643424943482922768
+      pfx_earth_spike_513: -3706913867130225415
+      pfx_earth_spike_514: 6820519198358725847
+      pfx_earth_spike_515: 2084873877919923497
+      pfx_earth_spike_516: 8987311461677625898
+      pfx_earth_spike_517: -574027186976949878
+      pfx_earth_spike_518: -2257016072615613319
+      pfx_earth_spike_519: -874831557177407833
+      pfx_earth_spike_52: -6841829828029070213
+      pfx_earth_spike_520: 1059204165131548685
+      pfx_earth_spike_521: -8908990326246291471
+      pfx_earth_spike_522: 5877297014917637149
+      pfx_earth_spike_523: -7145286451056185309
+      pfx_earth_spike_524: -2358205192774749875
+      pfx_earth_spike_525: 1878503112066512673
+      pfx_earth_spike_526: 1511258684431589105
+      pfx_earth_spike_527: 1963588983338535399
+      pfx_earth_spike_528: -179641115388585062
+      pfx_earth_spike_529: 6727072339192912234
+      pfx_earth_spike_53: -6130269333307805766
+      pfx_earth_spike_530: -5104579157570646543
+      pfx_earth_spike_531: -2981573714425626707
+      pfx_earth_spike_532: 659442125606749324
+      pfx_earth_spike_533: 6906746427111896117
+      pfx_earth_spike_534: -8783295975674093877
+      pfx_earth_spike_535: -1781264873473002120
+      pfx_earth_spike_536: -7692825317934979278
+      pfx_earth_spike_537: -5696238247132286578
+      pfx_earth_spike_54: -5887454026646438535
+      pfx_earth_spike_55: 4739527855114656916
+      pfx_earth_spike_56: -3549373137028498177
+      pfx_earth_spike_57: 1911079694871219499
+      pfx_earth_spike_58: 6049799245232173306
+      pfx_earth_spike_59: -8480243338066896382
+      pfx_earth_spike_6: 2739252365345795437
+      pfx_earth_spike_60: -1130582644812427182
+      pfx_earth_spike_61: 7225172083418999288
+      pfx_earth_spike_62: -7882982729889542313
+      pfx_earth_spike_63: 5638552222436984410
+      pfx_earth_spike_64: -3352545704772233438
+      pfx_earth_spike_65: -8965988760264220706
+      pfx_earth_spike_66: -8577320957447835384
+      pfx_earth_spike_67: -7433981052715727354
+      pfx_earth_spike_68: -3693540645957223399
+      pfx_earth_spike_69: -2680527632119676742
+      pfx_earth_spike_7: -9027187966274398490
+      pfx_earth_spike_70: -8243791615591111649
+      pfx_earth_spike_71: -8754240790620716700
+      pfx_earth_spike_72: -6067970434857346761
+      pfx_earth_spike_73: 8728237428276452127
+      pfx_earth_spike_74: -5221328350464900050
+      pfx_earth_spike_75: 2439439963803021968
+      pfx_earth_spike_76: 4897002832592342907
+      pfx_earth_spike_77: 5439593286872549686
+      pfx_earth_spike_78: -3239652899095065808
+      pfx_earth_spike_79: -4157284750470387134
+      pfx_earth_spike_8: -366388910634804029
+      pfx_earth_spike_80: 1459471572433539080
+      pfx_earth_spike_81: -920180110526483623
+      pfx_earth_spike_82: -7105550758940071738
+      pfx_earth_spike_83: 522456224229733313
+      pfx_earth_spike_84: -5739530418935560875
+      pfx_earth_spike_85: -3072520985272362816
+      pfx_earth_spike_86: 7213730165460382150
+      pfx_earth_spike_87: -4259003450209503406
+      pfx_earth_spike_88: 787439474775286051
+      pfx_earth_spike_89: 1828302709650373566
+      pfx_earth_spike_9: 5631232438089083484
+      pfx_earth_spike_90: 8158188766056594650
+      pfx_earth_spike_91: -8682337980011170007
+      pfx_earth_spike_92: -3008048858933204436
+      pfx_earth_spike_93: 3374892427517772100
+      pfx_earth_spike_94: 5821216009371204514
+      pfx_earth_spike_95: 5614832607783965778
+      pfx_earth_spike_96: -4336968389508209290
+      pfx_earth_spike_97: 5225938137808884390
+      pfx_earth_spike_98: -1337356350445332278
+      pfx_earth_spike_99: 5806582567356358282
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

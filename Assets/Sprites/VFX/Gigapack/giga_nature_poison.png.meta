@@ -1,0 +1,725 @@
+fileFormatVersion: 2
+guid: 5646bd6094fa63d4a98e4137e931b48a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8860428597107877344
+    second: giga_nature_poison_0
+  - first:
+      213: 2305837977998688057
+    second: giga_nature_poison_1
+  - first:
+      213: -4331090618207974037
+    second: giga_nature_poison_2
+  - first:
+      213: -7114374895893127805
+    second: giga_nature_poison_3
+  - first:
+      213: -1681811977608055765
+    second: giga_nature_poison_4
+  - first:
+      213: 1091977606188058728
+    second: giga_nature_poison_5
+  - first:
+      213: -8513472161408218372
+    second: giga_nature_poison_6
+  - first:
+      213: 3342696009267411192
+    second: giga_nature_poison_7
+  - first:
+      213: -6780694170561560910
+    second: giga_nature_poison_8
+  - first:
+      213: 7724745849196076200
+    second: giga_nature_poison_9
+  - first:
+      213: 6506183001063323751
+    second: giga_nature_poison_10
+  - first:
+      213: -7197671960055485583
+    second: giga_nature_poison_11
+  - first:
+      213: 7532221810961776927
+    second: giga_nature_poison_12
+  - first:
+      213: -4218875849917730700
+    second: giga_nature_poison_13
+  - first:
+      213: -6131296101344443398
+    second: giga_nature_poison_14
+  - first:
+      213: 1048628151521692988
+    second: giga_nature_poison_15
+  - first:
+      213: -2576157144573166264
+    second: giga_nature_poison_16
+  - first:
+      213: 1056225022912880064
+    second: giga_nature_poison_17
+  - first:
+      213: -2641966046752710969
+    second: giga_nature_poison_18
+  - first:
+      213: -2315297566170989740
+    second: giga_nature_poison_19
+  - first:
+      213: 6284708114136989635
+    second: giga_nature_poison_20
+  - first:
+      213: 448921497550429629
+    second: giga_nature_poison_21
+  - first:
+      213: -825061667323404722
+    second: giga_nature_poison_22
+  - first:
+      213: -4873044172849261881
+    second: giga_nature_poison_23
+  - first:
+      213: -2985364971281306139
+    second: giga_nature_poison_24
+  - first:
+      213: 5446362052089643301
+    second: giga_nature_poison_25
+  - first:
+      213: 86946975715657859
+    second: giga_nature_poison_26
+  - first:
+      213: 3074266882869099497
+    second: giga_nature_poison_27
+  - first:
+      213: -1069956372967338523
+    second: giga_nature_poison_28
+  - first:
+      213: 1456030029525019904
+    second: giga_nature_poison_29
+  - first:
+      213: -4330775608642856654
+    second: giga_nature_poison_30
+  - first:
+      213: 7477706602843041087
+    second: giga_nature_poison_31
+  - first:
+      213: 4971272990608759585
+    second: giga_nature_poison_32
+  - first:
+      213: 410901439659228921
+    second: giga_nature_poison_33
+  - first:
+      213: -4859738286167833853
+    second: giga_nature_poison_34
+  - first:
+      213: 1895393264016812039
+    second: giga_nature_poison_35
+  - first:
+      213: -6090218021312820323
+    second: giga_nature_poison_36
+  - first:
+      213: -3020745108807573101
+    second: giga_nature_poison_37
+  - first:
+      213: -924727460772664529
+    second: giga_nature_poison_38
+  - first:
+      213: 2106092887298904794
+    second: giga_nature_poison_39
+  - first:
+      213: -8316280107520141576
+    second: giga_nature_poison_40
+  - first:
+      213: 7783049125053656448
+    second: giga_nature_poison_000
+  - first:
+      213: 4001629496091131650
+    second: giga_nature_poison_001
+  - first:
+      213: 148490999191687148
+    second: giga_nature_poison_002
+  - first:
+      213: 141296289909833488
+    second: giga_nature_poison_003
+  - first:
+      213: 8372225427016850857
+    second: giga_nature_poison_004
+  - first:
+      213: 532497263647236849
+    second: giga_nature_poison_005
+  - first:
+      213: 7903359922686370596
+    second: giga_nature_poison_006
+  - first:
+      213: -1466188604745235947
+    second: giga_nature_poison_007
+  - first:
+      213: 8751614449763112903
+    second: giga_nature_poison_008
+  - first:
+      213: 5161821420494029239
+    second: giga_nature_poison_009
+  - first:
+      213: -6649807781385553267
+    second: giga_nature_poison_010
+  - first:
+      213: -5557348825013002525
+    second: giga_nature_poison_011
+  - first:
+      213: 946011606220100685
+    second: giga_nature_poison_012
+  - first:
+      213: -311703996539365354
+    second: giga_nature_poison_013
+  - first:
+      213: 4784376012567102521
+    second: giga_nature_poison_014
+  - first:
+      213: 3467335323832105083
+    second: giga_nature_poison_015
+  - first:
+      213: -9190491855352913156
+    second: giga_nature_poison_016
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: giga_nature_poison_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08dec3061f1f20c60800000000000000
+      internalID: 7783049125053656448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_001
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fbc3d33d4a88730800000000000000
+      internalID: 4001629496091131650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_002
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefc92be6cb8f0200800000000000000
+      internalID: 148490999191687148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_003
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ff7202a3cf5f100800000000000000
+      internalID: 141296289909833488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_004
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad15dcfaae103470800000000000000
+      internalID: 8372225427016850857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_005
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2af83a07fc36700800000000000000
+      internalID: 532497263647236849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_006
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423a7c3d9ff5ead60800000000000000
+      internalID: 7903359922686370596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_007
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5124f607b3d07abe0800000000000000
+      internalID: -1466188604745235947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_008
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c75e4959faf37970800000000000000
+      internalID: 8751614449763112903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_009
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b18c82cb3972a740800000000000000
+      internalID: 5161821420494029239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_010
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ab2e51e0327b3a0800000000000000
+      internalID: -6649807781385553267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_011
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee5a2010b450e2b0800000000000000
+      internalID: -5557348825013002525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_012
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44552e2b88e02d00800000000000000
+      internalID: 946011606220100685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_013
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618933bddda9cabf0800000000000000
+      internalID: -311703996539365354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_014
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93446fc72a4856240800000000000000
+      internalID: 4784376012567102521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_015
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b783d263b137e1030800000000000000
+      internalID: 3467335323832105083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_nature_poison_016
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2a192d950d47080800000000000000
+      internalID: -9190491855352913156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      giga_nature_poison_0: -8860428597107877344
+      giga_nature_poison_000: 7783049125053656448
+      giga_nature_poison_001: 4001629496091131650
+      giga_nature_poison_002: 148490999191687148
+      giga_nature_poison_003: 141296289909833488
+      giga_nature_poison_004: 8372225427016850857
+      giga_nature_poison_005: 532497263647236849
+      giga_nature_poison_006: 7903359922686370596
+      giga_nature_poison_007: -1466188604745235947
+      giga_nature_poison_008: 8751614449763112903
+      giga_nature_poison_009: 5161821420494029239
+      giga_nature_poison_010: -6649807781385553267
+      giga_nature_poison_011: -5557348825013002525
+      giga_nature_poison_012: 946011606220100685
+      giga_nature_poison_013: -311703996539365354
+      giga_nature_poison_014: 4784376012567102521
+      giga_nature_poison_015: 3467335323832105083
+      giga_nature_poison_016: -9190491855352913156
+      giga_nature_poison_1: 2305837977998688057
+      giga_nature_poison_10: 6506183001063323751
+      giga_nature_poison_11: -7197671960055485583
+      giga_nature_poison_12: 7532221810961776927
+      giga_nature_poison_13: -4218875849917730700
+      giga_nature_poison_14: -6131296101344443398
+      giga_nature_poison_15: 1048628151521692988
+      giga_nature_poison_16: -2576157144573166264
+      giga_nature_poison_17: 1056225022912880064
+      giga_nature_poison_18: -2641966046752710969
+      giga_nature_poison_19: -2315297566170989740
+      giga_nature_poison_2: -4331090618207974037
+      giga_nature_poison_20: 6284708114136989635
+      giga_nature_poison_21: 448921497550429629
+      giga_nature_poison_22: -825061667323404722
+      giga_nature_poison_23: -4873044172849261881
+      giga_nature_poison_24: -2985364971281306139
+      giga_nature_poison_25: 5446362052089643301
+      giga_nature_poison_26: 86946975715657859
+      giga_nature_poison_27: 3074266882869099497
+      giga_nature_poison_28: -1069956372967338523
+      giga_nature_poison_29: 1456030029525019904
+      giga_nature_poison_3: -7114374895893127805
+      giga_nature_poison_30: -4330775608642856654
+      giga_nature_poison_31: 7477706602843041087
+      giga_nature_poison_32: 4971272990608759585
+      giga_nature_poison_33: 410901439659228921
+      giga_nature_poison_34: -4859738286167833853
+      giga_nature_poison_35: 1895393264016812039
+      giga_nature_poison_36: -6090218021312820323
+      giga_nature_poison_37: -3020745108807573101
+      giga_nature_poison_38: -924727460772664529
+      giga_nature_poison_39: 2106092887298904794
+      giga_nature_poison_4: -1681811977608055765
+      giga_nature_poison_40: -8316280107520141576
+      giga_nature_poison_5: 1091977606188058728
+      giga_nature_poison_6: -8513472161408218372
+      giga_nature_poison_7: 3342696009267411192
+      giga_nature_poison_8: -6780694170561560910
+      giga_nature_poison_9: 7724745849196076200
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

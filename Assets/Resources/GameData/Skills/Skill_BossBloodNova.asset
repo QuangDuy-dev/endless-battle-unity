@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_BossBloodNova
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: skill_boss_blood_nova
+  skillName: Blood Nova
+  description: Devastating sky-strike Boss explosion.
+  icon: {fileID: 0}
+  category: 2
+  weight: 1
+  castDuration: 1
+  cooldownDuration: 3.6
+  hitCount: 2
+  delayBetweenHits: 0.1
+  targetFilter: {fileID: 11400000, guid: 2b9ceca4cd825ea40836b837bd3fea1b, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 61bf5b7f402901343b8c575db9368805, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: 7e607fbc3de2cbc44a9a21ac2d760729, type: 2}
+  - {fileID: 11400000, guid: a919651844832434ea1b30b6f85ce0fb, type: 2}
+  visualAudio: {fileID: 11400000, guid: 922bfffa35ac9ba45bcc72955fb8d1f1, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

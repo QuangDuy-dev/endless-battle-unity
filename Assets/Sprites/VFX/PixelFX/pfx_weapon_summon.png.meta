@@ -1,0 +1,1527 @@
+fileFormatVersion: 2
+guid: 8b2a58270fe3ad646ad14520bbeba82a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9145001381118405355
+    second: pfx_weapon_summon_0
+  - first:
+      213: -8225357279842457174
+    second: pfx_weapon_summon_1
+  - first:
+      213: -3435778038234162671
+    second: pfx_weapon_summon_2
+  - first:
+      213: -4134728222863309608
+    second: pfx_weapon_summon_3
+  - first:
+      213: 4631929715775440524
+    second: pfx_weapon_summon_4
+  - first:
+      213: -2528979006446058770
+    second: pfx_weapon_summon_5
+  - first:
+      213: 8405554284591606288
+    second: pfx_weapon_summon_6
+  - first:
+      213: 7866992477269706795
+    second: pfx_weapon_summon_7
+  - first:
+      213: -8752766041584125532
+    second: pfx_weapon_summon_8
+  - first:
+      213: -4824251347078565631
+    second: pfx_weapon_summon_9
+  - first:
+      213: 436302109348914504
+    second: pfx_weapon_summon_10
+  - first:
+      213: -5558943230360490120
+    second: pfx_weapon_summon_11
+  - first:
+      213: 6225436320159267669
+    second: pfx_weapon_summon_12
+  - first:
+      213: 2248657957175991909
+    second: pfx_weapon_summon_13
+  - first:
+      213: 5525071203663307107
+    second: pfx_weapon_summon_14
+  - first:
+      213: -8885496080298479755
+    second: pfx_weapon_summon_15
+  - first:
+      213: 2035024585502127180
+    second: pfx_weapon_summon_16
+  - first:
+      213: -3691339779176493770
+    second: pfx_weapon_summon_17
+  - first:
+      213: -980364059348486189
+    second: pfx_weapon_summon_18
+  - first:
+      213: 3782350134061143580
+    second: pfx_weapon_summon_19
+  - first:
+      213: 1039416206944925115
+    second: pfx_weapon_summon_20
+  - first:
+      213: -3530469185877685457
+    second: pfx_weapon_summon_21
+  - first:
+      213: 2040071426590542879
+    second: pfx_weapon_summon_22
+  - first:
+      213: 4456105951399841161
+    second: pfx_weapon_summon_23
+  - first:
+      213: 5567752634099966937
+    second: pfx_weapon_summon_24
+  - first:
+      213: -6719899071359923300
+    second: pfx_weapon_summon_25
+  - first:
+      213: 419616544401250172
+    second: pfx_weapon_summon_26
+  - first:
+      213: 7777572321901013298
+    second: pfx_weapon_summon_27
+  - first:
+      213: 7121427171619401446
+    second: pfx_weapon_summon_28
+  - first:
+      213: 464896677867970096
+    second: pfx_weapon_summon_29
+  - first:
+      213: 6951598056166257905
+    second: pfx_weapon_summon_30
+  - first:
+      213: 4779970462796012457
+    second: pfx_weapon_summon_31
+  - first:
+      213: 1045540774817023491
+    second: pfx_weapon_summon_32
+  - first:
+      213: -5379718739700629635
+    second: pfx_weapon_summon_33
+  - first:
+      213: 6335409615847817649
+    second: pfx_weapon_summon_34
+  - first:
+      213: -3111554620702094248
+    second: pfx_weapon_summon_35
+  - first:
+      213: 7631476692881093919
+    second: pfx_weapon_summon_36
+  - first:
+      213: -6126422139289373415
+    second: pfx_weapon_summon_37
+  - first:
+      213: 4822222007585054150
+    second: pfx_weapon_summon_38
+  - first:
+      213: -7176649080630787108
+    second: pfx_weapon_summon_39
+  - first:
+      213: 5874266542917010835
+    second: pfx_weapon_summon_40
+  - first:
+      213: -7652149870338213326
+    second: pfx_weapon_summon_41
+  - first:
+      213: -4127774599594860971
+    second: pfx_weapon_summon_42
+  - first:
+      213: -8914533393248645213
+    second: pfx_weapon_summon_43
+  - first:
+      213: -5327325553748114902
+    second: pfx_weapon_summon_44
+  - first:
+      213: 8322367077911675379
+    second: pfx_weapon_summon_45
+  - first:
+      213: 976944260799001406
+    second: pfx_weapon_summon_46
+  - first:
+      213: -7606138496445548062
+    second: pfx_weapon_summon_47
+  - first:
+      213: -5949946429768774763
+    second: pfx_weapon_summon_48
+  - first:
+      213: 7314414279004984006
+    second: pfx_weapon_summon_49
+  - first:
+      213: -9070018308539798117
+    second: pfx_weapon_summon_50
+  - first:
+      213: 4832495481062590264
+    second: pfx_weapon_summon_51
+  - first:
+      213: 8455732551242301177
+    second: pfx_weapon_summon_52
+  - first:
+      213: 416009446922112365
+    second: pfx_weapon_summon_53
+  - first:
+      213: 6290858172633334910
+    second: pfx_weapon_summon_54
+  - first:
+      213: -166371154115837231
+    second: pfx_weapon_summon_55
+  - first:
+      213: 6427169155926190872
+    second: pfx_weapon_summon_56
+  - first:
+      213: -5465232470001260216
+    second: pfx_weapon_summon_57
+  - first:
+      213: 7711484218880720487
+    second: pfx_weapon_summon_58
+  - first:
+      213: -4576760007944374620
+    second: pfx_weapon_summon_59
+  - first:
+      213: 5918491804674138994
+    second: pfx_weapon_summon_60
+  - first:
+      213: -5533744433683632100
+    second: pfx_weapon_summon_61
+  - first:
+      213: -2563658402193640431
+    second: pfx_weapon_summon_62
+  - first:
+      213: -4968341918452887188
+    second: pfx_weapon_summon_63
+  - first:
+      213: -1833883592883593293
+    second: pfx_weapon_summon_64
+  - first:
+      213: -8081023961194750119
+    second: pfx_weapon_summon_65
+  - first:
+      213: -9210025110982890309
+    second: pfx_weapon_summon_66
+  - first:
+      213: 7521203900748408496
+    second: pfx_weapon_summon_67
+  - first:
+      213: 4159768654464419061
+    second: pfx_weapon_summon_68
+  - first:
+      213: 6332151666786388646
+    second: pfx_weapon_summon_69
+  - first:
+      213: 2990511091477528232
+    second: pfx_weapon_summon_70
+  - first:
+      213: 4994670471552874662
+    second: pfx_weapon_summon_71
+  - first:
+      213: -4299028333818419458
+    second: pfx_weapon_summon_72
+  - first:
+      213: 5533520015034548335
+    second: pfx_weapon_summon_73
+  - first:
+      213: -9056458611979692871
+    second: pfx_weapon_summon_74
+  - first:
+      213: -6880922641503045322
+    second: pfx_weapon_summon_75
+  - first:
+      213: -1425110304702142096
+    second: pfx_weapon_summon_76
+  - first:
+      213: 7284066695324785698
+    second: pfx_weapon_summon_77
+  - first:
+      213: 8390040908441065353
+    second: pfx_weapon_summon_78
+  - first:
+      213: -5648272555207062376
+    second: pfx_weapon_summon_79
+  - first:
+      213: 3156927970056623369
+    second: pfx_weapon_summon_80
+  - first:
+      213: 7065624519746052573
+    second: pfx_weapon_summon_81
+  - first:
+      213: -2569287038424977454
+    second: pfx_weapon_summon_82
+  - first:
+      213: 1696300711037060646
+    second: pfx_weapon_summon_83
+  - first:
+      213: -590642985235353144
+    second: pfx_weapon_summon_84
+  - first:
+      213: -901593809915906464
+    second: pfx_weapon_summon_85
+  - first:
+      213: 1989225621715745383
+    second: pfx_weapon_summon_86
+  - first:
+      213: -5131411232698292184
+    second: pfx_weapon_summon_87
+  - first:
+      213: -2240960030708934487
+    second: pfx_weapon_summon_88
+  - first:
+      213: 5909938119243089583
+    second: pfx_weapon_summon_89
+  - first:
+      213: -3868587913194691931
+    second: pfx_weapon_summon_90
+  - first:
+      213: 422066605363963176
+    second: pfx_weapon_summon_91
+  - first:
+      213: 9113921749392181131
+    second: pfx_weapon_summon_92
+  - first:
+      213: -2994274495235720334
+    second: pfx_weapon_summon_93
+  - first:
+      213: 2617020703184551032
+    second: pfx_weapon_summon_94
+  - first:
+      213: 1404306820560241335
+    second: pfx_weapon_summon_95
+  - first:
+      213: -4515584237411125572
+    second: pfx_weapon_summon_96
+  - first:
+      213: -3072805446631246774
+    second: pfx_weapon_summon_97
+  - first:
+      213: -5604190023642109274
+    second: pfx_weapon_summon_98
+  - first:
+      213: 7247046523309813106
+    second: pfx_weapon_summon_99
+  - first:
+      213: 275427173265693884
+    second: pfx_weapon_summon_100
+  - first:
+      213: -1253117743393593559
+    second: pfx_weapon_summon_101
+  - first:
+      213: -3530329307436837181
+    second: pfx_weapon_summon_102
+  - first:
+      213: -2666028197235212415
+    second: pfx_weapon_summon_103
+  - first:
+      213: 7131637639866125949
+    second: pfx_weapon_summon_104
+  - first:
+      213: -8350688357194288134
+    second: pfx_weapon_summon_105
+  - first:
+      213: -7499440819958116473
+    second: pfx_weapon_summon_106
+  - first:
+      213: 6705381422618361641
+    second: pfx_weapon_summon_107
+  - first:
+      213: 5799384472550269704
+    second: pfx_weapon_summon_108
+  - first:
+      213: 255175449383215154
+    second: pfx_weapon_summon_109
+  - first:
+      213: 1220328937728063296
+    second: pfx_weapon_summon_110
+  - first:
+      213: -8913658235465764304
+    second: pfx_weapon_summon_111
+  - first:
+      213: 79279733957671620
+    second: pfx_weapon_summon_112
+  - first:
+      213: 4928816042676864458
+    second: pfx_weapon_summon_113
+  - first:
+      213: 2534267350278405687
+    second: pfx_weapon_summon_114
+  - first:
+      213: 6855505223198031837
+    second: pfx_weapon_summon_115
+  - first:
+      213: -6378851737139068015
+    second: pfx_weapon_summon_116
+  - first:
+      213: 7100125152337518548
+    second: pfx_weapon_summon_117
+  - first:
+      213: 7853471442800399208
+    second: pfx_weapon_summon_118
+  - first:
+      213: 1203783473801733481
+    second: pfx_weapon_summon_119
+  - first:
+      213: -2551934222260015979
+    second: pfx_weapon_summon_000
+  - first:
+      213: 4683464775840343349
+    second: pfx_weapon_summon_001
+  - first:
+      213: 2941021710035056555
+    second: pfx_weapon_summon_002
+  - first:
+      213: 6598752428274647671
+    second: pfx_weapon_summon_003
+  - first:
+      213: 5340466627534680296
+    second: pfx_weapon_summon_004
+  - first:
+      213: 3398768511231625721
+    second: pfx_weapon_summon_005
+  - first:
+      213: -4299753716816515217
+    second: pfx_weapon_summon_006
+  - first:
+      213: 7571550650781143583
+    second: pfx_weapon_summon_007
+  - first:
+      213: 1198502079372468994
+    second: pfx_weapon_summon_008
+  - first:
+      213: 8605047804569718672
+    second: pfx_weapon_summon_009
+  - first:
+      213: -7229468827798060807
+    second: pfx_weapon_summon_010
+  - first:
+      213: 6190686260995049560
+    second: pfx_weapon_summon_011
+  - first:
+      213: -3248177254694446113
+    second: pfx_weapon_summon_012
+  - first:
+      213: 3867816657379135410
+    second: pfx_weapon_summon_013
+  - first:
+      213: -462842245705533587
+    second: pfx_weapon_summon_014
+  - first:
+      213: -3843254897729882596
+    second: pfx_weapon_summon_015
+  - first:
+      213: 4865187255329390989
+    second: pfx_weapon_summon_016
+  - first:
+      213: -5396866287715200845
+    second: pfx_weapon_summon_017
+  - first:
+      213: -5581908564182269974
+    second: pfx_weapon_summon_018
+  - first:
+      213: -3601434150874571031
+    second: pfx_weapon_summon_019
+  - first:
+      213: -3217867356010521834
+    second: pfx_weapon_summon_020
+  - first:
+      213: 2205130575255261266
+    second: pfx_weapon_summon_021
+  - first:
+      213: 8829329994289485962
+    second: pfx_weapon_summon_022
+  - first:
+      213: -185935071229660982
+    second: pfx_weapon_summon_023
+  - first:
+      213: -7054042190671151559
+    second: pfx_weapon_summon_024
+  - first:
+      213: 6824865523809156184
+    second: pfx_weapon_summon_025
+  - first:
+      213: -2220233361766460126
+    second: pfx_weapon_summon_026
+  - first:
+      213: 1745276908648449452
+    second: pfx_weapon_summon_027
+  - first:
+      213: -203514338000914728
+    second: pfx_weapon_summon_028
+  - first:
+      213: 1964906929658374641
+    second: pfx_weapon_summon_029
+  - first:
+      213: 6295585315833095614
+    second: pfx_weapon_summon_030
+  - first:
+      213: 4247542642335410381
+    second: pfx_weapon_summon_031
+  - first:
+      213: 5846064468840683885
+    second: pfx_weapon_summon_032
+  - first:
+      213: 993514843171336054
+    second: pfx_weapon_summon_033
+  - first:
+      213: 3714868611357520995
+    second: pfx_weapon_summon_034
+  - first:
+      213: -4503357308160195414
+    second: pfx_weapon_summon_035
+  - first:
+      213: -2262703128038420455
+    second: pfx_weapon_summon_036
+  - first:
+      213: 3075585253140578597
+    second: pfx_weapon_summon_037
+  - first:
+      213: -5551523398506507018
+    second: pfx_weapon_summon_038
+  - first:
+      213: -1290731240548410401
+    second: pfx_weapon_summon_039
+  - first:
+      213: -6190322625856348959
+    second: pfx_weapon_summon_040
+  - first:
+      213: -6528575599709441763
+    second: pfx_weapon_summon_041
+  - first:
+      213: 7175031755855737938
+    second: pfx_weapon_summon_042
+  - first:
+      213: 1678119915728976267
+    second: pfx_weapon_summon_043
+  - first:
+      213: 7075834167956756223
+    second: pfx_weapon_summon_044
+  - first:
+      213: -2351560028181282256
+    second: pfx_weapon_summon_045
+  - first:
+      213: -1971522483360529819
+    second: pfx_weapon_summon_046
+  - first:
+      213: 5827114429598166692
+    second: pfx_weapon_summon_047
+  - first:
+      213: -2298642831411211347
+    second: pfx_weapon_summon_048
+  - first:
+      213: 4480027463413173739
+    second: pfx_weapon_summon_049
+  - first:
+      213: -6730552702813102062
+    second: pfx_weapon_summon_050
+  - first:
+      213: -2039253232353739070
+    second: pfx_weapon_summon_051
+  - first:
+      213: 3561007618562398319
+    second: pfx_weapon_summon_052
+  - first:
+      213: -890103834599154044
+    second: pfx_weapon_summon_053
+  - first:
+      213: -2120201234763025953
+    second: pfx_weapon_summon_054
+  - first:
+      213: 8769277570291934271
+    second: pfx_weapon_summon_055
+  - first:
+      213: -1685818535596138413
+    second: pfx_weapon_summon_056
+  - first:
+      213: -4347492539043053135
+    second: pfx_weapon_summon_057
+  - first:
+      213: -5440552463195021796
+    second: pfx_weapon_summon_058
+  - first:
+      213: 4988202271872488914
+    second: pfx_weapon_summon_059
+  - first:
+      213: 7984253940262864312
+    second: pfx_weapon_summon_060
+  - first:
+      213: 949770271807023614
+    second: pfx_weapon_summon_061
+  - first:
+      213: 1902410251822643264
+    second: pfx_weapon_summon_062
+  - first:
+      213: 7449884206649795973
+    second: pfx_weapon_summon_063
+  - first:
+      213: -7979634985497182837
+    second: pfx_weapon_summon_064
+  - first:
+      213: 4319860371219822859
+    second: pfx_weapon_summon_065
+  - first:
+      213: -5634866502180003393
+    second: pfx_weapon_summon_066
+  - first:
+      213: -6796456072507514763
+    second: pfx_weapon_summon_067
+  - first:
+      213: 38043565519830909
+    second: pfx_weapon_summon_068
+  - first:
+      213: -640894586151605008
+    second: pfx_weapon_summon_069
+  - first:
+      213: -6241599812678381752
+    second: pfx_weapon_summon_070
+  - first:
+      213: 4355335598597111319
+    second: pfx_weapon_summon_071
+  - first:
+      213: -5666420537412951939
+    second: pfx_weapon_summon_072
+  - first:
+      213: -9125010224422473075
+    second: pfx_weapon_summon_073
+  - first:
+      213: -6142024532630536509
+    second: pfx_weapon_summon_074
+  - first:
+      213: -1168467925068698089
+    second: pfx_weapon_summon_075
+  - first:
+      213: 8096409493554481089
+    second: pfx_weapon_summon_076
+  - first:
+      213: -7201429143957731189
+    second: pfx_weapon_summon_077
+  - first:
+      213: -2549135253130639346
+    second: pfx_weapon_summon_078
+  - first:
+      213: -440954831713324386
+    second: pfx_weapon_summon_079
+  - first:
+      213: 4550109472414850205
+    second: pfx_weapon_summon_080
+  - first:
+      213: 7964539963823095595
+    second: pfx_weapon_summon_081
+  - first:
+      213: 7560599609817856679
+    second: pfx_weapon_summon_082
+  - first:
+      213: 8377579641064644471
+    second: pfx_weapon_summon_083
+  - first:
+      213: -2987747244060355597
+    second: pfx_weapon_summon_084
+  - first:
+      213: 4890518489649607036
+    second: pfx_weapon_summon_085
+  - first:
+      213: 5139856270756639947
+    second: pfx_weapon_summon_086
+  - first:
+      213: 3939730280971344883
+    second: pfx_weapon_summon_087
+  - first:
+      213: -5475097028438438942
+    second: pfx_weapon_summon_088
+  - first:
+      213: 5362799992256693318
+    second: pfx_weapon_summon_089
+  - first:
+      213: -5918440481508102628
+    second: pfx_weapon_summon_090
+  - first:
+      213: 9073775556553388838
+    second: pfx_weapon_summon_091
+  - first:
+      213: 8378732182247976548
+    second: pfx_weapon_summon_092
+  - first:
+      213: -4588704761783104496
+    second: pfx_weapon_summon_093
+  - first:
+      213: 6372677415436548811
+    second: pfx_weapon_summon_094
+  - first:
+      213: 2934590525554000549
+    second: pfx_weapon_summon_095
+  - first:
+      213: -997769766599201223
+    second: pfx_weapon_summon_096
+  - first:
+      213: -6694832524325711004
+    second: pfx_weapon_summon_097
+  - first:
+      213: 8871232547993155392
+    second: pfx_weapon_summon_098
+  - first:
+      213: -1923477580911888106
+    second: pfx_weapon_summon_099
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pfx_weapon_summon_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c67087855b59cd0800000000000000
+      internalID: -2551934222260015979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_001
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535a40a46620ff040800000000000000
+      internalID: 4683464775840343349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_002
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7f95fb9ab90d820800000000000000
+      internalID: 2941021710035056555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7728e003f5a739b50800000000000000
+      internalID: 6598752428274647671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_004
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0780d4a162d1a40800000000000000
+      internalID: 5340466627534680296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_005
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f98eb914f9da2f20800000000000000
+      internalID: 3398768511231625721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f6c7f86c43454c0800000000000000
+      internalID: -4299753716816515217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_007
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1210ba733d831960800000000000000
+      internalID: 7571550650781143583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_008
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203209f8a4fe1a010800000000000000
+      internalID: 1198502079372468994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_009
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f02a203654b6770800000000000000
+      internalID: 8605047804569718672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_010
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0465c8764cbab90800000000000000
+      internalID: -7229468827798060807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_011
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858408eca5cb9e550800000000000000
+      internalID: 6190686260995049560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb1f661ff72ce2d0800000000000000
+      internalID: -3248177254694446113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_013
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf0c6fd1ce3da530800000000000000
+      internalID: 3867816657379135410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_014
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d677da50e67a399f0800000000000000
+      internalID: -462842245705533587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_015
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16b78f68040aaac0800000000000000
+      internalID: -3843254897729882596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_016
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d818aa7280e948340800000000000000
+      internalID: 4865187255329390989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_017
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0547484ba7a15b0800000000000000
+      internalID: -5396866287715200845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef743f2cb31982b0800000000000000
+      internalID: -5581908564182269974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_019
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee192398b2250ec0800000000000000
+      internalID: -3601434150874571031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_020
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61bdaae40b6d753d0800000000000000
+      internalID: -3217867356010521834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_021
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250517d23923a9e10800000000000000
+      internalID: 2205130575255261266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_022
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88935a99d4188a70800000000000000
+      internalID: 8829329994289485962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_weapon_summon_023
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0b110b90d6b6df0800000000000000
+      internalID: -185935071229660982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pfx_weapon_summon_0: -9145001381118405355
+      pfx_weapon_summon_000: -2551934222260015979
+      pfx_weapon_summon_001: 4683464775840343349
+      pfx_weapon_summon_002: 2941021710035056555
+      pfx_weapon_summon_003: 6598752428274647671
+      pfx_weapon_summon_004: 5340466627534680296
+      pfx_weapon_summon_005: 3398768511231625721
+      pfx_weapon_summon_006: -4299753716816515217
+      pfx_weapon_summon_007: 7571550650781143583
+      pfx_weapon_summon_008: 1198502079372468994
+      pfx_weapon_summon_009: 8605047804569718672
+      pfx_weapon_summon_010: -7229468827798060807
+      pfx_weapon_summon_011: 6190686260995049560
+      pfx_weapon_summon_012: -3248177254694446113
+      pfx_weapon_summon_013: 3867816657379135410
+      pfx_weapon_summon_014: -462842245705533587
+      pfx_weapon_summon_015: -3843254897729882596
+      pfx_weapon_summon_016: 4865187255329390989
+      pfx_weapon_summon_017: -5396866287715200845
+      pfx_weapon_summon_018: -5581908564182269974
+      pfx_weapon_summon_019: -3601434150874571031
+      pfx_weapon_summon_020: -3217867356010521834
+      pfx_weapon_summon_021: 2205130575255261266
+      pfx_weapon_summon_022: 8829329994289485962
+      pfx_weapon_summon_023: -185935071229660982
+      pfx_weapon_summon_024: -7054042190671151559
+      pfx_weapon_summon_025: 6824865523809156184
+      pfx_weapon_summon_026: -2220233361766460126
+      pfx_weapon_summon_027: 1745276908648449452
+      pfx_weapon_summon_028: -203514338000914728
+      pfx_weapon_summon_029: 1964906929658374641
+      pfx_weapon_summon_030: 6295585315833095614
+      pfx_weapon_summon_031: 4247542642335410381
+      pfx_weapon_summon_032: 5846064468840683885
+      pfx_weapon_summon_033: 993514843171336054
+      pfx_weapon_summon_034: 3714868611357520995
+      pfx_weapon_summon_035: -4503357308160195414
+      pfx_weapon_summon_036: -2262703128038420455
+      pfx_weapon_summon_037: 3075585253140578597
+      pfx_weapon_summon_038: -5551523398506507018
+      pfx_weapon_summon_039: -1290731240548410401
+      pfx_weapon_summon_040: -6190322625856348959
+      pfx_weapon_summon_041: -6528575599709441763
+      pfx_weapon_summon_042: 7175031755855737938
+      pfx_weapon_summon_043: 1678119915728976267
+      pfx_weapon_summon_044: 7075834167956756223
+      pfx_weapon_summon_045: -2351560028181282256
+      pfx_weapon_summon_046: -1971522483360529819
+      pfx_weapon_summon_047: 5827114429598166692
+      pfx_weapon_summon_048: -2298642831411211347
+      pfx_weapon_summon_049: 4480027463413173739
+      pfx_weapon_summon_050: -6730552702813102062
+      pfx_weapon_summon_051: -2039253232353739070
+      pfx_weapon_summon_052: 3561007618562398319
+      pfx_weapon_summon_053: -890103834599154044
+      pfx_weapon_summon_054: -2120201234763025953
+      pfx_weapon_summon_055: 8769277570291934271
+      pfx_weapon_summon_056: -1685818535596138413
+      pfx_weapon_summon_057: -4347492539043053135
+      pfx_weapon_summon_058: -5440552463195021796
+      pfx_weapon_summon_059: 4988202271872488914
+      pfx_weapon_summon_060: 7984253940262864312
+      pfx_weapon_summon_061: 949770271807023614
+      pfx_weapon_summon_062: 1902410251822643264
+      pfx_weapon_summon_063: 7449884206649795973
+      pfx_weapon_summon_064: -7979634985497182837
+      pfx_weapon_summon_065: 4319860371219822859
+      pfx_weapon_summon_066: -5634866502180003393
+      pfx_weapon_summon_067: -6796456072507514763
+      pfx_weapon_summon_068: 38043565519830909
+      pfx_weapon_summon_069: -640894586151605008
+      pfx_weapon_summon_070: -6241599812678381752
+      pfx_weapon_summon_071: 4355335598597111319
+      pfx_weapon_summon_072: -5666420537412951939
+      pfx_weapon_summon_073: -9125010224422473075
+      pfx_weapon_summon_074: -6142024532630536509
+      pfx_weapon_summon_075: -1168467925068698089
+      pfx_weapon_summon_076: 8096409493554481089
+      pfx_weapon_summon_077: -7201429143957731189
+      pfx_weapon_summon_078: -2549135253130639346
+      pfx_weapon_summon_079: -440954831713324386
+      pfx_weapon_summon_080: 4550109472414850205
+      pfx_weapon_summon_081: 7964539963823095595
+      pfx_weapon_summon_082: 7560599609817856679
+      pfx_weapon_summon_083: 8377579641064644471
+      pfx_weapon_summon_084: -2987747244060355597
+      pfx_weapon_summon_085: 4890518489649607036
+      pfx_weapon_summon_086: 5139856270756639947
+      pfx_weapon_summon_087: 3939730280971344883
+      pfx_weapon_summon_088: -5475097028438438942
+      pfx_weapon_summon_089: 5362799992256693318
+      pfx_weapon_summon_090: -5918440481508102628
+      pfx_weapon_summon_091: 9073775556553388838
+      pfx_weapon_summon_092: 8378732182247976548
+      pfx_weapon_summon_093: -4588704761783104496
+      pfx_weapon_summon_094: 6372677415436548811
+      pfx_weapon_summon_095: 2934590525554000549
+      pfx_weapon_summon_096: -997769766599201223
+      pfx_weapon_summon_097: -6694832524325711004
+      pfx_weapon_summon_098: 8871232547993155392
+      pfx_weapon_summon_099: -1923477580911888106
+      pfx_weapon_summon_1: -8225357279842457174
+      pfx_weapon_summon_10: 436302109348914504
+      pfx_weapon_summon_100: 275427173265693884
+      pfx_weapon_summon_101: -1253117743393593559
+      pfx_weapon_summon_102: -3530329307436837181
+      pfx_weapon_summon_103: -2666028197235212415
+      pfx_weapon_summon_104: 7131637639866125949
+      pfx_weapon_summon_105: -8350688357194288134
+      pfx_weapon_summon_106: -7499440819958116473
+      pfx_weapon_summon_107: 6705381422618361641
+      pfx_weapon_summon_108: 5799384472550269704
+      pfx_weapon_summon_109: 255175449383215154
+      pfx_weapon_summon_11: -5558943230360490120
+      pfx_weapon_summon_110: 1220328937728063296
+      pfx_weapon_summon_111: -8913658235465764304
+      pfx_weapon_summon_112: 79279733957671620
+      pfx_weapon_summon_113: 4928816042676864458
+      pfx_weapon_summon_114: 2534267350278405687
+      pfx_weapon_summon_115: 6855505223198031837
+      pfx_weapon_summon_116: -6378851737139068015
+      pfx_weapon_summon_117: 7100125152337518548
+      pfx_weapon_summon_118: 7853471442800399208
+      pfx_weapon_summon_119: 1203783473801733481
+      pfx_weapon_summon_12: 6225436320159267669
+      pfx_weapon_summon_13: 2248657957175991909
+      pfx_weapon_summon_14: 5525071203663307107
+      pfx_weapon_summon_15: -8885496080298479755
+      pfx_weapon_summon_16: 2035024585502127180
+      pfx_weapon_summon_17: -3691339779176493770
+      pfx_weapon_summon_18: -980364059348486189
+      pfx_weapon_summon_19: 3782350134061143580
+      pfx_weapon_summon_2: -3435778038234162671
+      pfx_weapon_summon_20: 1039416206944925115
+      pfx_weapon_summon_21: -3530469185877685457
+      pfx_weapon_summon_22: 2040071426590542879
+      pfx_weapon_summon_23: 4456105951399841161
+      pfx_weapon_summon_24: 5567752634099966937
+      pfx_weapon_summon_25: -6719899071359923300
+      pfx_weapon_summon_26: 419616544401250172
+      pfx_weapon_summon_27: 7777572321901013298
+      pfx_weapon_summon_28: 7121427171619401446
+      pfx_weapon_summon_29: 464896677867970096
+      pfx_weapon_summon_3: -4134728222863309608
+      pfx_weapon_summon_30: 6951598056166257905
+      pfx_weapon_summon_31: 4779970462796012457
+      pfx_weapon_summon_32: 1045540774817023491
+      pfx_weapon_summon_33: -5379718739700629635
+      pfx_weapon_summon_34: 6335409615847817649
+      pfx_weapon_summon_35: -3111554620702094248
+      pfx_weapon_summon_36: 7631476692881093919
+      pfx_weapon_summon_37: -6126422139289373415
+      pfx_weapon_summon_38: 4822222007585054150
+      pfx_weapon_summon_39: -7176649080630787108
+      pfx_weapon_summon_4: 4631929715775440524
+      pfx_weapon_summon_40: 5874266542917010835
+      pfx_weapon_summon_41: -7652149870338213326
+      pfx_weapon_summon_42: -4127774599594860971
+      pfx_weapon_summon_43: -8914533393248645213
+      pfx_weapon_summon_44: -5327325553748114902
+      pfx_weapon_summon_45: 8322367077911675379
+      pfx_weapon_summon_46: 976944260799001406
+      pfx_weapon_summon_47: -7606138496445548062
+      pfx_weapon_summon_48: -5949946429768774763
+      pfx_weapon_summon_49: 7314414279004984006
+      pfx_weapon_summon_5: -2528979006446058770
+      pfx_weapon_summon_50: -9070018308539798117
+      pfx_weapon_summon_51: 4832495481062590264
+      pfx_weapon_summon_52: 8455732551242301177
+      pfx_weapon_summon_53: 416009446922112365
+      pfx_weapon_summon_54: 6290858172633334910
+      pfx_weapon_summon_55: -166371154115837231
+      pfx_weapon_summon_56: 6427169155926190872
+      pfx_weapon_summon_57: -5465232470001260216
+      pfx_weapon_summon_58: 7711484218880720487
+      pfx_weapon_summon_59: -4576760007944374620
+      pfx_weapon_summon_6: 8405554284591606288
+      pfx_weapon_summon_60: 5918491804674138994
+      pfx_weapon_summon_61: -5533744433683632100
+      pfx_weapon_summon_62: -2563658402193640431
+      pfx_weapon_summon_63: -4968341918452887188
+      pfx_weapon_summon_64: -1833883592883593293
+      pfx_weapon_summon_65: -8081023961194750119
+      pfx_weapon_summon_66: -9210025110982890309
+      pfx_weapon_summon_67: 7521203900748408496
+      pfx_weapon_summon_68: 4159768654464419061
+      pfx_weapon_summon_69: 6332151666786388646
+      pfx_weapon_summon_7: 7866992477269706795
+      pfx_weapon_summon_70: 2990511091477528232
+      pfx_weapon_summon_71: 4994670471552874662
+      pfx_weapon_summon_72: -4299028333818419458
+      pfx_weapon_summon_73: 5533520015034548335
+      pfx_weapon_summon_74: -9056458611979692871
+      pfx_weapon_summon_75: -6880922641503045322
+      pfx_weapon_summon_76: -1425110304702142096
+      pfx_weapon_summon_77: 7284066695324785698
+      pfx_weapon_summon_78: 8390040908441065353
+      pfx_weapon_summon_79: -5648272555207062376
+      pfx_weapon_summon_8: -8752766041584125532
+      pfx_weapon_summon_80: 3156927970056623369
+      pfx_weapon_summon_81: 7065624519746052573
+      pfx_weapon_summon_82: -2569287038424977454
+      pfx_weapon_summon_83: 1696300711037060646
+      pfx_weapon_summon_84: -590642985235353144
+      pfx_weapon_summon_85: -901593809915906464
+      pfx_weapon_summon_86: 1989225621715745383
+      pfx_weapon_summon_87: -5131411232698292184
+      pfx_weapon_summon_88: -2240960030708934487
+      pfx_weapon_summon_89: 5909938119243089583
+      pfx_weapon_summon_9: -4824251347078565631
+      pfx_weapon_summon_90: -3868587913194691931
+      pfx_weapon_summon_91: 422066605363963176
+      pfx_weapon_summon_92: 9113921749392181131
+      pfx_weapon_summon_93: -2994274495235720334
+      pfx_weapon_summon_94: 2617020703184551032
+      pfx_weapon_summon_95: 1404306820560241335
+      pfx_weapon_summon_96: -4515584237411125572
+      pfx_weapon_summon_97: -3072805446631246774
+      pfx_weapon_summon_98: -5604190023642109274
+      pfx_weapon_summon_99: 7247046523309813106
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

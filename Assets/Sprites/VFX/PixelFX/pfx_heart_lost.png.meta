@@ -1,0 +1,1739 @@
+fileFormatVersion: 2
+guid: 10c110350185b8a45a4b6cfdc40a45b1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7953911306827695932
+    second: pfx_heart_lost_0
+  - first:
+      213: -5783590121161331956
+    second: pfx_heart_lost_1
+  - first:
+      213: 2048834891890408383
+    second: pfx_heart_lost_2
+  - first:
+      213: -3965434990521053099
+    second: pfx_heart_lost_3
+  - first:
+      213: 3558580213046991199
+    second: pfx_heart_lost_4
+  - first:
+      213: 2182575998035775437
+    second: pfx_heart_lost_5
+  - first:
+      213: -8103694305702039510
+    second: pfx_heart_lost_6
+  - first:
+      213: -4500751262101428830
+    second: pfx_heart_lost_7
+  - first:
+      213: 8576173778815127043
+    second: pfx_heart_lost_8
+  - first:
+      213: -6235591637365345833
+    second: pfx_heart_lost_9
+  - first:
+      213: 2963134970306242513
+    second: pfx_heart_lost_10
+  - first:
+      213: 9184771423901045157
+    second: pfx_heart_lost_11
+  - first:
+      213: 8650155033284683574
+    second: pfx_heart_lost_12
+  - first:
+      213: 4350937614020272642
+    second: pfx_heart_lost_13
+  - first:
+      213: 2731705141534326791
+    second: pfx_heart_lost_14
+  - first:
+      213: 5024147889098951173
+    second: pfx_heart_lost_15
+  - first:
+      213: -6585703831851117900
+    second: pfx_heart_lost_16
+  - first:
+      213: -9017648533411535124
+    second: pfx_heart_lost_17
+  - first:
+      213: -2966357703251234082
+    second: pfx_heart_lost_18
+  - first:
+      213: -3973098875172173527
+    second: pfx_heart_lost_19
+  - first:
+      213: -2275841593172972425
+    second: pfx_heart_lost_20
+  - first:
+      213: 254751632084932106
+    second: pfx_heart_lost_21
+  - first:
+      213: 7382250464345182787
+    second: pfx_heart_lost_22
+  - first:
+      213: 4663670007844672089
+    second: pfx_heart_lost_23
+  - first:
+      213: -2154638823110958617
+    second: pfx_heart_lost_24
+  - first:
+      213: 6389511085681007837
+    second: pfx_heart_lost_25
+  - first:
+      213: 3181347836397961918
+    second: pfx_heart_lost_26
+  - first:
+      213: -320053695618733273
+    second: pfx_heart_lost_27
+  - first:
+      213: 8414760442038092975
+    second: pfx_heart_lost_28
+  - first:
+      213: -3244461685814146020
+    second: pfx_heart_lost_29
+  - first:
+      213: -2570813934015269465
+    second: pfx_heart_lost_30
+  - first:
+      213: 3129708553405476924
+    second: pfx_heart_lost_31
+  - first:
+      213: -4535447392068070852
+    second: pfx_heart_lost_32
+  - first:
+      213: 4425487665811478283
+    second: pfx_heart_lost_33
+  - first:
+      213: 3541528930013516124
+    second: pfx_heart_lost_34
+  - first:
+      213: 4568021493795140150
+    second: pfx_heart_lost_35
+  - first:
+      213: -1556320255122780993
+    second: pfx_heart_lost_36
+  - first:
+      213: -2345863757804758918
+    second: pfx_heart_lost_37
+  - first:
+      213: -3915660502031208318
+    second: pfx_heart_lost_38
+  - first:
+      213: -3772552344232440247
+    second: pfx_heart_lost_39
+  - first:
+      213: -353614599989605606
+    second: pfx_heart_lost_40
+  - first:
+      213: -3458090421716598849
+    second: pfx_heart_lost_41
+  - first:
+      213: -6953733812418009429
+    second: pfx_heart_lost_42
+  - first:
+      213: 6667433580517828792
+    second: pfx_heart_lost_43
+  - first:
+      213: 1674772226667813402
+    second: pfx_heart_lost_44
+  - first:
+      213: -7878072394357366837
+    second: pfx_heart_lost_45
+  - first:
+      213: -6750774655699995151
+    second: pfx_heart_lost_46
+  - first:
+      213: -7128267854699698872
+    second: pfx_heart_lost_47
+  - first:
+      213: -6390015103550844668
+    second: pfx_heart_lost_48
+  - first:
+      213: 1245659354196332392
+    second: pfx_heart_lost_49
+  - first:
+      213: 5860798130340889459
+    second: pfx_heart_lost_50
+  - first:
+      213: 700391845300706264
+    second: pfx_heart_lost_51
+  - first:
+      213: -8668246261661651650
+    second: pfx_heart_lost_52
+  - first:
+      213: 8508197979812070430
+    second: pfx_heart_lost_53
+  - first:
+      213: -2088840161035207866
+    second: pfx_heart_lost_54
+  - first:
+      213: 5302963221420421887
+    second: pfx_heart_lost_55
+  - first:
+      213: 6721000540603964108
+    second: pfx_heart_lost_56
+  - first:
+      213: -5685998653561715796
+    second: pfx_heart_lost_57
+  - first:
+      213: 7759388036499290745
+    second: pfx_heart_lost_58
+  - first:
+      213: 6531189589112416035
+    second: pfx_heart_lost_59
+  - first:
+      213: 4199224268149652427
+    second: pfx_heart_lost_60
+  - first:
+      213: -4821000377832162174
+    second: pfx_heart_lost_61
+  - first:
+      213: -1146578269176929299
+    second: pfx_heart_lost_62
+  - first:
+      213: 5418295140410436964
+    second: pfx_heart_lost_63
+  - first:
+      213: -5422799703202048055
+    second: pfx_heart_lost_64
+  - first:
+      213: -2231937929080753818
+    second: pfx_heart_lost_65
+  - first:
+      213: 4865868291284423867
+    second: pfx_heart_lost_66
+  - first:
+      213: 4288707792256466023
+    second: pfx_heart_lost_67
+  - first:
+      213: 718258600543631358
+    second: pfx_heart_lost_68
+  - first:
+      213: -2611634589787893718
+    second: pfx_heart_lost_69
+  - first:
+      213: 8417927366094071762
+    second: pfx_heart_lost_70
+  - first:
+      213: -522950367867070917
+    second: pfx_heart_lost_71
+  - first:
+      213: -3954848614231191007
+    second: pfx_heart_lost_72
+  - first:
+      213: -3064675378770757691
+    second: pfx_heart_lost_73
+  - first:
+      213: -2891632416101807867
+    second: pfx_heart_lost_74
+  - first:
+      213: -2507322246128742976
+    second: pfx_heart_lost_75
+  - first:
+      213: -5354443875706671078
+    second: pfx_heart_lost_76
+  - first:
+      213: 1199480544860997842
+    second: pfx_heart_lost_77
+  - first:
+      213: -7873354733827999962
+    second: pfx_heart_lost_78
+  - first:
+      213: -8417388081516741681
+    second: pfx_heart_lost_79
+  - first:
+      213: 2156360772950705828
+    second: pfx_heart_lost_80
+  - first:
+      213: -3869739692294164988
+    second: pfx_heart_lost_81
+  - first:
+      213: 2002749492748477529
+    second: pfx_heart_lost_82
+  - first:
+      213: -7566943349640965326
+    second: pfx_heart_lost_83
+  - first:
+      213: -2960441224425504195
+    second: pfx_heart_lost_84
+  - first:
+      213: -5823751778839149859
+    second: pfx_heart_lost_85
+  - first:
+      213: -5328180431781366883
+    second: pfx_heart_lost_86
+  - first:
+      213: 5966820030807503214
+    second: pfx_heart_lost_87
+  - first:
+      213: -9028265398009779306
+    second: pfx_heart_lost_88
+  - first:
+      213: 3019417246164250932
+    second: pfx_heart_lost_89
+  - first:
+      213: 2891091767378531717
+    second: pfx_heart_lost_90
+  - first:
+      213: -2494531020690357153
+    second: pfx_heart_lost_91
+  - first:
+      213: -7476254395597850836
+    second: pfx_heart_lost_92
+  - first:
+      213: -6454465497964196548
+    second: pfx_heart_lost_93
+  - first:
+      213: 2392503645183209535
+    second: pfx_heart_lost_94
+  - first:
+      213: 5452589378405949979
+    second: pfx_heart_lost_95
+  - first:
+      213: -7572620971035725162
+    second: pfx_heart_lost_96
+  - first:
+      213: -3196892942156122346
+    second: pfx_heart_lost_97
+  - first:
+      213: -2548041029497989937
+    second: pfx_heart_lost_98
+  - first:
+      213: 6042077870522346121
+    second: pfx_heart_lost_99
+  - first:
+      213: 3113329529036609816
+    second: pfx_heart_lost_100
+  - first:
+      213: 5162265341966936190
+    second: pfx_heart_lost_101
+  - first:
+      213: -8037695962665085413
+    second: pfx_heart_lost_102
+  - first:
+      213: 3772059208286406869
+    second: pfx_heart_lost_103
+  - first:
+      213: 3266304951471662006
+    second: pfx_heart_lost_104
+  - first:
+      213: -6030636468302498799
+    second: pfx_heart_lost_105
+  - first:
+      213: -5772966422807148258
+    second: pfx_heart_lost_000
+  - first:
+      213: -7509962136437732724
+    second: pfx_heart_lost_001
+  - first:
+      213: 4375570200705109274
+    second: pfx_heart_lost_002
+  - first:
+      213: -8752998144283050376
+    second: pfx_heart_lost_003
+  - first:
+      213: 3937617905170538058
+    second: pfx_heart_lost_004
+  - first:
+      213: 5835374526607195943
+    second: pfx_heart_lost_005
+  - first:
+      213: 8679931891619609017
+    second: pfx_heart_lost_006
+  - first:
+      213: -2921225456468334942
+    second: pfx_heart_lost_007
+  - first:
+      213: 1709939189050172094
+    second: pfx_heart_lost_008
+  - first:
+      213: -5074314781696476831
+    second: pfx_heart_lost_009
+  - first:
+      213: 2106062186686981477
+    second: pfx_heart_lost_010
+  - first:
+      213: -1208658385297967891
+    second: pfx_heart_lost_011
+  - first:
+      213: 9130721034494472031
+    second: pfx_heart_lost_012
+  - first:
+      213: 7475769524422198912
+    second: pfx_heart_lost_013
+  - first:
+      213: 8404285064356183895
+    second: pfx_heart_lost_014
+  - first:
+      213: 4002042014705212299
+    second: pfx_heart_lost_015
+  - first:
+      213: 6807471415656746126
+    second: pfx_heart_lost_016
+  - first:
+      213: -3851331359255344503
+    second: pfx_heart_lost_017
+  - first:
+      213: 2183866177357046694
+    second: pfx_heart_lost_018
+  - first:
+      213: 7409931372536646617
+    second: pfx_heart_lost_019
+  - first:
+      213: -520711163335980717
+    second: pfx_heart_lost_020
+  - first:
+      213: -4416378018602022783
+    second: pfx_heart_lost_021
+  - first:
+      213: -182629650508237738
+    second: pfx_heart_lost_022
+  - first:
+      213: 3675038687915761408
+    second: pfx_heart_lost_023
+  - first:
+      213: 3852014615220350730
+    second: pfx_heart_lost_024
+  - first:
+      213: -9056709601317441970
+    second: pfx_heart_lost_025
+  - first:
+      213: -1678959140110468051
+    second: pfx_heart_lost_026
+  - first:
+      213: 1218880595109529059
+    second: pfx_heart_lost_027
+  - first:
+      213: 2997397751493697698
+    second: pfx_heart_lost_028
+  - first:
+      213: 1677120192080308080
+    second: pfx_heart_lost_029
+  - first:
+      213: -1744792387198152462
+    second: pfx_heart_lost_030
+  - first:
+      213: 7766793552027326127
+    second: pfx_heart_lost_031
+  - first:
+      213: -6243214203596330981
+    second: pfx_heart_lost_032
+  - first:
+      213: 6360211422820370918
+    second: pfx_heart_lost_033
+  - first:
+      213: 4481788717100132741
+    second: pfx_heart_lost_034
+  - first:
+      213: 2746993088854314968
+    second: pfx_heart_lost_035
+  - first:
+      213: -4321514044424266067
+    second: pfx_heart_lost_036
+  - first:
+      213: -5576787457415230648
+    second: pfx_heart_lost_037
+  - first:
+      213: 1185424364213600850
+    second: pfx_heart_lost_038
+  - first:
+      213: -8816590695141357136
+    second: pfx_heart_lost_039
+  - first:
+      213: -3246552861660861366
+    second: pfx_heart_lost_040
+  - first:
+      213: 1213493392691774351
+    second: pfx_heart_lost_041
+  - first:
+      213: 7297164017936729560
+    second: pfx_heart_lost_042
+  - first:
+      213: -6985317321302271847
+    second: pfx_heart_lost_043
+  - first:
+      213: 4346210125782207857
+    second: pfx_heart_lost_044
+  - first:
+      213: -4182368741382124842
+    second: pfx_heart_lost_045
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pfx_heart_lost_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19825cff9d42efa0800000000000000
+      internalID: -5772966422807148258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_001
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 528
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8acef4f93147c790800000000000000
+      internalID: -7509962136437732724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_002
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 528
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d00de2ae529bc30800000000000000
+      internalID: 4375570200705109274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_003
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 528
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87efa5a209a178680800000000000000
+      internalID: -8752998144283050376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_004
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 528
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e58e25f9a35a630800000000000000
+      internalID: 3937617905170538058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_005
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 528
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ff8cdf63a6bf050800000000000000
+      internalID: 5835374526607195943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_006
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 528
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b932923110557870800000000000000
+      internalID: 8679931891619609017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a66066bce8b577d0800000000000000
+      internalID: -2921225456468334942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_008
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 440
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2eadef1aceab710800000000000000
+      internalID: 1709939189050172094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_009
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 440
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169b77647996499b0800000000000000
+      internalID: -5074314781696476831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_010
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 440
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5652c50866c3a3d10800000000000000
+      internalID: 2106062186686981477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_011
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 440
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de474813a9bf93fe0800000000000000
+      internalID: -1208658385297967891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_012
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 440
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fea3c7766d6be70800000000000000
+      internalID: 9130721034494472031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_013
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 440
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08640ed26c44fb760800000000000000
+      internalID: 7475769524422198912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f321cfcb402a470800000000000000
+      internalID: 8404285064356183895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_015
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 352
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b51b6320c1a8730800000000000000
+      internalID: 4002042014705212299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_016
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 352
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c88dc5f2ff87e50800000000000000
+      internalID: 6807471415656746126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_017
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 352
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a4343b8825d8ac0800000000000000
+      internalID: -3851331359255344503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_018
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 352
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a36b5ab7b6ae4e10800000000000000
+      internalID: 2183866177357046694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_019
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 352
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbc116e25d55d660800000000000000
+      internalID: 7409931372536646617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_020
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 352
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35947cea4ff06c8f0800000000000000
+      internalID: -520711163335980717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 264
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188026f479fd5b2c0800000000000000
+      internalID: -4416378018602022783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_022
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 264
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654b00cec4b277df0800000000000000
+      internalID: -182629650508237738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_023
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 264
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f5909273c500330800000000000000
+      internalID: 3675038687915761408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_024
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 264
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f62d932ea157530800000000000000
+      internalID: 3852014615220350730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_025
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 264
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4eaa932a9a105280800000000000000
+      internalID: -9056709601317441970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_026
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 264
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cf15dbe8323b8e0800000000000000
+      internalID: -1678959140110468051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_027
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 264
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5ce1f71755ae010800000000000000
+      internalID: 1218880595109529059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a02654cf55e89920800000000000000
+      internalID: 2997397751493697698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_029
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 176
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077e49ecde3564710800000000000000
+      internalID: 1677120192080308080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_030
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 176
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f09f32719049c7e0800000000000000
+      internalID: -1744792387198152462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_031
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 176
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa61268d59139cb60800000000000000
+      internalID: 7766793552027326127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_032
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 176
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18a7f182c5ab59a0800000000000000
+      internalID: -6243214203596330981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_033
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 176
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e907995792044850800000000000000
+      internalID: 6360211422820370918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_034
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 176
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5896b19b713823e30800000000000000
+      internalID: 4481788717100132741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 88
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df4d9df8a74f1620800000000000000
+      internalID: 2746993088854314968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_036
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 88
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daeda3a7fd5e604c0800000000000000
+      internalID: -4321514044424266067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_037
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 88
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b49e4ca554b92b0800000000000000
+      internalID: -5576787457415230648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_038
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 88
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2528b09bd29737010800000000000000
+      internalID: 1185424364213600850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_039
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 88
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9c51e997d25a580800000000000000
+      internalID: -8816590695141357136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_040
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 88
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c2d209f5de1f2d0800000000000000
+      internalID: -3246552861660861366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_041
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 88
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f834da0bfc137d010800000000000000
+      internalID: 1213493392691774351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d581e4230cb44560800000000000000
+      internalID: 7297164017936729560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_043
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9981564f7ea2f0f90800000000000000
+      internalID: -6985317321302271847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_044
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d447a0517d05c30800000000000000
+      internalID: 4346210125782207857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_heart_lost_045
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da8832f9cd35f5c0800000000000000
+      internalID: -4182368741382124842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pfx_heart_lost_0: -7953911306827695932
+      pfx_heart_lost_000: -5772966422807148258
+      pfx_heart_lost_001: -7509962136437732724
+      pfx_heart_lost_002: 4375570200705109274
+      pfx_heart_lost_003: -8752998144283050376
+      pfx_heart_lost_004: 3937617905170538058
+      pfx_heart_lost_005: 5835374526607195943
+      pfx_heart_lost_006: 8679931891619609017
+      pfx_heart_lost_007: -2921225456468334942
+      pfx_heart_lost_008: 1709939189050172094
+      pfx_heart_lost_009: -5074314781696476831
+      pfx_heart_lost_010: 2106062186686981477
+      pfx_heart_lost_011: -1208658385297967891
+      pfx_heart_lost_012: 9130721034494472031
+      pfx_heart_lost_013: 7475769524422198912
+      pfx_heart_lost_014: 8404285064356183895
+      pfx_heart_lost_015: 4002042014705212299
+      pfx_heart_lost_016: 6807471415656746126
+      pfx_heart_lost_017: -3851331359255344503
+      pfx_heart_lost_018: 2183866177357046694
+      pfx_heart_lost_019: 7409931372536646617
+      pfx_heart_lost_020: -520711163335980717
+      pfx_heart_lost_021: -4416378018602022783
+      pfx_heart_lost_022: -182629650508237738
+      pfx_heart_lost_023: 3675038687915761408
+      pfx_heart_lost_024: 3852014615220350730
+      pfx_heart_lost_025: -9056709601317441970
+      pfx_heart_lost_026: -1678959140110468051
+      pfx_heart_lost_027: 1218880595109529059
+      pfx_heart_lost_028: 2997397751493697698
+      pfx_heart_lost_029: 1677120192080308080
+      pfx_heart_lost_030: -1744792387198152462
+      pfx_heart_lost_031: 7766793552027326127
+      pfx_heart_lost_032: -6243214203596330981
+      pfx_heart_lost_033: 6360211422820370918
+      pfx_heart_lost_034: 4481788717100132741
+      pfx_heart_lost_035: 2746993088854314968
+      pfx_heart_lost_036: -4321514044424266067
+      pfx_heart_lost_037: -5576787457415230648
+      pfx_heart_lost_038: 1185424364213600850
+      pfx_heart_lost_039: -8816590695141357136
+      pfx_heart_lost_040: -3246552861660861366
+      pfx_heart_lost_041: 1213493392691774351
+      pfx_heart_lost_042: 7297164017936729560
+      pfx_heart_lost_043: -6985317321302271847
+      pfx_heart_lost_044: 4346210125782207857
+      pfx_heart_lost_045: -4182368741382124842
+      pfx_heart_lost_1: -5783590121161331956
+      pfx_heart_lost_10: 2963134970306242513
+      pfx_heart_lost_100: 3113329529036609816
+      pfx_heart_lost_101: 5162265341966936190
+      pfx_heart_lost_102: -8037695962665085413
+      pfx_heart_lost_103: 3772059208286406869
+      pfx_heart_lost_104: 3266304951471662006
+      pfx_heart_lost_105: -6030636468302498799
+      pfx_heart_lost_11: 9184771423901045157
+      pfx_heart_lost_12: 8650155033284683574
+      pfx_heart_lost_13: 4350937614020272642
+      pfx_heart_lost_14: 2731705141534326791
+      pfx_heart_lost_15: 5024147889098951173
+      pfx_heart_lost_16: -6585703831851117900
+      pfx_heart_lost_17: -9017648533411535124
+      pfx_heart_lost_18: -2966357703251234082
+      pfx_heart_lost_19: -3973098875172173527
+      pfx_heart_lost_2: 2048834891890408383
+      pfx_heart_lost_20: -2275841593172972425
+      pfx_heart_lost_21: 254751632084932106
+      pfx_heart_lost_22: 7382250464345182787
+      pfx_heart_lost_23: 4663670007844672089
+      pfx_heart_lost_24: -2154638823110958617
+      pfx_heart_lost_25: 6389511085681007837
+      pfx_heart_lost_26: 3181347836397961918
+      pfx_heart_lost_27: -320053695618733273
+      pfx_heart_lost_28: 8414760442038092975
+      pfx_heart_lost_29: -3244461685814146020
+      pfx_heart_lost_3: -3965434990521053099
+      pfx_heart_lost_30: -2570813934015269465
+      pfx_heart_lost_31: 3129708553405476924
+      pfx_heart_lost_32: -4535447392068070852
+      pfx_heart_lost_33: 4425487665811478283
+      pfx_heart_lost_34: 3541528930013516124
+      pfx_heart_lost_35: 4568021493795140150
+      pfx_heart_lost_36: -1556320255122780993
+      pfx_heart_lost_37: -2345863757804758918
+      pfx_heart_lost_38: -3915660502031208318
+      pfx_heart_lost_39: -3772552344232440247
+      pfx_heart_lost_4: 3558580213046991199
+      pfx_heart_lost_40: -353614599989605606
+      pfx_heart_lost_41: -3458090421716598849
+      pfx_heart_lost_42: -6953733812418009429
+      pfx_heart_lost_43: 6667433580517828792
+      pfx_heart_lost_44: 1674772226667813402
+      pfx_heart_lost_45: -7878072394357366837
+      pfx_heart_lost_46: -6750774655699995151
+      pfx_heart_lost_47: -7128267854699698872
+      pfx_heart_lost_48: -6390015103550844668
+      pfx_heart_lost_49: 1245659354196332392
+      pfx_heart_lost_5: 2182575998035775437
+      pfx_heart_lost_50: 5860798130340889459
+      pfx_heart_lost_51: 700391845300706264
+      pfx_heart_lost_52: -8668246261661651650
+      pfx_heart_lost_53: 8508197979812070430
+      pfx_heart_lost_54: -2088840161035207866
+      pfx_heart_lost_55: 5302963221420421887
+      pfx_heart_lost_56: 6721000540603964108
+      pfx_heart_lost_57: -5685998653561715796
+      pfx_heart_lost_58: 7759388036499290745
+      pfx_heart_lost_59: 6531189589112416035
+      pfx_heart_lost_6: -8103694305702039510
+      pfx_heart_lost_60: 4199224268149652427
+      pfx_heart_lost_61: -4821000377832162174
+      pfx_heart_lost_62: -1146578269176929299
+      pfx_heart_lost_63: 5418295140410436964
+      pfx_heart_lost_64: -5422799703202048055
+      pfx_heart_lost_65: -2231937929080753818
+      pfx_heart_lost_66: 4865868291284423867
+      pfx_heart_lost_67: 4288707792256466023
+      pfx_heart_lost_68: 718258600543631358
+      pfx_heart_lost_69: -2611634589787893718
+      pfx_heart_lost_7: -4500751262101428830
+      pfx_heart_lost_70: 8417927366094071762
+      pfx_heart_lost_71: -522950367867070917
+      pfx_heart_lost_72: -3954848614231191007
+      pfx_heart_lost_73: -3064675378770757691
+      pfx_heart_lost_74: -2891632416101807867
+      pfx_heart_lost_75: -2507322246128742976
+      pfx_heart_lost_76: -5354443875706671078
+      pfx_heart_lost_77: 1199480544860997842
+      pfx_heart_lost_78: -7873354733827999962
+      pfx_heart_lost_79: -8417388081516741681
+      pfx_heart_lost_8: 8576173778815127043
+      pfx_heart_lost_80: 2156360772950705828
+      pfx_heart_lost_81: -3869739692294164988
+      pfx_heart_lost_82: 2002749492748477529
+      pfx_heart_lost_83: -7566943349640965326
+      pfx_heart_lost_84: -2960441224425504195
+      pfx_heart_lost_85: -5823751778839149859
+      pfx_heart_lost_86: -5328180431781366883
+      pfx_heart_lost_87: 5966820030807503214
+      pfx_heart_lost_88: -9028265398009779306
+      pfx_heart_lost_89: 3019417246164250932
+      pfx_heart_lost_9: -6235591637365345833
+      pfx_heart_lost_90: 2891091767378531717
+      pfx_heart_lost_91: -2494531020690357153
+      pfx_heart_lost_92: -7476254395597850836
+      pfx_heart_lost_93: -6454465497964196548
+      pfx_heart_lost_94: 2392503645183209535
+      pfx_heart_lost_95: 5452589378405949979
+      pfx_heart_lost_96: -7572620971035725162
+      pfx_heart_lost_97: -3196892942156122346
+      pfx_heart_lost_98: -2548041029497989937
+      pfx_heart_lost_99: 6042077870522346121
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="EndlessBattle.csproj" />
+  <Project Path="EndlessBattle.Editor.csproj" />
+  <Project Path="EndlessBattle.Tests.csproj" />
+  <Project Path="Unity.2D.Welcome.csproj" />
+  <Project Path="EndlessBattle.PlayModeTests.csproj" />
+</Solution>

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b903f0cc4b71a2499279faf2d47155d, type: 3}
+  m_Name: Round_01
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Progression.RoundDataSO
+  roundIndex: 1
+  waves:
+  - {fileID: 11400000, guid: 8f8a5cb568eb9064fa63592c260961a0, type: 2}
+  - {fileID: 11400000, guid: 6835e421c63e03845b00e377c974938f, type: 2}
+  - {fileID: 11400000, guid: 0c1df5071f703cd49b14f934e08b37b5, type: 2}
+  - {fileID: 11400000, guid: 73781e7ef04d1f24b861ccef152a10e8, type: 2}
+  - {fileID: 11400000, guid: 2e78db43244a5a44ba6f6b19226fc610, type: 2}
+  - {fileID: 11400000, guid: 56e6f371cdb9f7c42bf691bd7d33f462, type: 2}
+  - {fileID: 11400000, guid: f4f7c8e309e80f743a7d01e4e0b5a61f, type: 2}
+  - {fileID: 11400000, guid: 7d92a95977c7d0c4b8be99b7da5fcf75, type: 2}
+  - {fileID: 11400000, guid: bbec6736396421240ad97b8b96603ae6, type: 2}
+  - {fileID: 11400000, guid: 57c2938e7c91f76429de50bc923f3d0d, type: 2}
+  bossData: {fileID: 11400000, guid: a0af7b7063599cb40b775831f6ce2f29, type: 2}

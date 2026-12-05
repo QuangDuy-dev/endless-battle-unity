@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1eae28cf3d374541a4d16dcb8d42799, type: 3}
+  m_Name: Wave_05
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Progression.WaveDataSO
+  waveIndex: 5
+  subWaves:
+  - SubWaveIndex: 1
+    Spawns:
+    - Monster: {fileID: 11400000, guid: a7c464a22805c8947ba41ed483125ef5, type: 2}
+      SlotIndex: 0
+      Delay: 0
+    - Monster: {fileID: 11400000, guid: e1816b72b7b73d54faa367efc567ead8, type: 2}
+      SlotIndex: 4
+      Delay: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 3.5
+  - SubWaveIndex: 2
+    Spawns:
+    - Monster: {fileID: 11400000, guid: 363fd241ef693804981180364e1fc42a, type: 2}
+      SlotIndex: 0
+      Delay: 0
+    - Monster: {fileID: 11400000, guid: c7ec207f7dd7be0478fa60b5c3722f8a, type: 2}
+      SlotIndex: 8
+      Delay: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 3.5
+  - SubWaveIndex: 3
+    Spawns:
+    - Monster: {fileID: 11400000, guid: a7c464a22805c8947ba41ed483125ef5, type: 2}
+      SlotIndex: 0
+      Delay: 0
+    - Monster: {fileID: 11400000, guid: e1816b72b7b73d54faa367efc567ead8, type: 2}
+      SlotIndex: 4
+      Delay: 0
+    - Monster: {fileID: 11400000, guid: c7ec207f7dd7be0478fa60b5c3722f8a, type: 2}
+      SlotIndex: 8
+      Delay: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 3.5
+  initialSpawns:
+  - Monster: {fileID: 11400000, guid: a7c464a22805c8947ba41ed483125ef5, type: 2}
+    SlotIndex: 0
+    Delay: 0
+  - Monster: {fileID: 11400000, guid: e1816b72b7b73d54faa367efc567ead8, type: 2}
+    SlotIndex: 4
+    Delay: 0
+  reinforcementSpawns: []
+  reinforcementDelay: 4

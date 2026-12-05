@@ -1,0 +1,1203 @@
+fileFormatVersion: 2
+guid: 92877816b53487f43bb14ee1eb36ef0c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8185804572935057514
+    second: pfx_crit_starburst_0
+  - first:
+      213: -820827617209082852
+    second: pfx_crit_starburst_1
+  - first:
+      213: -4353567441166962461
+    second: pfx_crit_starburst_2
+  - first:
+      213: -1117475869508535986
+    second: pfx_crit_starburst_3
+  - first:
+      213: 6681733769673257231
+    second: pfx_crit_starburst_4
+  - first:
+      213: 4651721343416806701
+    second: pfx_crit_starburst_5
+  - first:
+      213: 5928706529551480142
+    second: pfx_crit_starburst_6
+  - first:
+      213: 3244085676557837598
+    second: pfx_crit_starburst_7
+  - first:
+      213: -8867190489135984716
+    second: pfx_crit_starburst_8
+  - first:
+      213: -6984366549887383426
+    second: pfx_crit_starburst_9
+  - first:
+      213: 4156459380791939214
+    second: pfx_crit_starburst_10
+  - first:
+      213: 1080717527944244035
+    second: pfx_crit_starburst_11
+  - first:
+      213: 7415793287874049039
+    second: pfx_crit_starburst_12
+  - first:
+      213: -2607576863419935984
+    second: pfx_crit_starburst_13
+  - first:
+      213: 3931749815565839522
+    second: pfx_crit_starburst_14
+  - first:
+      213: 499563293106384476
+    second: pfx_crit_starburst_15
+  - first:
+      213: 4153422266650864516
+    second: pfx_crit_starburst_16
+  - first:
+      213: 957137562450288332
+    second: pfx_crit_starburst_17
+  - first:
+      213: 3928319581895986282
+    second: pfx_crit_starburst_18
+  - first:
+      213: -5492987746233699432
+    second: pfx_crit_starburst_19
+  - first:
+      213: 6775074526853053985
+    second: pfx_crit_starburst_20
+  - first:
+      213: 5115525573359199363
+    second: pfx_crit_starburst_21
+  - first:
+      213: 2963747789022460820
+    second: pfx_crit_starburst_22
+  - first:
+      213: 7860938016607727836
+    second: pfx_crit_starburst_23
+  - first:
+      213: 1199380782574260564
+    second: pfx_crit_starburst_24
+  - first:
+      213: -501645730303205380
+    second: pfx_crit_starburst_25
+  - first:
+      213: 7575144843739291437
+    second: pfx_crit_starburst_26
+  - first:
+      213: -767674016767458290
+    second: pfx_crit_starburst_27
+  - first:
+      213: 654982362432917888
+    second: pfx_crit_starburst_28
+  - first:
+      213: 2010053596151155512
+    second: pfx_crit_starburst_29
+  - first:
+      213: -7674515880152397815
+    second: pfx_crit_starburst_30
+  - first:
+      213: 1419626092185261065
+    second: pfx_crit_starburst_31
+  - first:
+      213: 2655052242000662201
+    second: pfx_crit_starburst_32
+  - first:
+      213: 463730080362674506
+    second: pfx_crit_starburst_33
+  - first:
+      213: 2877353178095256076
+    second: pfx_crit_starburst_34
+  - first:
+      213: 7730393190432012697
+    second: pfx_crit_starburst_35
+  - first:
+      213: 492480994413490306
+    second: pfx_crit_starburst_36
+  - first:
+      213: -8876655984443154167
+    second: pfx_crit_starburst_37
+  - first:
+      213: 6264713160977790082
+    second: pfx_crit_starburst_38
+  - first:
+      213: 4311774970009203525
+    second: pfx_crit_starburst_39
+  - first:
+      213: -3041045635031887538
+    second: pfx_crit_starburst_40
+  - first:
+      213: 2152731637794905955
+    second: pfx_crit_starburst_41
+  - first:
+      213: 4106453783787803583
+    second: pfx_crit_starburst_42
+  - first:
+      213: 8017406102643082303
+    second: pfx_crit_starburst_43
+  - first:
+      213: 5149511454630667192
+    second: pfx_crit_starburst_44
+  - first:
+      213: 484035577305491951
+    second: pfx_crit_starburst_45
+  - first:
+      213: 1151606881723471722
+    second: pfx_crit_starburst_46
+  - first:
+      213: 6142005631915612663
+    second: pfx_crit_starburst_47
+  - first:
+      213: 4424788484184410602
+    second: pfx_crit_starburst_48
+  - first:
+      213: -6095158079445833213
+    second: pfx_crit_starburst_49
+  - first:
+      213: 5389298752146017716
+    second: pfx_crit_starburst_000
+  - first:
+      213: -66395437184610194
+    second: pfx_crit_starburst_001
+  - first:
+      213: 5971629750876881580
+    second: pfx_crit_starburst_002
+  - first:
+      213: 8762155980939306441
+    second: pfx_crit_starburst_003
+  - first:
+      213: -4001545271880804270
+    second: pfx_crit_starburst_004
+  - first:
+      213: 5819800556834021183
+    second: pfx_crit_starburst_005
+  - first:
+      213: -4580461372202420304
+    second: pfx_crit_starburst_006
+  - first:
+      213: 4101662871622888031
+    second: pfx_crit_starburst_007
+  - first:
+      213: -4914624234519132641
+    second: pfx_crit_starburst_008
+  - first:
+      213: 813369158005374715
+    second: pfx_crit_starburst_009
+  - first:
+      213: 5746941115880217656
+    second: pfx_crit_starburst_010
+  - first:
+      213: 7002423632172234107
+    second: pfx_crit_starburst_011
+  - first:
+      213: -4077425373361418873
+    second: pfx_crit_starburst_012
+  - first:
+      213: 5093174263549130908
+    second: pfx_crit_starburst_013
+  - first:
+      213: 888340160005595633
+    second: pfx_crit_starburst_014
+  - first:
+      213: -3757120561800375047
+    second: pfx_crit_starburst_015
+  - first:
+      213: -4958237097251801418
+    second: pfx_crit_starburst_016
+  - first:
+      213: -4671051525671988841
+    second: pfx_crit_starburst_017
+  - first:
+      213: -5178943809712554558
+    second: pfx_crit_starburst_018
+  - first:
+      213: -916662017661823938
+    second: pfx_crit_starburst_019
+  - first:
+      213: 2455046359388681465
+    second: pfx_crit_starburst_020
+  - first:
+      213: 451208859620849200
+    second: pfx_crit_starburst_021
+  - first:
+      213: 8368779047732966672
+    second: pfx_crit_starburst_022
+  - first:
+      213: -4995903207517395727
+    second: pfx_crit_starburst_023
+  - first:
+      213: 2528484949662341418
+    second: pfx_crit_starburst_024
+  - first:
+      213: 1338553530313542574
+    second: pfx_crit_starburst_025
+  - first:
+      213: -1898933396232126151
+    second: pfx_crit_starburst_026
+  - first:
+      213: 8533637000246436172
+    second: pfx_crit_starburst_027
+  - first:
+      213: 7801241797076689874
+    second: pfx_crit_starburst_028
+  - first:
+      213: 993250565623857810
+    second: pfx_crit_starburst_029
+  - first:
+      213: 7476164269440394160
+    second: pfx_crit_starburst_030
+  - first:
+      213: -643682549366468170
+    second: pfx_crit_starburst_031
+  - first:
+      213: 1879282608973034937
+    second: pfx_crit_starburst_032
+  - first:
+      213: -4816387925040897615
+    second: pfx_crit_starburst_033
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pfx_crit_starburst_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd8e1e49a2aaca40800000000000000
+      internalID: 5389298752146017716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_001
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 600
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6097ef93bd141ff0800000000000000
+      internalID: -66395437184610194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_002
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 600
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2cb2f8e9d7fd250800000000000000
+      internalID: 5971629750876881580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_003
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 600
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5a376d07e699970800000000000000
+      internalID: 8762155980939306441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_004
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 600
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25896ecb6c7a778c0800000000000000
+      internalID: -4001545271880804270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_005
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 600
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f56b595c514c050800000000000000
+      internalID: 5819800556834021183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7f97a76aeee60c0800000000000000
+      internalID: -4580461372202420304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_007
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 480
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5aad7376a80ce830800000000000000
+      internalID: 4101662871622888031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_008
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 480
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1606f82c4fbbcbb0800000000000000
+      internalID: -4914624234519132641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_009
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 480
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe3b2690faa94b00800000000000000
+      internalID: 813369158005374715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_010
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 480
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c902d0f7c31cf40800000000000000
+      internalID: 5746941115880217656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_011
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 480
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b753d6a613b9d2160800000000000000
+      internalID: 7002423632172234107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78dc0aed9331a67c0800000000000000
+      internalID: -4077425373361418873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_013
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 360
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98f10602079ea640800000000000000
+      internalID: 5093174263549130908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_014
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 360
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1e8dc3ba4045c00800000000000000
+      internalID: 888340160005595633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_015
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 360
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4929f41c60cdbc0800000000000000
+      internalID: -3757120561800375047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_016
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 360
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6742241adc03bb0800000000000000
+      internalID: -4958237097251801418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_017
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 360
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79156ccb2671d2fb0800000000000000
+      internalID: -4671051525671988841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdff565b02b028b0800000000000000
+      internalID: -5178943809712554558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_019
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 240
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e349c2a60cc5743f0800000000000000
+      internalID: -916662017661823938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_020
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 240
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f47a7e08a3121220800000000000000
+      internalID: 2455046359388681465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_021
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 240
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036b5353114034600800000000000000
+      internalID: 451208859620849200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_022
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 240
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015fad74430e32470800000000000000
+      internalID: 8368779047732966672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_023
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 240
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4e0bf808cfaaab0800000000000000
+      internalID: -4995903207517395727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a299b8c4aabf61320800000000000000
+      internalID: 2528484949662341418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_025
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 120
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab0f27085f739210800000000000000
+      internalID: 1338553530313542574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_026
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 120
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93145791322a5a5e0800000000000000
+      internalID: -1898933396232126151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_027
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 120
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41a1d973a19d6670800000000000000
+      internalID: 8533637000246436172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_028
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 120
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3afa9e414934c60800000000000000
+      internalID: 7801241797076689874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_029
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 120
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29247f0802cb8cd00800000000000000
+      internalID: 993250565623857810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3667aeacba0c760800000000000000
+      internalID: 7476164269440394160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_031
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 0
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1d4e8b12e2117f0800000000000000
+      internalID: -643682549366468170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_032
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 0
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b53864739d841a10800000000000000
+      internalID: 1879282608973034937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_crit_starburst_033
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 0
+        width: 152
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1e47353b0c82db0800000000000000
+      internalID: -4816387925040897615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pfx_crit_starburst_0: -8185804572935057514
+      pfx_crit_starburst_000: 5389298752146017716
+      pfx_crit_starburst_001: -66395437184610194
+      pfx_crit_starburst_002: 5971629750876881580
+      pfx_crit_starburst_003: 8762155980939306441
+      pfx_crit_starburst_004: -4001545271880804270
+      pfx_crit_starburst_005: 5819800556834021183
+      pfx_crit_starburst_006: -4580461372202420304
+      pfx_crit_starburst_007: 4101662871622888031
+      pfx_crit_starburst_008: -4914624234519132641
+      pfx_crit_starburst_009: 813369158005374715
+      pfx_crit_starburst_010: 5746941115880217656
+      pfx_crit_starburst_011: 7002423632172234107
+      pfx_crit_starburst_012: -4077425373361418873
+      pfx_crit_starburst_013: 5093174263549130908
+      pfx_crit_starburst_014: 888340160005595633
+      pfx_crit_starburst_015: -3757120561800375047
+      pfx_crit_starburst_016: -4958237097251801418
+      pfx_crit_starburst_017: -4671051525671988841
+      pfx_crit_starburst_018: -5178943809712554558
+      pfx_crit_starburst_019: -916662017661823938
+      pfx_crit_starburst_020: 2455046359388681465
+      pfx_crit_starburst_021: 451208859620849200
+      pfx_crit_starburst_022: 8368779047732966672
+      pfx_crit_starburst_023: -4995903207517395727
+      pfx_crit_starburst_024: 2528484949662341418
+      pfx_crit_starburst_025: 1338553530313542574
+      pfx_crit_starburst_026: -1898933396232126151
+      pfx_crit_starburst_027: 8533637000246436172
+      pfx_crit_starburst_028: 7801241797076689874
+      pfx_crit_starburst_029: 993250565623857810
+      pfx_crit_starburst_030: 7476164269440394160
+      pfx_crit_starburst_031: -643682549366468170
+      pfx_crit_starburst_032: 1879282608973034937
+      pfx_crit_starburst_033: -4816387925040897615
+      pfx_crit_starburst_1: -820827617209082852
+      pfx_crit_starburst_10: 4156459380791939214
+      pfx_crit_starburst_11: 1080717527944244035
+      pfx_crit_starburst_12: 7415793287874049039
+      pfx_crit_starburst_13: -2607576863419935984
+      pfx_crit_starburst_14: 3931749815565839522
+      pfx_crit_starburst_15: 499563293106384476
+      pfx_crit_starburst_16: 4153422266650864516
+      pfx_crit_starburst_17: 957137562450288332
+      pfx_crit_starburst_18: 3928319581895986282
+      pfx_crit_starburst_19: -5492987746233699432
+      pfx_crit_starburst_2: -4353567441166962461
+      pfx_crit_starburst_20: 6775074526853053985
+      pfx_crit_starburst_21: 5115525573359199363
+      pfx_crit_starburst_22: 2963747789022460820
+      pfx_crit_starburst_23: 7860938016607727836
+      pfx_crit_starburst_24: 1199380782574260564
+      pfx_crit_starburst_25: -501645730303205380
+      pfx_crit_starburst_26: 7575144843739291437
+      pfx_crit_starburst_27: -767674016767458290
+      pfx_crit_starburst_28: 654982362432917888
+      pfx_crit_starburst_29: 2010053596151155512
+      pfx_crit_starburst_3: -1117475869508535986
+      pfx_crit_starburst_30: -7674515880152397815
+      pfx_crit_starburst_31: 1419626092185261065
+      pfx_crit_starburst_32: 2655052242000662201
+      pfx_crit_starburst_33: 463730080362674506
+      pfx_crit_starburst_34: 2877353178095256076
+      pfx_crit_starburst_35: 7730393190432012697
+      pfx_crit_starburst_36: 492480994413490306
+      pfx_crit_starburst_37: -8876655984443154167
+      pfx_crit_starburst_38: 6264713160977790082
+      pfx_crit_starburst_39: 4311774970009203525
+      pfx_crit_starburst_4: 6681733769673257231
+      pfx_crit_starburst_40: -3041045635031887538
+      pfx_crit_starburst_41: 2152731637794905955
+      pfx_crit_starburst_42: 4106453783787803583
+      pfx_crit_starburst_43: 8017406102643082303
+      pfx_crit_starburst_44: 5149511454630667192
+      pfx_crit_starburst_45: 484035577305491951
+      pfx_crit_starburst_46: 1151606881723471722
+      pfx_crit_starburst_47: 6142005631915612663
+      pfx_crit_starburst_48: 4424788484184410602
+      pfx_crit_starburst_49: -6095158079445833213
+      pfx_crit_starburst_5: 4651721343416806701
+      pfx_crit_starburst_6: 5928706529551480142
+      pfx_crit_starburst_7: 3244085676557837598
+      pfx_crit_starburst_8: -8867190489135984716
+      pfx_crit_starburst_9: -6984366549887383426
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

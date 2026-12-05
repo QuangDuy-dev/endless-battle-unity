@@ -1,0 +1,683 @@
+fileFormatVersion: 2
+guid: 0db483d2ee3282b46864a3a9dd07d83f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6387921386624162631
+    second: giga_shield_aura_0
+  - first:
+      213: 7714074611921785332
+    second: giga_shield_aura_1
+  - first:
+      213: -6361638417371253965
+    second: giga_shield_aura_2
+  - first:
+      213: 743717556009620681
+    second: giga_shield_aura_3
+  - first:
+      213: 4115550495270132196
+    second: giga_shield_aura_4
+  - first:
+      213: -4605128717218740547
+    second: giga_shield_aura_5
+  - first:
+      213: -4018488905244984358
+    second: giga_shield_aura_6
+  - first:
+      213: 1646914053532576057
+    second: giga_shield_aura_7
+  - first:
+      213: -937021373687922638
+    second: giga_shield_aura_8
+  - first:
+      213: 7543094057908417981
+    second: giga_shield_aura_9
+  - first:
+      213: 271584789413412319
+    second: giga_shield_aura_10
+  - first:
+      213: 249554824778576225
+    second: giga_shield_aura_11
+  - first:
+      213: 4308609936028996603
+    second: giga_shield_aura_12
+  - first:
+      213: 5219990841803585057
+    second: giga_shield_aura_13
+  - first:
+      213: -3366568516601916553
+    second: giga_shield_aura_14
+  - first:
+      213: 3312346814916457987
+    second: giga_shield_aura_15
+  - first:
+      213: 8829953324065316488
+    second: giga_shield_aura_16
+  - first:
+      213: 2964946289609504279
+    second: giga_shield_aura_17
+  - first:
+      213: 2627688548300198828
+    second: giga_shield_aura_18
+  - first:
+      213: -6853442348700351157
+    second: giga_shield_aura_19
+  - first:
+      213: 1051676021073418219
+    second: giga_shield_aura_20
+  - first:
+      213: 450774802693935449
+    second: giga_shield_aura_21
+  - first:
+      213: -7773987381205647370
+    second: giga_shield_aura_22
+  - first:
+      213: 8836784339779701098
+    second: giga_shield_aura_23
+  - first:
+      213: 8475224016565742832
+    second: giga_shield_aura_000
+  - first:
+      213: -6629269799814502905
+    second: giga_shield_aura_001
+  - first:
+      213: 4164614049976134405
+    second: giga_shield_aura_002
+  - first:
+      213: 3063839308291948674
+    second: giga_shield_aura_003
+  - first:
+      213: 8146253243227736458
+    second: giga_shield_aura_004
+  - first:
+      213: -1925590861230187821
+    second: giga_shield_aura_005
+  - first:
+      213: 8212832942983759496
+    second: giga_shield_aura_006
+  - first:
+      213: 6009734514924107467
+    second: giga_shield_aura_007
+  - first:
+      213: 2643986637128376584
+    second: giga_shield_aura_008
+  - first:
+      213: 3249278053561648077
+    second: giga_shield_aura_009
+  - first:
+      213: -3838295342155362619
+    second: giga_shield_aura_010
+  - first:
+      213: 6559224538553612945
+    second: giga_shield_aura_011
+  - first:
+      213: -8400304970233592726
+    second: giga_shield_aura_012
+  - first:
+      213: 1291672275972608111
+    second: giga_shield_aura_013
+  - first:
+      213: 1832074644593441997
+    second: giga_shield_aura_014
+  - first:
+      213: 2909335821889776204
+    second: giga_shield_aura_015
+  - first:
+      213: 6474915536339638770
+    second: giga_shield_aura_016
+  - first:
+      213: 4523004973205911229
+    second: giga_shield_aura_017
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: giga_shield_aura_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fca243e65b0e9570800000000000000
+      internalID: 8475224016565742832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_001
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706e4dd8d3a1004a0800000000000000
+      internalID: -6629269799814502905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_002
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50bad63d96eabc930800000000000000
+      internalID: 4164614049976134405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_003
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280ce933e91f48a20800000000000000
+      internalID: 3063839308291948674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_004
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8986fcf92e4d0170800000000000000
+      internalID: 8146253243227736458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_005
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dad2ad505de645e0800000000000000
+      internalID: -1925590861230187821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_006
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8864c265c08d9f170800000000000000
+      internalID: 8212832942983759496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_007
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6b47c43bdd66350800000000000000
+      internalID: 6009734514924107467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_008
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801aae886d351b420800000000000000
+      internalID: 2643986637128376584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_009
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3c30f9c21c71d20800000000000000
+      internalID: 3249278053561648077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_010
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce0bc3f8b2abbac0800000000000000
+      internalID: -3838295342155362619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_011
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a738e27fb070b50800000000000000
+      internalID: 6559224538553612945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_012
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a644744e22f1c6b80800000000000000
+      internalID: -8400304970233592726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_013
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6051976711fce110800000000000000
+      internalID: 1291672275972608111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_014
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dccfdf8be26dc6910800000000000000
+      internalID: 1832074644593441997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_015
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a2f040489006820800000000000000
+      internalID: 2909335821889776204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_016
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f99e2eef558bd950800000000000000
+      internalID: 6474915536339638770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_shield_aura_017
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db673492f01f4ce30800000000000000
+      internalID: 4523004973205911229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      giga_shield_aura_0: -6387921386624162631
+      giga_shield_aura_000: 8475224016565742832
+      giga_shield_aura_001: -6629269799814502905
+      giga_shield_aura_002: 4164614049976134405
+      giga_shield_aura_003: 3063839308291948674
+      giga_shield_aura_004: 8146253243227736458
+      giga_shield_aura_005: -1925590861230187821
+      giga_shield_aura_006: 8212832942983759496
+      giga_shield_aura_007: 6009734514924107467
+      giga_shield_aura_008: 2643986637128376584
+      giga_shield_aura_009: 3249278053561648077
+      giga_shield_aura_010: -3838295342155362619
+      giga_shield_aura_011: 6559224538553612945
+      giga_shield_aura_012: -8400304970233592726
+      giga_shield_aura_013: 1291672275972608111
+      giga_shield_aura_014: 1832074644593441997
+      giga_shield_aura_015: 2909335821889776204
+      giga_shield_aura_016: 6474915536339638770
+      giga_shield_aura_017: 4523004973205911229
+      giga_shield_aura_1: 7714074611921785332
+      giga_shield_aura_10: 271584789413412319
+      giga_shield_aura_11: 249554824778576225
+      giga_shield_aura_12: 4308609936028996603
+      giga_shield_aura_13: 5219990841803585057
+      giga_shield_aura_14: -3366568516601916553
+      giga_shield_aura_15: 3312346814916457987
+      giga_shield_aura_16: 8829953324065316488
+      giga_shield_aura_17: 2964946289609504279
+      giga_shield_aura_18: 2627688548300198828
+      giga_shield_aura_19: -6853442348700351157
+      giga_shield_aura_2: -6361638417371253965
+      giga_shield_aura_20: 1051676021073418219
+      giga_shield_aura_21: 450774802693935449
+      giga_shield_aura_22: -7773987381205647370
+      giga_shield_aura_23: 8836784339779701098
+      giga_shield_aura_3: 743717556009620681
+      giga_shield_aura_4: 4115550495270132196
+      giga_shield_aura_5: -4605128717218740547
+      giga_shield_aura_6: -4018488905244984358
+      giga_shield_aura_7: 1646914053532576057
+      giga_shield_aura_8: -937021373687922638
+      giga_shield_aura_9: 7543094057908417981
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1207 @@
+fileFormatVersion: 2
+guid: e5fd47501d61fa14ab3db53e10129ae9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3220591360151654928
+    second: pfx_shield_aura_0
+  - first:
+      213: -5577770286562999075
+    second: pfx_shield_aura_1
+  - first:
+      213: 3592238714126710825
+    second: pfx_shield_aura_2
+  - first:
+      213: 6558440068169643157
+    second: pfx_shield_aura_3
+  - first:
+      213: -2530311229773352791
+    second: pfx_shield_aura_4
+  - first:
+      213: 7789270654758483315
+    second: pfx_shield_aura_5
+  - first:
+      213: -1806120276473744448
+    second: pfx_shield_aura_6
+  - first:
+      213: 5303312695776989312
+    second: pfx_shield_aura_7
+  - first:
+      213: -7956542154768028579
+    second: pfx_shield_aura_8
+  - first:
+      213: 1079488210750678168
+    second: pfx_shield_aura_9
+  - first:
+      213: -8716673519113351809
+    second: pfx_shield_aura_10
+  - first:
+      213: -330178017935798469
+    second: pfx_shield_aura_11
+  - first:
+      213: 7306697841199795949
+    second: pfx_shield_aura_12
+  - first:
+      213: 3134064538635223093
+    second: pfx_shield_aura_13
+  - first:
+      213: -2136228455206325943
+    second: pfx_shield_aura_14
+  - first:
+      213: 4115085048058727987
+    second: pfx_shield_aura_15
+  - first:
+      213: -951313527865256372
+    second: pfx_shield_aura_16
+  - first:
+      213: 36816611506859266
+    second: pfx_shield_aura_17
+  - first:
+      213: 5864123979615126789
+    second: pfx_shield_aura_18
+  - first:
+      213: -8085965046804239052
+    second: pfx_shield_aura_19
+  - first:
+      213: -7617660596726150742
+    second: pfx_shield_aura_20
+  - first:
+      213: -822241870326909604
+    second: pfx_shield_aura_21
+  - first:
+      213: 1518900708491306137
+    second: pfx_shield_aura_22
+  - first:
+      213: -1967005130597018672
+    second: pfx_shield_aura_23
+  - first:
+      213: 3304430812478628925
+    second: pfx_shield_aura_24
+  - first:
+      213: 7872561424944654863
+    second: pfx_shield_aura_25
+  - first:
+      213: -1724144630112304012
+    second: pfx_shield_aura_26
+  - first:
+      213: 6584129576547024599
+    second: pfx_shield_aura_27
+  - first:
+      213: 7343785615666819451
+    second: pfx_shield_aura_28
+  - first:
+      213: -647520590571472140
+    second: pfx_shield_aura_29
+  - first:
+      213: 1855562150255109197
+    second: pfx_shield_aura_30
+  - first:
+      213: 3002846174234418959
+    second: pfx_shield_aura_31
+  - first:
+      213: 6910426856509640119
+    second: pfx_shield_aura_32
+  - first:
+      213: 4562444624943437218
+    second: pfx_shield_aura_33
+  - first:
+      213: 6134292894411110277
+    second: pfx_shield_aura_34
+  - first:
+      213: -21762819038967942
+    second: pfx_shield_aura_35
+  - first:
+      213: 8667837965256988202
+    second: pfx_shield_aura_36
+  - first:
+      213: 8387133553564988558
+    second: pfx_shield_aura_37
+  - first:
+      213: 494210496192174740
+    second: pfx_shield_aura_38
+  - first:
+      213: -5628718831986251290
+    second: pfx_shield_aura_39
+  - first:
+      213: 4168680484855021631
+    second: pfx_shield_aura_40
+  - first:
+      213: 3129047362441732345
+    second: pfx_shield_aura_41
+  - first:
+      213: 40261932783061617
+    second: pfx_shield_aura_42
+  - first:
+      213: 526150427297347629
+    second: pfx_shield_aura_43
+  - first:
+      213: -6603507863377218284
+    second: pfx_shield_aura_44
+  - first:
+      213: -7686144296687311721
+    second: pfx_shield_aura_45
+  - first:
+      213: 6693383868286270121
+    second: pfx_shield_aura_46
+  - first:
+      213: -8328537975745603984
+    second: pfx_shield_aura_47
+  - first:
+      213: -3177330234917212739
+    second: pfx_shield_aura_48
+  - first:
+      213: 7262467424421933900
+    second: pfx_shield_aura_49
+  - first:
+      213: 3150092775641485144
+    second: pfx_shield_aura_50
+  - first:
+      213: -7994370229347258756
+    second: pfx_shield_aura_000
+  - first:
+      213: -4040478988489093399
+    second: pfx_shield_aura_001
+  - first:
+      213: -8415185583811787260
+    second: pfx_shield_aura_002
+  - first:
+      213: 825154859297592596
+    second: pfx_shield_aura_003
+  - first:
+      213: -7413228677393316473
+    second: pfx_shield_aura_004
+  - first:
+      213: 288849232023434266
+    second: pfx_shield_aura_005
+  - first:
+      213: 6507961501671886439
+    second: pfx_shield_aura_006
+  - first:
+      213: 7801767039324216584
+    second: pfx_shield_aura_007
+  - first:
+      213: -3692885834115552743
+    second: pfx_shield_aura_008
+  - first:
+      213: 3579329813472818298
+    second: pfx_shield_aura_009
+  - first:
+      213: -7324836725182311773
+    second: pfx_shield_aura_010
+  - first:
+      213: 9205050431544416705
+    second: pfx_shield_aura_011
+  - first:
+      213: -4266524855456974394
+    second: pfx_shield_aura_012
+  - first:
+      213: -865821650427233051
+    second: pfx_shield_aura_013
+  - first:
+      213: -8376015071316216147
+    second: pfx_shield_aura_014
+  - first:
+      213: -7685343165757295865
+    second: pfx_shield_aura_015
+  - first:
+      213: -5376654710673819640
+    second: pfx_shield_aura_016
+  - first:
+      213: 7247333293474213230
+    second: pfx_shield_aura_017
+  - first:
+      213: 6997084394169278456
+    second: pfx_shield_aura_018
+  - first:
+      213: 4181717625983796647
+    second: pfx_shield_aura_019
+  - first:
+      213: 532008393124554145
+    second: pfx_shield_aura_020
+  - first:
+      213: 8667722394266755936
+    second: pfx_shield_aura_021
+  - first:
+      213: 9189887131536313781
+    second: pfx_shield_aura_022
+  - first:
+      213: -7422246266580545767
+    second: pfx_shield_aura_023
+  - first:
+      213: -6180086802651656868
+    second: pfx_shield_aura_024
+  - first:
+      213: 5197810821822258290
+    second: pfx_shield_aura_025
+  - first:
+      213: -4198849745511081836
+    second: pfx_shield_aura_026
+  - first:
+      213: 3203503535747768044
+    second: pfx_shield_aura_027
+  - first:
+      213: 4490821986384994267
+    second: pfx_shield_aura_028
+  - first:
+      213: 5872430063872246069
+    second: pfx_shield_aura_029
+  - first:
+      213: 3538624999222393172
+    second: pfx_shield_aura_030
+  - first:
+      213: 8915641721575080785
+    second: pfx_shield_aura_031
+  - first:
+      213: -1574969675542948568
+    second: pfx_shield_aura_032
+  - first:
+      213: -2520632728976274148
+    second: pfx_shield_aura_033
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pfx_shield_aura_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e6cc4e1aa4e0190800000000000000
+      internalID: -7994370229347258756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_001
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 624
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee8da074c55de7c0800000000000000
+      internalID: -4040478988489093399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_002
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 624
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40609ed0c41473b80800000000000000
+      internalID: -8415185583811787260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_003
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 624
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415de1109f9837b00800000000000000
+      internalID: 825154859297592596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_004
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 624
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7858b3d7bcbee1990800000000000000
+      internalID: -7413228677393316473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14b66c98d2320400800000000000000
+      internalID: 288849232023434266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_006
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 520
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e021f418ce05a50800000000000000
+      internalID: 6507961501671886439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_007
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 520
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d554769c1754c60800000000000000
+      internalID: 7801767039324216584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_008
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 520
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a687d46eb30ccc0800000000000000
+      internalID: -3692885834115552743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_009
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 520
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74330250855ca130800000000000000
+      internalID: 3579329813472818298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2d5cd9ec3f85a90800000000000000
+      internalID: -7324836725182311773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_011
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9d2c7d898eebf70800000000000000
+      internalID: 9205050431544416705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_012
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9bc1dbf324ac4c0800000000000000
+      internalID: -4266524855456974394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_013
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec3177dbcbfbf3f0800000000000000
+      internalID: -865821650427233051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_014
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 416
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6f0e0bbaa62cb80800000000000000
+      internalID: -8376015071316216147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7037f040c1d285590800000000000000
+      internalID: -7685343165757295865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_016
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8083b5207094265b0800000000000000
+      internalID: -5376654710673819640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_017
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d646e7b33b39460800000000000000
+      internalID: 7247333293474213230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_018
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff93e13f23aa1160800000000000000
+      internalID: 6997084394169278456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_019
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 312
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a501cf6602780a30800000000000000
+      internalID: 4181717625983796647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a527b990d2126700800000000000000
+      internalID: 532008393124554145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_021
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063e7f1189fe94870800000000000000
+      internalID: 8667722394266755936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_022
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdc721f7a9098f70800000000000000
+      internalID: 9189887131536313781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_023
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f4ff46852eef890800000000000000
+      internalID: -7422246266580545767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_024
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 208
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d4ed6ebcbeb3aa0800000000000000
+      internalID: -6180086802651656868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c956c3765522840800000000000000
+      internalID: 5197810821822258290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_026
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49892952760bab5c0800000000000000
+      internalID: -4198849745511081836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_027
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee14fc2e71257c20800000000000000
+      internalID: 3203503535747768044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_028
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfddff9dca925e30800000000000000
+      internalID: 4490821986384994267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_029
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 104
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5310e6597001f7150800000000000000
+      internalID: 5872430063872246069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459b7f730b8bb1130800000000000000
+      internalID: 3538624999222393172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_031
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 0
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153822f98e8babb70800000000000000
+      internalID: 8915641721575080785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_032
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8251045bc65942ae0800000000000000
+      internalID: -1574969675542948568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_shield_aura_033
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 0
+        width: 148
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d452c43e9e40dd0800000000000000
+      internalID: -2520632728976274148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pfx_shield_aura_0: -3220591360151654928
+      pfx_shield_aura_000: -7994370229347258756
+      pfx_shield_aura_001: -4040478988489093399
+      pfx_shield_aura_002: -8415185583811787260
+      pfx_shield_aura_003: 825154859297592596
+      pfx_shield_aura_004: -7413228677393316473
+      pfx_shield_aura_005: 288849232023434266
+      pfx_shield_aura_006: 6507961501671886439
+      pfx_shield_aura_007: 7801767039324216584
+      pfx_shield_aura_008: -3692885834115552743
+      pfx_shield_aura_009: 3579329813472818298
+      pfx_shield_aura_010: -7324836725182311773
+      pfx_shield_aura_011: 9205050431544416705
+      pfx_shield_aura_012: -4266524855456974394
+      pfx_shield_aura_013: -865821650427233051
+      pfx_shield_aura_014: -8376015071316216147
+      pfx_shield_aura_015: -7685343165757295865
+      pfx_shield_aura_016: -5376654710673819640
+      pfx_shield_aura_017: 7247333293474213230
+      pfx_shield_aura_018: 6997084394169278456
+      pfx_shield_aura_019: 4181717625983796647
+      pfx_shield_aura_020: 532008393124554145
+      pfx_shield_aura_021: 8667722394266755936
+      pfx_shield_aura_022: 9189887131536313781
+      pfx_shield_aura_023: -7422246266580545767
+      pfx_shield_aura_024: -6180086802651656868
+      pfx_shield_aura_025: 5197810821822258290
+      pfx_shield_aura_026: -4198849745511081836
+      pfx_shield_aura_027: 3203503535747768044
+      pfx_shield_aura_028: 4490821986384994267
+      pfx_shield_aura_029: 5872430063872246069
+      pfx_shield_aura_030: 3538624999222393172
+      pfx_shield_aura_031: 8915641721575080785
+      pfx_shield_aura_032: -1574969675542948568
+      pfx_shield_aura_033: -2520632728976274148
+      pfx_shield_aura_1: -5577770286562999075
+      pfx_shield_aura_10: -8716673519113351809
+      pfx_shield_aura_11: -330178017935798469
+      pfx_shield_aura_12: 7306697841199795949
+      pfx_shield_aura_13: 3134064538635223093
+      pfx_shield_aura_14: -2136228455206325943
+      pfx_shield_aura_15: 4115085048058727987
+      pfx_shield_aura_16: -951313527865256372
+      pfx_shield_aura_17: 36816611506859266
+      pfx_shield_aura_18: 5864123979615126789
+      pfx_shield_aura_19: -8085965046804239052
+      pfx_shield_aura_2: 3592238714126710825
+      pfx_shield_aura_20: -7617660596726150742
+      pfx_shield_aura_21: -822241870326909604
+      pfx_shield_aura_22: 1518900708491306137
+      pfx_shield_aura_23: -1967005130597018672
+      pfx_shield_aura_24: 3304430812478628925
+      pfx_shield_aura_25: 7872561424944654863
+      pfx_shield_aura_26: -1724144630112304012
+      pfx_shield_aura_27: 6584129576547024599
+      pfx_shield_aura_28: 7343785615666819451
+      pfx_shield_aura_29: -647520590571472140
+      pfx_shield_aura_3: 6558440068169643157
+      pfx_shield_aura_30: 1855562150255109197
+      pfx_shield_aura_31: 3002846174234418959
+      pfx_shield_aura_32: 6910426856509640119
+      pfx_shield_aura_33: 4562444624943437218
+      pfx_shield_aura_34: 6134292894411110277
+      pfx_shield_aura_35: -21762819038967942
+      pfx_shield_aura_36: 8667837965256988202
+      pfx_shield_aura_37: 8387133553564988558
+      pfx_shield_aura_38: 494210496192174740
+      pfx_shield_aura_39: -5628718831986251290
+      pfx_shield_aura_4: -2530311229773352791
+      pfx_shield_aura_40: 4168680484855021631
+      pfx_shield_aura_41: 3129047362441732345
+      pfx_shield_aura_42: 40261932783061617
+      pfx_shield_aura_43: 526150427297347629
+      pfx_shield_aura_44: -6603507863377218284
+      pfx_shield_aura_45: -7686144296687311721
+      pfx_shield_aura_46: 6693383868286270121
+      pfx_shield_aura_47: -8328537975745603984
+      pfx_shield_aura_48: -3177330234917212739
+      pfx_shield_aura_49: 7262467424421933900
+      pfx_shield_aura_5: 7789270654758483315
+      pfx_shield_aura_50: 3150092775641485144
+      pfx_shield_aura_6: -1806120276473744448
+      pfx_shield_aura_7: 5303312695776989312
+      pfx_shield_aura_8: -7956542154768028579
+      pfx_shield_aura_9: 1079488210750678168
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

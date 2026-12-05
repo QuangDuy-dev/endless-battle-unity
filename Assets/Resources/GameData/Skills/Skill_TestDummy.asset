@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_TestDummy
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_test_dummy
+  skillName: '[Sandbox] Dummy Radial Swing'
+  description: Toggleable sandbox weapon skill using MOBA RadialBlastDeliverySO.
+  icon: {fileID: 21300000, guid: c21d07ea3f90fa24d88d68e27c77bc12, type: 3}
+  category: 0
+  weight: 1
+  castDuration: 0.55
+  cooldownDuration: 1.6
+  hitCount: 1
+  delayBetweenHits: 0.1
+  targetFilter: {fileID: 11400000, guid: 70315f9a1dcc5e04ea0eea194aae2e10, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 61a17a574e7ac0548ad14f70e041695c, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: a9471062d9cdafd46912072ad8cd5c63, type: 2}
+  visualAudio: {fileID: 11400000, guid: 48c4503ab2219434194b4f1a8afdef6f, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

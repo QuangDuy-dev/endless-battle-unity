@@ -1,0 +1,1167 @@
+fileFormatVersion: 2
+guid: a623b407e10d0014eb0481cc67103ad8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1737371696548325982
+    second: pfx_sword_slash_0
+  - first:
+      213: 5989428422210639245
+    second: pfx_sword_slash_1
+  - first:
+      213: -6372848733407075272
+    second: pfx_sword_slash_2
+  - first:
+      213: -2734049482831314811
+    second: pfx_sword_slash_3
+  - first:
+      213: -2979783905366832817
+    second: pfx_sword_slash_4
+  - first:
+      213: 2658286350907721543
+    second: pfx_sword_slash_5
+  - first:
+      213: 157537719328849369
+    second: pfx_sword_slash_6
+  - first:
+      213: -8735640502530465156
+    second: pfx_sword_slash_7
+  - first:
+      213: -7601162847748307022
+    second: pfx_sword_slash_8
+  - first:
+      213: -6996847229135346026
+    second: pfx_sword_slash_9
+  - first:
+      213: -4477797456054168220
+    second: pfx_sword_slash_10
+  - first:
+      213: 7690415789606917284
+    second: pfx_sword_slash_11
+  - first:
+      213: 3162670531536122650
+    second: pfx_sword_slash_12
+  - first:
+      213: -1683809278846796816
+    second: pfx_sword_slash_13
+  - first:
+      213: 2062396745156740758
+    second: pfx_sword_slash_14
+  - first:
+      213: 2231414761032494408
+    second: pfx_sword_slash_15
+  - first:
+      213: -1262637431473928500
+    second: pfx_sword_slash_16
+  - first:
+      213: 9002916365286771141
+    second: pfx_sword_slash_17
+  - first:
+      213: 9043366163614016331
+    second: pfx_sword_slash_18
+  - first:
+      213: 5617974759537246608
+    second: pfx_sword_slash_19
+  - first:
+      213: -2745186075563687328
+    second: pfx_sword_slash_20
+  - first:
+      213: -4683777429008167514
+    second: pfx_sword_slash_21
+  - first:
+      213: 7426138801606065733
+    second: pfx_sword_slash_22
+  - first:
+      213: -2997385971826432675
+    second: pfx_sword_slash_23
+  - first:
+      213: -9099851667295216775
+    second: pfx_sword_slash_24
+  - first:
+      213: -3436135583106151695
+    second: pfx_sword_slash_25
+  - first:
+      213: -6651075048376265971
+    second: pfx_sword_slash_26
+  - first:
+      213: -7835793910362703558
+    second: pfx_sword_slash_27
+  - first:
+      213: -6627316390868501968
+    second: pfx_sword_slash_28
+  - first:
+      213: 9105341705581669961
+    second: pfx_sword_slash_29
+  - first:
+      213: -6884337858167931181
+    second: pfx_sword_slash_30
+  - first:
+      213: 5248385494802707961
+    second: pfx_sword_slash_31
+  - first:
+      213: 8870646991015957476
+    second: pfx_sword_slash_32
+  - first:
+      213: 1451162002932846559
+    second: pfx_sword_slash_33
+  - first:
+      213: 5120189196938738067
+    second: pfx_sword_slash_34
+  - first:
+      213: -7287928665498049220
+    second: pfx_sword_slash_35
+  - first:
+      213: -9045863229846808738
+    second: pfx_sword_slash_36
+  - first:
+      213: 6107333732719435660
+    second: pfx_sword_slash_37
+  - first:
+      213: -1854773569241050265
+    second: pfx_sword_slash_38
+  - first:
+      213: 3696574217636629965
+    second: pfx_sword_slash_39
+  - first:
+      213: 5905022976155320729
+    second: pfx_sword_slash_40
+  - first:
+      213: 5137423801863770473
+    second: pfx_sword_slash_41
+  - first:
+      213: 1971502007320669752
+    second: pfx_sword_slash_42
+  - first:
+      213: 326083619494863634
+    second: pfx_sword_slash_43
+  - first:
+      213: -2521952581548385244
+    second: pfx_sword_slash_44
+  - first:
+      213: -6515160462267651725
+    second: pfx_sword_slash_45
+  - first:
+      213: 981704527183863234
+    second: pfx_sword_slash_46
+  - first:
+      213: 8541611130613944541
+    second: pfx_sword_slash_47
+  - first:
+      213: 8071921300624845518
+    second: pfx_sword_slash_48
+  - first:
+      213: 8872535157629097128
+    second: pfx_sword_slash_49
+  - first:
+      213: -2338704077392027235
+    second: pfx_sword_slash_50
+  - first:
+      213: 9121666545081263907
+    second: pfx_sword_slash_51
+  - first:
+      213: -1403103339226202438
+    second: pfx_sword_slash_52
+  - first:
+      213: -3355939172811546703
+    second: pfx_sword_slash_53
+  - first:
+      213: -7247535809513611705
+    second: pfx_sword_slash_54
+  - first:
+      213: 711976682102477543
+    second: pfx_sword_slash_55
+  - first:
+      213: 5090759899555397394
+    second: pfx_sword_slash_56
+  - first:
+      213: 5686382253059717690
+    second: pfx_sword_slash_57
+  - first:
+      213: -4213066946284355536
+    second: pfx_sword_slash_58
+  - first:
+      213: -115811646604912247
+    second: pfx_sword_slash_59
+  - first:
+      213: 1510769235329469188
+    second: pfx_sword_slash_60
+  - first:
+      213: 7195967022958927695
+    second: pfx_sword_slash_61
+  - first:
+      213: -6455182800520481250
+    second: pfx_sword_slash_62
+  - first:
+      213: 1703482684094114659
+    second: pfx_sword_slash_63
+  - first:
+      213: 5600012356774595424
+    second: pfx_sword_slash_64
+  - first:
+      213: -666853540435531293
+    second: pfx_sword_slash_65
+  - first:
+      213: 8421147060476735056
+    second: pfx_sword_slash_66
+  - first:
+      213: 8083185143129017382
+    second: pfx_sword_slash_67
+  - first:
+      213: 2464338986043724904
+    second: pfx_sword_slash_68
+  - first:
+      213: 8871876568222290414
+    second: pfx_sword_slash_69
+  - first:
+      213: 2516112193535125053
+    second: pfx_sword_slash_70
+  - first:
+      213: 6724596387341955199
+    second: pfx_sword_slash_71
+  - first:
+      213: 6636789579968964857
+    second: pfx_sword_slash_72
+  - first:
+      213: 7511530754137361716
+    second: pfx_sword_slash_73
+  - first:
+      213: -4630117036269919462
+    second: pfx_sword_slash_74
+  - first:
+      213: -4184733554250247330
+    second: pfx_sword_slash_75
+  - first:
+      213: -5448915594395523686
+    second: pfx_sword_slash_76
+  - first:
+      213: 1484202231347110378
+    second: pfx_sword_slash_77
+  - first:
+      213: 9119860161064836582
+    second: pfx_sword_slash_78
+  - first:
+      213: 1080440737517213020
+    second: pfx_sword_slash_79
+  - first:
+      213: 7988891988580987771
+    second: pfx_sword_slash_80
+  - first:
+      213: 8020356027691283281
+    second: pfx_sword_slash_81
+  - first:
+      213: 6710529793854389569
+    second: pfx_sword_slash_82
+  - first:
+      213: -3832110268628643797
+    second: pfx_sword_slash_83
+  - first:
+      213: -5566193562414411108
+    second: pfx_sword_slash_84
+  - first:
+      213: 193748638446749970
+    second: pfx_sword_slash_85
+  - first:
+      213: 9118763815962081735
+    second: pfx_sword_slash_86
+  - first:
+      213: 4248002517428052937
+    second: pfx_sword_slash_87
+  - first:
+      213: -5647180762945093829
+    second: pfx_sword_slash_88
+  - first:
+      213: -4813793814625152116
+    second: pfx_sword_slash_89
+  - first:
+      213: -428038060968384345
+    second: pfx_sword_slash_90
+  - first:
+      213: -3963460774453688017
+    second: pfx_sword_slash_91
+  - first:
+      213: 3955295653248203370
+    second: pfx_sword_slash_92
+  - first:
+      213: -3749098729503366888
+    second: pfx_sword_slash_93
+  - first:
+      213: -6898717023753930915
+    second: pfx_sword_slash_94
+  - first:
+      213: -5713600184837695953
+    second: pfx_sword_slash_95
+  - first:
+      213: 1204478309534210600
+    second: pfx_sword_slash_96
+  - first:
+      213: 1997183935329712256
+    second: pfx_sword_slash_97
+  - first:
+      213: 4002740024145706595
+    second: pfx_sword_slash_98
+  - first:
+      213: 1319238129267628978
+    second: pfx_sword_slash_99
+  - first:
+      213: -681677792311969045
+    second: pfx_sword_slash_100
+  - first:
+      213: 6143727808684619158
+    second: pfx_sword_slash_101
+  - first:
+      213: -3930392807704995524
+    second: pfx_sword_slash_102
+  - first:
+      213: -636172622989260144
+    second: pfx_sword_slash_103
+  - first:
+      213: -3625262386449961832
+    second: pfx_sword_slash_104
+  - first:
+      213: -7999052340588536954
+    second: pfx_sword_slash_105
+  - first:
+      213: -3169480747739994085
+    second: pfx_sword_slash_000
+  - first:
+      213: -6953295274039933427
+    second: pfx_sword_slash_001
+  - first:
+      213: 6627733651860825518
+    second: pfx_sword_slash_002
+  - first:
+      213: -587302822098918491
+    second: pfx_sword_slash_003
+  - first:
+      213: 2197432103538059237
+    second: pfx_sword_slash_004
+  - first:
+      213: 7823667031569320435
+    second: pfx_sword_slash_005
+  - first:
+      213: -206081014722321418
+    second: pfx_sword_slash_006
+  - first:
+      213: -8697341019902344872
+    second: pfx_sword_slash_007
+  - first:
+      213: 8881615599281173704
+    second: pfx_sword_slash_008
+  - first:
+      213: 1714903387477206119
+    second: pfx_sword_slash_009
+  - first:
+      213: -1114862597292036868
+    second: pfx_sword_slash_010
+  - first:
+      213: -2067635002962771545
+    second: pfx_sword_slash_011
+  - first:
+      213: 2204311193000056003
+    second: pfx_sword_slash_012
+  - first:
+      213: 3610202125309522744
+    second: pfx_sword_slash_013
+  - first:
+      213: -1772876533120331509
+    second: pfx_sword_slash_014
+  - first:
+      213: -8910856565496114853
+    second: pfx_sword_slash_015
+  - first:
+      213: 9202531802219775294
+    second: pfx_sword_slash_016
+  - first:
+      213: -942661026051385201
+    second: pfx_sword_slash_017
+  - first:
+      213: -8716361288650269639
+    second: pfx_sword_slash_018
+  - first:
+      213: -4044937577073607725
+    second: pfx_sword_slash_019
+  - first:
+      213: 4692020319759034134
+    second: pfx_sword_slash_020
+  - first:
+      213: 4466960050953869291
+    second: pfx_sword_slash_021
+  - first:
+      213: 4955191233291400635
+    second: pfx_sword_slash_022
+  - first:
+      213: -824575591879598718
+    second: pfx_sword_slash_023
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pfx_sword_slash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18a4847d0eb304d0800000000000000
+      internalID: -3169480747739994085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_001
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 416
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d068274d9cee08f90800000000000000
+      internalID: -6953295274039933427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 416
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5211124a07afb50800000000000000
+      internalID: 6627733651860825518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_003
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 416
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3a539e13b79d7f0800000000000000
+      internalID: -587302822098918491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_004
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 416
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7ec6d0bd8de7e10800000000000000
+      internalID: 2197432103538059237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9cf91b6bf339c60800000000000000
+      internalID: 7823667031569320435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_006
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 312
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f32682b86ad32df0800000000000000
+      internalID: -206081014722321418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_007
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 312
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85189424c66dc4780800000000000000
+      internalID: -8697341019902344872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_008
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 312
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4f8baa456d14b70800000000000000
+      internalID: 8881615599281173704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_009
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 312
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76461b28b8f8cc710800000000000000
+      internalID: 1714903387477206119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfce903ef563780f0800000000000000
+      internalID: -1114862597292036868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_011
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 208
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a18d3b6be84e43e0800000000000000
+      internalID: -2067635002962771545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_012
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 208
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c49f21e959479e10800000000000000
+      internalID: 2204311193000056003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_013
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 208
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8333f6e84b30a1230800000000000000
+      internalID: 3610202125309522744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_014
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 208
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b019cbcaf2a7567e0800000000000000
+      internalID: -1772876533120331509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5195295a27465480800000000000000
+      internalID: -8910856565496114853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_016
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 104
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e358b81cae5f5bf70800000000000000
+      internalID: 9202531802219775294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_017
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 104
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f881a9e8acefae2f0800000000000000
+      internalID: -942661026051385201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_018
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 104
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cd808d693490780800000000000000
+      internalID: -8716361288650269639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_019
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 104
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dbf5e364be7dd7c0800000000000000
+      internalID: -4044937577073607725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617e6261f976d1140800000000000000
+      internalID: 4692020319759034134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_021
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be757f6df74ddfd30800000000000000
+      internalID: 4466960050953869291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_022
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5b6764c2064c440800000000000000
+      internalID: 4955191233291400635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_sword_slash_023
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 136
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d1f833ed48e84f0800000000000000
+      internalID: -824575591879598718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pfx_sword_slash_0: 1737371696548325982
+      pfx_sword_slash_000: -3169480747739994085
+      pfx_sword_slash_001: -6953295274039933427
+      pfx_sword_slash_002: 6627733651860825518
+      pfx_sword_slash_003: -587302822098918491
+      pfx_sword_slash_004: 2197432103538059237
+      pfx_sword_slash_005: 7823667031569320435
+      pfx_sword_slash_006: -206081014722321418
+      pfx_sword_slash_007: -8697341019902344872
+      pfx_sword_slash_008: 8881615599281173704
+      pfx_sword_slash_009: 1714903387477206119
+      pfx_sword_slash_010: -1114862597292036868
+      pfx_sword_slash_011: -2067635002962771545
+      pfx_sword_slash_012: 2204311193000056003
+      pfx_sword_slash_013: 3610202125309522744
+      pfx_sword_slash_014: -1772876533120331509
+      pfx_sword_slash_015: -8910856565496114853
+      pfx_sword_slash_016: 9202531802219775294
+      pfx_sword_slash_017: -942661026051385201
+      pfx_sword_slash_018: -8716361288650269639
+      pfx_sword_slash_019: -4044937577073607725
+      pfx_sword_slash_020: 4692020319759034134
+      pfx_sword_slash_021: 4466960050953869291
+      pfx_sword_slash_022: 4955191233291400635
+      pfx_sword_slash_023: -824575591879598718
+      pfx_sword_slash_1: 5989428422210639245
+      pfx_sword_slash_10: -4477797456054168220
+      pfx_sword_slash_100: -681677792311969045
+      pfx_sword_slash_101: 6143727808684619158
+      pfx_sword_slash_102: -3930392807704995524
+      pfx_sword_slash_103: -636172622989260144
+      pfx_sword_slash_104: -3625262386449961832
+      pfx_sword_slash_105: -7999052340588536954
+      pfx_sword_slash_11: 7690415789606917284
+      pfx_sword_slash_12: 3162670531536122650
+      pfx_sword_slash_13: -1683809278846796816
+      pfx_sword_slash_14: 2062396745156740758
+      pfx_sword_slash_15: 2231414761032494408
+      pfx_sword_slash_16: -1262637431473928500
+      pfx_sword_slash_17: 9002916365286771141
+      pfx_sword_slash_18: 9043366163614016331
+      pfx_sword_slash_19: 5617974759537246608
+      pfx_sword_slash_2: -6372848733407075272
+      pfx_sword_slash_20: -2745186075563687328
+      pfx_sword_slash_21: -4683777429008167514
+      pfx_sword_slash_22: 7426138801606065733
+      pfx_sword_slash_23: -2997385971826432675
+      pfx_sword_slash_24: -9099851667295216775
+      pfx_sword_slash_25: -3436135583106151695
+      pfx_sword_slash_26: -6651075048376265971
+      pfx_sword_slash_27: -7835793910362703558
+      pfx_sword_slash_28: -6627316390868501968
+      pfx_sword_slash_29: 9105341705581669961
+      pfx_sword_slash_3: -2734049482831314811
+      pfx_sword_slash_30: -6884337858167931181
+      pfx_sword_slash_31: 5248385494802707961
+      pfx_sword_slash_32: 8870646991015957476
+      pfx_sword_slash_33: 1451162002932846559
+      pfx_sword_slash_34: 5120189196938738067
+      pfx_sword_slash_35: -7287928665498049220
+      pfx_sword_slash_36: -9045863229846808738
+      pfx_sword_slash_37: 6107333732719435660
+      pfx_sword_slash_38: -1854773569241050265
+      pfx_sword_slash_39: 3696574217636629965
+      pfx_sword_slash_4: -2979783905366832817
+      pfx_sword_slash_40: 5905022976155320729
+      pfx_sword_slash_41: 5137423801863770473
+      pfx_sword_slash_42: 1971502007320669752
+      pfx_sword_slash_43: 326083619494863634
+      pfx_sword_slash_44: -2521952581548385244
+      pfx_sword_slash_45: -6515160462267651725
+      pfx_sword_slash_46: 981704527183863234
+      pfx_sword_slash_47: 8541611130613944541
+      pfx_sword_slash_48: 8071921300624845518
+      pfx_sword_slash_49: 8872535157629097128
+      pfx_sword_slash_5: 2658286350907721543
+      pfx_sword_slash_50: -2338704077392027235
+      pfx_sword_slash_51: 9121666545081263907
+      pfx_sword_slash_52: -1403103339226202438
+      pfx_sword_slash_53: -3355939172811546703
+      pfx_sword_slash_54: -7247535809513611705
+      pfx_sword_slash_55: 711976682102477543
+      pfx_sword_slash_56: 5090759899555397394
+      pfx_sword_slash_57: 5686382253059717690
+      pfx_sword_slash_58: -4213066946284355536
+      pfx_sword_slash_59: -115811646604912247
+      pfx_sword_slash_6: 157537719328849369
+      pfx_sword_slash_60: 1510769235329469188
+      pfx_sword_slash_61: 7195967022958927695
+      pfx_sword_slash_62: -6455182800520481250
+      pfx_sword_slash_63: 1703482684094114659
+      pfx_sword_slash_64: 5600012356774595424
+      pfx_sword_slash_65: -666853540435531293
+      pfx_sword_slash_66: 8421147060476735056
+      pfx_sword_slash_67: 8083185143129017382
+      pfx_sword_slash_68: 2464338986043724904
+      pfx_sword_slash_69: 8871876568222290414
+      pfx_sword_slash_7: -8735640502530465156
+      pfx_sword_slash_70: 2516112193535125053
+      pfx_sword_slash_71: 6724596387341955199
+      pfx_sword_slash_72: 6636789579968964857
+      pfx_sword_slash_73: 7511530754137361716
+      pfx_sword_slash_74: -4630117036269919462
+      pfx_sword_slash_75: -4184733554250247330
+      pfx_sword_slash_76: -5448915594395523686
+      pfx_sword_slash_77: 1484202231347110378
+      pfx_sword_slash_78: 9119860161064836582
+      pfx_sword_slash_79: 1080440737517213020
+      pfx_sword_slash_8: -7601162847748307022
+      pfx_sword_slash_80: 7988891988580987771
+      pfx_sword_slash_81: 8020356027691283281
+      pfx_sword_slash_82: 6710529793854389569
+      pfx_sword_slash_83: -3832110268628643797
+      pfx_sword_slash_84: -5566193562414411108
+      pfx_sword_slash_85: 193748638446749970
+      pfx_sword_slash_86: 9118763815962081735
+      pfx_sword_slash_87: 4248002517428052937
+      pfx_sword_slash_88: -5647180762945093829
+      pfx_sword_slash_89: -4813793814625152116
+      pfx_sword_slash_9: -6996847229135346026
+      pfx_sword_slash_90: -428038060968384345
+      pfx_sword_slash_91: -3963460774453688017
+      pfx_sword_slash_92: 3955295653248203370
+      pfx_sword_slash_93: -3749098729503366888
+      pfx_sword_slash_94: -6898717023753930915
+      pfx_sword_slash_95: -5713600184837695953
+      pfx_sword_slash_96: 1204478309534210600
+      pfx_sword_slash_97: 1997183935329712256
+      pfx_sword_slash_98: 4002740024145706595
+      pfx_sword_slash_99: 1319238129267628978
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

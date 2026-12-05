@@ -1,0 +1,2527 @@
+fileFormatVersion: 2
+guid: 85f639db85ecc294388559af74a87411
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 129665079626357979
+    second: pfx_leaf_storm_0
+  - first:
+      213: 5563682231217919587
+    second: pfx_leaf_storm_1
+  - first:
+      213: 8897252282416312941
+    second: pfx_leaf_storm_2
+  - first:
+      213: -690728226587573153
+    second: pfx_leaf_storm_3
+  - first:
+      213: -6858158400913324219
+    second: pfx_leaf_storm_4
+  - first:
+      213: -1577975809811213840
+    second: pfx_leaf_storm_5
+  - first:
+      213: -3647813936789979602
+    second: pfx_leaf_storm_6
+  - first:
+      213: -6613909632121048471
+    second: pfx_leaf_storm_7
+  - first:
+      213: 8084464885916590323
+    second: pfx_leaf_storm_8
+  - first:
+      213: 8105268637615769710
+    second: pfx_leaf_storm_9
+  - first:
+      213: 6606795959017964337
+    second: pfx_leaf_storm_10
+  - first:
+      213: 2606066031208965400
+    second: pfx_leaf_storm_11
+  - first:
+      213: -7260598955225166038
+    second: pfx_leaf_storm_12
+  - first:
+      213: -1100567941908569678
+    second: pfx_leaf_storm_13
+  - first:
+      213: -3268385361036042281
+    second: pfx_leaf_storm_14
+  - first:
+      213: 7161603844085038808
+    second: pfx_leaf_storm_15
+  - first:
+      213: -5689053670384878513
+    second: pfx_leaf_storm_16
+  - first:
+      213: -3658324028331901662
+    second: pfx_leaf_storm_17
+  - first:
+      213: 161524981092039951
+    second: pfx_leaf_storm_18
+  - first:
+      213: -6693430872836811256
+    second: pfx_leaf_storm_19
+  - first:
+      213: -6399438263311232230
+    second: pfx_leaf_storm_20
+  - first:
+      213: 2176464292399457695
+    second: pfx_leaf_storm_21
+  - first:
+      213: 1530553227702449310
+    second: pfx_leaf_storm_22
+  - first:
+      213: -2175754628438327662
+    second: pfx_leaf_storm_23
+  - first:
+      213: 7604803798952342861
+    second: pfx_leaf_storm_24
+  - first:
+      213: -5824539296933033635
+    second: pfx_leaf_storm_25
+  - first:
+      213: -6400795904692008128
+    second: pfx_leaf_storm_26
+  - first:
+      213: -2048863716196405205
+    second: pfx_leaf_storm_27
+  - first:
+      213: 1211215206774156244
+    second: pfx_leaf_storm_28
+  - first:
+      213: 3460731046945225561
+    second: pfx_leaf_storm_29
+  - first:
+      213: -3386741557056128490
+    second: pfx_leaf_storm_30
+  - first:
+      213: -1071660359476199228
+    second: pfx_leaf_storm_31
+  - first:
+      213: 3961798339356061098
+    second: pfx_leaf_storm_32
+  - first:
+      213: 7858281834990102188
+    second: pfx_leaf_storm_33
+  - first:
+      213: 2112888671907867704
+    second: pfx_leaf_storm_34
+  - first:
+      213: -2898079840572313206
+    second: pfx_leaf_storm_35
+  - first:
+      213: -4778727432378256210
+    second: pfx_leaf_storm_36
+  - first:
+      213: -166189485055899263
+    second: pfx_leaf_storm_37
+  - first:
+      213: 8346577700690383951
+    second: pfx_leaf_storm_38
+  - first:
+      213: 5769314541255351738
+    second: pfx_leaf_storm_39
+  - first:
+      213: -4319764342891005187
+    second: pfx_leaf_storm_40
+  - first:
+      213: 8082302206801240621
+    second: pfx_leaf_storm_41
+  - first:
+      213: -3372293715048799275
+    second: pfx_leaf_storm_42
+  - first:
+      213: -4600055013215483132
+    second: pfx_leaf_storm_43
+  - first:
+      213: 6828655014335619225
+    second: pfx_leaf_storm_44
+  - first:
+      213: 133624657310513820
+    second: pfx_leaf_storm_45
+  - first:
+      213: 4695719828675815141
+    second: pfx_leaf_storm_46
+  - first:
+      213: -4158160167887205422
+    second: pfx_leaf_storm_47
+  - first:
+      213: -4893223425393254017
+    second: pfx_leaf_storm_48
+  - first:
+      213: -6261939372321400252
+    second: pfx_leaf_storm_49
+  - first:
+      213: -2216139807124137282
+    second: pfx_leaf_storm_50
+  - first:
+      213: 8287466170548041236
+    second: pfx_leaf_storm_51
+  - first:
+      213: -1703833933253248730
+    second: pfx_leaf_storm_52
+  - first:
+      213: -6771939367728780318
+    second: pfx_leaf_storm_53
+  - first:
+      213: -168284202943257120
+    second: pfx_leaf_storm_54
+  - first:
+      213: -779331981652783511
+    second: pfx_leaf_storm_55
+  - first:
+      213: -5734284891470311889
+    second: pfx_leaf_storm_56
+  - first:
+      213: 4867762307497350895
+    second: pfx_leaf_storm_57
+  - first:
+      213: 2191498207783477618
+    second: pfx_leaf_storm_58
+  - first:
+      213: 5768107132118225248
+    second: pfx_leaf_storm_59
+  - first:
+      213: -1267213159263071193
+    second: pfx_leaf_storm_60
+  - first:
+      213: -5780093163893624606
+    second: pfx_leaf_storm_61
+  - first:
+      213: 489159939535133493
+    second: pfx_leaf_storm_62
+  - first:
+      213: -5339527732919349480
+    second: pfx_leaf_storm_63
+  - first:
+      213: 345066563485238050
+    second: pfx_leaf_storm_64
+  - first:
+      213: -3060979674226922825
+    second: pfx_leaf_storm_65
+  - first:
+      213: 5109055558905753184
+    second: pfx_leaf_storm_66
+  - first:
+      213: -3303459238618449039
+    second: pfx_leaf_storm_67
+  - first:
+      213: -275351042368674393
+    second: pfx_leaf_storm_68
+  - first:
+      213: 4232409270380560888
+    second: pfx_leaf_storm_69
+  - first:
+      213: -7912563632446630486
+    second: pfx_leaf_storm_70
+  - first:
+      213: 1862494703483642367
+    second: pfx_leaf_storm_71
+  - first:
+      213: -1227591482225826187
+    second: pfx_leaf_storm_72
+  - first:
+      213: 8617485949153228871
+    second: pfx_leaf_storm_73
+  - first:
+      213: 1150747688875798746
+    second: pfx_leaf_storm_74
+  - first:
+      213: -4608193896253608752
+    second: pfx_leaf_storm_75
+  - first:
+      213: 3894658310767781552
+    second: pfx_leaf_storm_76
+  - first:
+      213: 6607155650011524142
+    second: pfx_leaf_storm_77
+  - first:
+      213: 6360783558861778913
+    second: pfx_leaf_storm_78
+  - first:
+      213: 5190075739985079942
+    second: pfx_leaf_storm_79
+  - first:
+      213: -7062044395417777493
+    second: pfx_leaf_storm_80
+  - first:
+      213: 5546500808964475435
+    second: pfx_leaf_storm_81
+  - first:
+      213: -2675987407552848259
+    second: pfx_leaf_storm_82
+  - first:
+      213: -305820929074934139
+    second: pfx_leaf_storm_83
+  - first:
+      213: 1729866293809970482
+    second: pfx_leaf_storm_84
+  - first:
+      213: -6967779381982845894
+    second: pfx_leaf_storm_85
+  - first:
+      213: -456868753319997495
+    second: pfx_leaf_storm_86
+  - first:
+      213: -5870837872068310817
+    second: pfx_leaf_storm_87
+  - first:
+      213: 2555963988446880165
+    second: pfx_leaf_storm_88
+  - first:
+      213: 8691611746014050195
+    second: pfx_leaf_storm_89
+  - first:
+      213: 5622376491348331810
+    second: pfx_leaf_storm_90
+  - first:
+      213: 6473604736742671384
+    second: pfx_leaf_storm_91
+  - first:
+      213: -2141916232898345081
+    second: pfx_leaf_storm_92
+  - first:
+      213: -4418771138039858361
+    second: pfx_leaf_storm_93
+  - first:
+      213: -3638378106531482309
+    second: pfx_leaf_storm_94
+  - first:
+      213: -3622151622568641767
+    second: pfx_leaf_storm_95
+  - first:
+      213: -7991051524625716736
+    second: pfx_leaf_storm_96
+  - first:
+      213: 6948820200937969113
+    second: pfx_leaf_storm_97
+  - first:
+      213: -2698389732618596672
+    second: pfx_leaf_storm_98
+  - first:
+      213: 6889681202795983880
+    second: pfx_leaf_storm_99
+  - first:
+      213: 4689368716462286045
+    second: pfx_leaf_storm_100
+  - first:
+      213: 4056749331068888873
+    second: pfx_leaf_storm_101
+  - first:
+      213: -5501737987725483601
+    second: pfx_leaf_storm_102
+  - first:
+      213: -6090800227286247676
+    second: pfx_leaf_storm_103
+  - first:
+      213: 7202791897725703741
+    second: pfx_leaf_storm_104
+  - first:
+      213: 1373672197538483493
+    second: pfx_leaf_storm_105
+  - first:
+      213: 9179736922243481892
+    second: pfx_leaf_storm_106
+  - first:
+      213: 8984568832091924056
+    second: pfx_leaf_storm_107
+  - first:
+      213: -5840207423294922552
+    second: pfx_leaf_storm_108
+  - first:
+      213: -356555328555347315
+    second: pfx_leaf_storm_109
+  - first:
+      213: -7862047338903165876
+    second: pfx_leaf_storm_110
+  - first:
+      213: -1950602391490984161
+    second: pfx_leaf_storm_111
+  - first:
+      213: 814409879303404697
+    second: pfx_leaf_storm_112
+  - first:
+      213: -4462301481977375109
+    second: pfx_leaf_storm_113
+  - first:
+      213: 6006562781811648269
+    second: pfx_leaf_storm_114
+  - first:
+      213: 4628349285107951817
+    second: pfx_leaf_storm_115
+  - first:
+      213: -8214553804240229470
+    second: pfx_leaf_storm_116
+  - first:
+      213: 6995230540687203396
+    second: pfx_leaf_storm_117
+  - first:
+      213: 7472549409456765664
+    second: pfx_leaf_storm_118
+  - first:
+      213: -5439811139250632022
+    second: pfx_leaf_storm_119
+  - first:
+      213: 4344386379011937705
+    second: pfx_leaf_storm_120
+  - first:
+      213: 3054308395768659185
+    second: pfx_leaf_storm_121
+  - first:
+      213: 2595347446762466244
+    second: pfx_leaf_storm_122
+  - first:
+      213: 5526505069541617379
+    second: pfx_leaf_storm_123
+  - first:
+      213: -18108968304634051
+    second: pfx_leaf_storm_124
+  - first:
+      213: -3320097124106243070
+    second: pfx_leaf_storm_125
+  - first:
+      213: -6390003809790289571
+    second: pfx_leaf_storm_126
+  - first:
+      213: -1186361418010070270
+    second: pfx_leaf_storm_127
+  - first:
+      213: 2608755155790220735
+    second: pfx_leaf_storm_128
+  - first:
+      213: 7022752311131770691
+    second: pfx_leaf_storm_129
+  - first:
+      213: -624829799520041566
+    second: pfx_leaf_storm_130
+  - first:
+      213: 6496642191424403941
+    second: pfx_leaf_storm_131
+  - first:
+      213: -701513505849411594
+    second: pfx_leaf_storm_132
+  - first:
+      213: 8728573500870969841
+    second: pfx_leaf_storm_133
+  - first:
+      213: 9128250708645951927
+    second: pfx_leaf_storm_000
+  - first:
+      213: 513339736259252642
+    second: pfx_leaf_storm_001
+  - first:
+      213: 7441878925450208686
+    second: pfx_leaf_storm_002
+  - first:
+      213: -2182634618066727103
+    second: pfx_leaf_storm_003
+  - first:
+      213: -4808542796624859499
+    second: pfx_leaf_storm_004
+  - first:
+      213: 5597118580067803290
+    second: pfx_leaf_storm_005
+  - first:
+      213: -978960188273562511
+    second: pfx_leaf_storm_006
+  - first:
+      213: 2446622229678238575
+    second: pfx_leaf_storm_007
+  - first:
+      213: 3368169881658972135
+    second: pfx_leaf_storm_008
+  - first:
+      213: -1880662680511592925
+    second: pfx_leaf_storm_009
+  - first:
+      213: 2508218850120092322
+    second: pfx_leaf_storm_010
+  - first:
+      213: 460844965682197103
+    second: pfx_leaf_storm_011
+  - first:
+      213: -93921659819342028
+    second: pfx_leaf_storm_012
+  - first:
+      213: 6737937968030140686
+    second: pfx_leaf_storm_013
+  - first:
+      213: -5796920264328811033
+    second: pfx_leaf_storm_014
+  - first:
+      213: -2553506241121501473
+    second: pfx_leaf_storm_015
+  - first:
+      213: -5172267951577990409
+    second: pfx_leaf_storm_016
+  - first:
+      213: -2160442370559779637
+    second: pfx_leaf_storm_017
+  - first:
+      213: 5976321302704378395
+    second: pfx_leaf_storm_018
+  - first:
+      213: -7092815492359233330
+    second: pfx_leaf_storm_019
+  - first:
+      213: -2887935120025737348
+    second: pfx_leaf_storm_020
+  - first:
+      213: 597637061668664066
+    second: pfx_leaf_storm_021
+  - first:
+      213: -1287930302653025764
+    second: pfx_leaf_storm_022
+  - first:
+      213: 4265730371105845544
+    second: pfx_leaf_storm_023
+  - first:
+      213: 5737555627030226035
+    second: pfx_leaf_storm_024
+  - first:
+      213: 2845108055836402657
+    second: pfx_leaf_storm_025
+  - first:
+      213: 1814324115346543879
+    second: pfx_leaf_storm_026
+  - first:
+      213: -6015763630515079914
+    second: pfx_leaf_storm_027
+  - first:
+      213: -3038036211810199969
+    second: pfx_leaf_storm_028
+  - first:
+      213: 6848975345748768607
+    second: pfx_leaf_storm_029
+  - first:
+      213: -243207059172036255
+    second: pfx_leaf_storm_030
+  - first:
+      213: 6767334988310940217
+    second: pfx_leaf_storm_031
+  - first:
+      213: -8826993191405610539
+    second: pfx_leaf_storm_032
+  - first:
+      213: -1169395358552502972
+    second: pfx_leaf_storm_033
+  - first:
+      213: 6840878673113163452
+    second: pfx_leaf_storm_034
+  - first:
+      213: 806182871326418719
+    second: pfx_leaf_storm_035
+  - first:
+      213: 5822173272660269485
+    second: pfx_leaf_storm_036
+  - first:
+      213: 4881550518113074081
+    second: pfx_leaf_storm_037
+  - first:
+      213: 1638436642221386826
+    second: pfx_leaf_storm_038
+  - first:
+      213: 4771173649774656679
+    second: pfx_leaf_storm_039
+  - first:
+      213: -8003890938300271479
+    second: pfx_leaf_storm_040
+  - first:
+      213: -5371952280721703444
+    second: pfx_leaf_storm_041
+  - first:
+      213: -8551876079821285399
+    second: pfx_leaf_storm_042
+  - first:
+      213: 5316317201270469232
+    second: pfx_leaf_storm_043
+  - first:
+      213: -2198505731825824317
+    second: pfx_leaf_storm_044
+  - first:
+      213: -559927793059271163
+    second: pfx_leaf_storm_045
+  - first:
+      213: -7911585601641905473
+    second: pfx_leaf_storm_046
+  - first:
+      213: -6546898681842632015
+    second: pfx_leaf_storm_047
+  - first:
+      213: 4466834202760970355
+    second: pfx_leaf_storm_048
+  - first:
+      213: 5154539975583689600
+    second: pfx_leaf_storm_049
+  - first:
+      213: 7347190103831127388
+    second: pfx_leaf_storm_050
+  - first:
+      213: 466799482667377362
+    second: pfx_leaf_storm_051
+  - first:
+      213: 2893570697272471047
+    second: pfx_leaf_storm_052
+  - first:
+      213: -4750855830915927316
+    second: pfx_leaf_storm_053
+  - first:
+      213: 2428004044893322810
+    second: pfx_leaf_storm_054
+  - first:
+      213: 7532917154243138417
+    second: pfx_leaf_storm_055
+  - first:
+      213: -919137570679977028
+    second: pfx_leaf_storm_056
+  - first:
+      213: 6023756265371495097
+    second: pfx_leaf_storm_057
+  - first:
+      213: -4930726115630244755
+    second: pfx_leaf_storm_058
+  - first:
+      213: -4901245688846478491
+    second: pfx_leaf_storm_059
+  - first:
+      213: 6810871338852747469
+    second: pfx_leaf_storm_060
+  - first:
+      213: 4634863044428505611
+    second: pfx_leaf_storm_061
+  - first:
+      213: -2892006215454533024
+    second: pfx_leaf_storm_062
+  - first:
+      213: 6589326756481550265
+    second: pfx_leaf_storm_063
+  - first:
+      213: 6426718216028271309
+    second: pfx_leaf_storm_064
+  - first:
+      213: 6776405731790008888
+    second: pfx_leaf_storm_065
+  - first:
+      213: -1033063717118983650
+    second: pfx_leaf_storm_066
+  - first:
+      213: 2891739910440189182
+    second: pfx_leaf_storm_067
+  - first:
+      213: -9210865054385999006
+    second: pfx_leaf_storm_068
+  - first:
+      213: 8720487447366835460
+    second: pfx_leaf_storm_069
+  - first:
+      213: -1310405901513080990
+    second: pfx_leaf_storm_070
+  - first:
+      213: -1478421854132744851
+    second: pfx_leaf_storm_071
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pfx_leaf_storm_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 728
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9bc8de7af0eae70800000000000000
+      internalID: 9128250708645951927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_001
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 728
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a153d435cfbf1700800000000000000
+      internalID: 513339736259252642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_002
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 728
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5ece4347dd64760800000000000000
+      internalID: 7441878925450208686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_003
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 728
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f89a30169b5b1e0800000000000000
+      internalID: -2182634618066727103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_004
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 728
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e69ef9dcf944db0800000000000000
+      internalID: -4808542796624859499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_005
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 728
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a902eaa91b5fcad40800000000000000
+      internalID: 5597118580067803290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_006
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 728
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c64b045e80a62f0800000000000000
+      internalID: -978960188273562511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_007
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 728
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6bab8384f524f120800000000000000
+      internalID: 2446622229678238575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_008
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 728
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7d37b79a42ebe20800000000000000
+      internalID: 3368169881658972135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326c5c9914b86e5e0800000000000000
+      internalID: -1880662680511592925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_010
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 624
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aac85c41cbfec220800000000000000
+      internalID: 2508218850120092322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_011
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 624
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62b30cfd00456600800000000000000
+      internalID: 460844965682197103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_012
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 624
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437c0cd7fb252bef0800000000000000
+      internalID: -93921659819342028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_013
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 624
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09cd0ff1e6f18d50800000000000000
+      internalID: 6737937968030140686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_014
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 624
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edea65abb33d8fa0800000000000000
+      internalID: -5796920264328811033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_015
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 624
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdeb53e4a9f109cd0800000000000000
+      internalID: -2553506241121501473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_016
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 624
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa7e0fa3b96838b0800000000000000
+      internalID: -5172267951577990409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_017
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 624
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccd4194c119402e0800000000000000
+      internalID: -2160442370559779637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b125b479f8820f250800000000000000
+      internalID: 5976321302704378395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_019
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 520
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec06a8893e1419d90800000000000000
+      internalID: -7092815492359233330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_020
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 520
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77ad7c2f4efbe7d0800000000000000
+      internalID: -2887935120025737348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_021
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 520
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2037e5dbdbb3b4800800000000000000
+      internalID: 597637061668664066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_022
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 520
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12b7e6a63a502ee0800000000000000
+      internalID: -1287930302653025764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_023
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 520
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821fb55fb2be23b30800000000000000
+      internalID: 4265730371105845544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_024
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 520
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3742e24a174ef9f40800000000000000
+      internalID: 5737555627030226035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_025
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 520
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e32bb7e3badb7720800000000000000
+      internalID: 2845108055836402657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_026
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 520
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705d7a29b26cd2910800000000000000
+      internalID: 1814324115346543879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6153f66d9d6b38ca0800000000000000
+      internalID: -6015763630515079914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_028
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 416
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56974c592ab6d5d0800000000000000
+      internalID: -3038036211810199969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_029
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 416
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5773ce1ac27c0f50800000000000000
+      internalID: 6848975345748768607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_030
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 416
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161fe2fd774ff9cf0800000000000000
+      internalID: -243207059172036255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_031
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 416
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a885621576aed50800000000000000
+      internalID: 6767334988310940217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_032
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 416
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d91a77b578308580800000000000000
+      internalID: -8826993191405610539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_033
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 416
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44dcc7bfd1975cfe0800000000000000
+      internalID: -1169395358552502972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_034
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 416
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6a47e98eeafee50800000000000000
+      internalID: 6840878673113163452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_035
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 416
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f176a65dc03203b00800000000000000
+      internalID: 806182871326418719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da950b98eb38cc050800000000000000
+      internalID: 5822173272660269485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_037
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 312
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1abf0492550ceb340800000000000000
+      internalID: 4881550518113074081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_038
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 312
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ce69ef175ecb610800000000000000
+      internalID: 1638436642221386826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_039
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 312
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acb58cd72d963240800000000000000
+      internalID: 4771173649774656679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_040
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 312
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984f4a919977ce090800000000000000
+      internalID: -8003890938300271479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_041
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 312
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedbb3dccddf275b0800000000000000
+      internalID: -5371952280721703444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_042
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 312
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e79713e302a15980800000000000000
+      internalID: -8551876079821285399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_043
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 312
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0727607d35a57c940800000000000000
+      internalID: 5316317201270469232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_044
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 312
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd8cd16fa65d71e0800000000000000
+      internalID: -2198505731825824317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e65da83acba38f0800000000000000
+      internalID: -559927793059271163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_046
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 208
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb20a0c00d6643290800000000000000
+      internalID: -7911585601641905473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_047
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 208
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bafb48f55eb425a0800000000000000
+      internalID: -6546898681842632015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_048
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 208
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37002268a026dfd30800000000000000
+      internalID: 4466834202760970355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_049
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 208
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b67314cca988740800000000000000
+      internalID: 5154539975583689600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_050
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 208
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55ae1ce87676f560800000000000000
+      internalID: 7347190103831127388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_051
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 208
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2a9b108a76a7600800000000000000
+      internalID: 466799482667377362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_052
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 208
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ea767e737082820800000000000000
+      internalID: 2893570697272471047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_053
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 208
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2b92bfac1911eb0800000000000000
+      internalID: -4750855830915927316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ef31190d002b120800000000000000
+      internalID: 2428004044893322810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_055
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 104
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173db1d9d3c4a8860800000000000000
+      internalID: 7532917154243138417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_056
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 104
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb87efcf319e33f0800000000000000
+      internalID: -919137570679977028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_057
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 104
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba600b786ea89350800000000000000
+      internalID: 6023756265371495097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_058
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 104
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c1e11d8ba829bb0800000000000000
+      internalID: -4930726115630244755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_059
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 104
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563146f83074bfbb0800000000000000
+      internalID: -4901245688846478491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_060
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 104
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8053ba563158e50800000000000000
+      internalID: 6810871338852747469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_061
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 104
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b022fb1e167525040800000000000000
+      internalID: 4634863044428505611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_062
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 104
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a5c976ba78dd7d0800000000000000
+      internalID: -2892006215454533024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b74f05f5cdf17b50800000000000000
+      internalID: 6589326756481550265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_064
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2b5e1da2a403950800000000000000
+      internalID: 6426718216028271309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_065
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832b3413c11aa0e50800000000000000
+      internalID: 6776405731790008888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_066
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1247cec502d9a1f0800000000000000
+      internalID: -1033063717118983650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_067
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc7b90a026812820800000000000000
+      internalID: 2891739910440189182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_068
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2637347c80f6c2080800000000000000
+      internalID: -9210865054385999006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_069
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d9d885125650970800000000000000
+      internalID: 8720487447366835460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_070
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 0
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fbcb086c080dde0800000000000000
+      internalID: -1310405901513080990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_leaf_storm_071
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 112
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d4e3c18279b7be0800000000000000
+      internalID: -1478421854132744851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pfx_leaf_storm_0: 129665079626357979
+      pfx_leaf_storm_000: 9128250708645951927
+      pfx_leaf_storm_001: 513339736259252642
+      pfx_leaf_storm_002: 7441878925450208686
+      pfx_leaf_storm_003: -2182634618066727103
+      pfx_leaf_storm_004: -4808542796624859499
+      pfx_leaf_storm_005: 5597118580067803290
+      pfx_leaf_storm_006: -978960188273562511
+      pfx_leaf_storm_007: 2446622229678238575
+      pfx_leaf_storm_008: 3368169881658972135
+      pfx_leaf_storm_009: -1880662680511592925
+      pfx_leaf_storm_010: 2508218850120092322
+      pfx_leaf_storm_011: 460844965682197103
+      pfx_leaf_storm_012: -93921659819342028
+      pfx_leaf_storm_013: 6737937968030140686
+      pfx_leaf_storm_014: -5796920264328811033
+      pfx_leaf_storm_015: -2553506241121501473
+      pfx_leaf_storm_016: -5172267951577990409
+      pfx_leaf_storm_017: -2160442370559779637
+      pfx_leaf_storm_018: 5976321302704378395
+      pfx_leaf_storm_019: -7092815492359233330
+      pfx_leaf_storm_020: -2887935120025737348
+      pfx_leaf_storm_021: 597637061668664066
+      pfx_leaf_storm_022: -1287930302653025764
+      pfx_leaf_storm_023: 4265730371105845544
+      pfx_leaf_storm_024: 5737555627030226035
+      pfx_leaf_storm_025: 2845108055836402657
+      pfx_leaf_storm_026: 1814324115346543879
+      pfx_leaf_storm_027: -6015763630515079914
+      pfx_leaf_storm_028: -3038036211810199969
+      pfx_leaf_storm_029: 6848975345748768607
+      pfx_leaf_storm_030: -243207059172036255
+      pfx_leaf_storm_031: 6767334988310940217
+      pfx_leaf_storm_032: -8826993191405610539
+      pfx_leaf_storm_033: -1169395358552502972
+      pfx_leaf_storm_034: 6840878673113163452
+      pfx_leaf_storm_035: 806182871326418719
+      pfx_leaf_storm_036: 5822173272660269485
+      pfx_leaf_storm_037: 4881550518113074081
+      pfx_leaf_storm_038: 1638436642221386826
+      pfx_leaf_storm_039: 4771173649774656679
+      pfx_leaf_storm_040: -8003890938300271479
+      pfx_leaf_storm_041: -5371952280721703444
+      pfx_leaf_storm_042: -8551876079821285399
+      pfx_leaf_storm_043: 5316317201270469232
+      pfx_leaf_storm_044: -2198505731825824317
+      pfx_leaf_storm_045: -559927793059271163
+      pfx_leaf_storm_046: -7911585601641905473
+      pfx_leaf_storm_047: -6546898681842632015
+      pfx_leaf_storm_048: 4466834202760970355
+      pfx_leaf_storm_049: 5154539975583689600
+      pfx_leaf_storm_050: 7347190103831127388
+      pfx_leaf_storm_051: 466799482667377362
+      pfx_leaf_storm_052: 2893570697272471047
+      pfx_leaf_storm_053: -4750855830915927316
+      pfx_leaf_storm_054: 2428004044893322810
+      pfx_leaf_storm_055: 7532917154243138417
+      pfx_leaf_storm_056: -919137570679977028
+      pfx_leaf_storm_057: 6023756265371495097
+      pfx_leaf_storm_058: -4930726115630244755
+      pfx_leaf_storm_059: -4901245688846478491
+      pfx_leaf_storm_060: 6810871338852747469
+      pfx_leaf_storm_061: 4634863044428505611
+      pfx_leaf_storm_062: -2892006215454533024
+      pfx_leaf_storm_063: 6589326756481550265
+      pfx_leaf_storm_064: 6426718216028271309
+      pfx_leaf_storm_065: 6776405731790008888
+      pfx_leaf_storm_066: -1033063717118983650
+      pfx_leaf_storm_067: 2891739910440189182
+      pfx_leaf_storm_068: -9210865054385999006
+      pfx_leaf_storm_069: 8720487447366835460
+      pfx_leaf_storm_070: -1310405901513080990
+      pfx_leaf_storm_071: -1478421854132744851
+      pfx_leaf_storm_1: 5563682231217919587
+      pfx_leaf_storm_10: 6606795959017964337
+      pfx_leaf_storm_100: 4689368716462286045
+      pfx_leaf_storm_101: 4056749331068888873
+      pfx_leaf_storm_102: -5501737987725483601
+      pfx_leaf_storm_103: -6090800227286247676
+      pfx_leaf_storm_104: 7202791897725703741
+      pfx_leaf_storm_105: 1373672197538483493
+      pfx_leaf_storm_106: 9179736922243481892
+      pfx_leaf_storm_107: 8984568832091924056
+      pfx_leaf_storm_108: -5840207423294922552
+      pfx_leaf_storm_109: -356555328555347315
+      pfx_leaf_storm_11: 2606066031208965400
+      pfx_leaf_storm_110: -7862047338903165876
+      pfx_leaf_storm_111: -1950602391490984161
+      pfx_leaf_storm_112: 814409879303404697
+      pfx_leaf_storm_113: -4462301481977375109
+      pfx_leaf_storm_114: 6006562781811648269
+      pfx_leaf_storm_115: 4628349285107951817
+      pfx_leaf_storm_116: -8214553804240229470
+      pfx_leaf_storm_117: 6995230540687203396
+      pfx_leaf_storm_118: 7472549409456765664
+      pfx_leaf_storm_119: -5439811139250632022
+      pfx_leaf_storm_12: -7260598955225166038
+      pfx_leaf_storm_120: 4344386379011937705
+      pfx_leaf_storm_121: 3054308395768659185
+      pfx_leaf_storm_122: 2595347446762466244
+      pfx_leaf_storm_123: 5526505069541617379
+      pfx_leaf_storm_124: -18108968304634051
+      pfx_leaf_storm_125: -3320097124106243070
+      pfx_leaf_storm_126: -6390003809790289571
+      pfx_leaf_storm_127: -1186361418010070270
+      pfx_leaf_storm_128: 2608755155790220735
+      pfx_leaf_storm_129: 7022752311131770691
+      pfx_leaf_storm_13: -1100567941908569678
+      pfx_leaf_storm_130: -624829799520041566
+      pfx_leaf_storm_131: 6496642191424403941
+      pfx_leaf_storm_132: -701513505849411594
+      pfx_leaf_storm_133: 8728573500870969841
+      pfx_leaf_storm_14: -3268385361036042281
+      pfx_leaf_storm_15: 7161603844085038808
+      pfx_leaf_storm_16: -5689053670384878513
+      pfx_leaf_storm_17: -3658324028331901662
+      pfx_leaf_storm_18: 161524981092039951
+      pfx_leaf_storm_19: -6693430872836811256
+      pfx_leaf_storm_2: 8897252282416312941
+      pfx_leaf_storm_20: -6399438263311232230
+      pfx_leaf_storm_21: 2176464292399457695
+      pfx_leaf_storm_22: 1530553227702449310
+      pfx_leaf_storm_23: -2175754628438327662
+      pfx_leaf_storm_24: 7604803798952342861
+      pfx_leaf_storm_25: -5824539296933033635
+      pfx_leaf_storm_26: -6400795904692008128
+      pfx_leaf_storm_27: -2048863716196405205
+      pfx_leaf_storm_28: 1211215206774156244
+      pfx_leaf_storm_29: 3460731046945225561
+      pfx_leaf_storm_3: -690728226587573153
+      pfx_leaf_storm_30: -3386741557056128490
+      pfx_leaf_storm_31: -1071660359476199228
+      pfx_leaf_storm_32: 3961798339356061098
+      pfx_leaf_storm_33: 7858281834990102188
+      pfx_leaf_storm_34: 2112888671907867704
+      pfx_leaf_storm_35: -2898079840572313206
+      pfx_leaf_storm_36: -4778727432378256210
+      pfx_leaf_storm_37: -166189485055899263
+      pfx_leaf_storm_38: 8346577700690383951
+      pfx_leaf_storm_39: 5769314541255351738
+      pfx_leaf_storm_4: -6858158400913324219
+      pfx_leaf_storm_40: -4319764342891005187
+      pfx_leaf_storm_41: 8082302206801240621
+      pfx_leaf_storm_42: -3372293715048799275
+      pfx_leaf_storm_43: -4600055013215483132
+      pfx_leaf_storm_44: 6828655014335619225
+      pfx_leaf_storm_45: 133624657310513820
+      pfx_leaf_storm_46: 4695719828675815141
+      pfx_leaf_storm_47: -4158160167887205422
+      pfx_leaf_storm_48: -4893223425393254017
+      pfx_leaf_storm_49: -6261939372321400252
+      pfx_leaf_storm_5: -1577975809811213840
+      pfx_leaf_storm_50: -2216139807124137282
+      pfx_leaf_storm_51: 8287466170548041236
+      pfx_leaf_storm_52: -1703833933253248730
+      pfx_leaf_storm_53: -6771939367728780318
+      pfx_leaf_storm_54: -168284202943257120
+      pfx_leaf_storm_55: -779331981652783511
+      pfx_leaf_storm_56: -5734284891470311889
+      pfx_leaf_storm_57: 4867762307497350895
+      pfx_leaf_storm_58: 2191498207783477618
+      pfx_leaf_storm_59: 5768107132118225248
+      pfx_leaf_storm_6: -3647813936789979602
+      pfx_leaf_storm_60: -1267213159263071193
+      pfx_leaf_storm_61: -5780093163893624606
+      pfx_leaf_storm_62: 489159939535133493
+      pfx_leaf_storm_63: -5339527732919349480
+      pfx_leaf_storm_64: 345066563485238050
+      pfx_leaf_storm_65: -3060979674226922825
+      pfx_leaf_storm_66: 5109055558905753184
+      pfx_leaf_storm_67: -3303459238618449039
+      pfx_leaf_storm_68: -275351042368674393
+      pfx_leaf_storm_69: 4232409270380560888
+      pfx_leaf_storm_7: -6613909632121048471
+      pfx_leaf_storm_70: -7912563632446630486
+      pfx_leaf_storm_71: 1862494703483642367
+      pfx_leaf_storm_72: -1227591482225826187
+      pfx_leaf_storm_73: 8617485949153228871
+      pfx_leaf_storm_74: 1150747688875798746
+      pfx_leaf_storm_75: -4608193896253608752
+      pfx_leaf_storm_76: 3894658310767781552
+      pfx_leaf_storm_77: 6607155650011524142
+      pfx_leaf_storm_78: 6360783558861778913
+      pfx_leaf_storm_79: 5190075739985079942
+      pfx_leaf_storm_8: 8084464885916590323
+      pfx_leaf_storm_80: -7062044395417777493
+      pfx_leaf_storm_81: 5546500808964475435
+      pfx_leaf_storm_82: -2675987407552848259
+      pfx_leaf_storm_83: -305820929074934139
+      pfx_leaf_storm_84: 1729866293809970482
+      pfx_leaf_storm_85: -6967779381982845894
+      pfx_leaf_storm_86: -456868753319997495
+      pfx_leaf_storm_87: -5870837872068310817
+      pfx_leaf_storm_88: 2555963988446880165
+      pfx_leaf_storm_89: 8691611746014050195
+      pfx_leaf_storm_9: 8105268637615769710
+      pfx_leaf_storm_90: 5622376491348331810
+      pfx_leaf_storm_91: 6473604736742671384
+      pfx_leaf_storm_92: -2141916232898345081
+      pfx_leaf_storm_93: -4418771138039858361
+      pfx_leaf_storm_94: -3638378106531482309
+      pfx_leaf_storm_95: -3622151622568641767
+      pfx_leaf_storm_96: -7991051524625716736
+      pfx_leaf_storm_97: 6948820200937969113
+      pfx_leaf_storm_98: -2698389732618596672
+      pfx_leaf_storm_99: 6889681202795983880
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

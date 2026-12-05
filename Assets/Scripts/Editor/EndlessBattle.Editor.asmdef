@@ -1,0 +1,20 @@
+{
+    "name": "EndlessBattle.Editor",
+    "rootNamespace": "EndlessBattle.EditorTools",
+    "references": [
+        "EndlessBattle",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

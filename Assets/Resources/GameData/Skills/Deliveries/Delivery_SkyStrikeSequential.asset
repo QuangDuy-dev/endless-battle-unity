@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc6dce4907cbeab498ef53c53d65f257, type: 3}
+  m_Name: Delivery_SkyStrikeSequential
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.Deliveries.SkyStrikeSequentialDeliverySO
+  travelSpeed: 15
+  impactDelay: 0.1
+  skyStartY: 6.5
+  staggerInterval: 0.18
+  dropDuration: 0.14

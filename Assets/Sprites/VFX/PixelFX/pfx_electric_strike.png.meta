@@ -1,0 +1,2999 @@
+fileFormatVersion: 2
+guid: 26b049979d012d14997c50f6eb42803c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1257713610450209473
+    second: pfx_electric_strike_0
+  - first:
+      213: -5883392580371390939
+    second: pfx_electric_strike_1
+  - first:
+      213: 3435914572605485206
+    second: pfx_electric_strike_2
+  - first:
+      213: 7475322537531241892
+    second: pfx_electric_strike_3
+  - first:
+      213: 3017890919698620150
+    second: pfx_electric_strike_4
+  - first:
+      213: 7259643223973679679
+    second: pfx_electric_strike_5
+  - first:
+      213: 3299969401134745409
+    second: pfx_electric_strike_6
+  - first:
+      213: 3205230253550706544
+    second: pfx_electric_strike_7
+  - first:
+      213: -77282084096321360
+    second: pfx_electric_strike_8
+  - first:
+      213: -6614600331929107563
+    second: pfx_electric_strike_9
+  - first:
+      213: -5777649788899193887
+    second: pfx_electric_strike_10
+  - first:
+      213: -2335927940567039435
+    second: pfx_electric_strike_11
+  - first:
+      213: -6602601354356325
+    second: pfx_electric_strike_12
+  - first:
+      213: 7183059501711733511
+    second: pfx_electric_strike_13
+  - first:
+      213: 7324126660192356441
+    second: pfx_electric_strike_14
+  - first:
+      213: 268803072177922487
+    second: pfx_electric_strike_15
+  - first:
+      213: -7913723053490628691
+    second: pfx_electric_strike_16
+  - first:
+      213: -2106478644890292630
+    second: pfx_electric_strike_17
+  - first:
+      213: -7203891428881171503
+    second: pfx_electric_strike_18
+  - first:
+      213: -4076116844204621545
+    second: pfx_electric_strike_19
+  - first:
+      213: -7853469877503356145
+    second: pfx_electric_strike_20
+  - first:
+      213: -6700197439897016905
+    second: pfx_electric_strike_21
+  - first:
+      213: -7451460711721731523
+    second: pfx_electric_strike_22
+  - first:
+      213: 5461414729466349824
+    second: pfx_electric_strike_23
+  - first:
+      213: 8707374693583602355
+    second: pfx_electric_strike_24
+  - first:
+      213: -7977694494734303534
+    second: pfx_electric_strike_25
+  - first:
+      213: -4217626262896517866
+    second: pfx_electric_strike_26
+  - first:
+      213: -3215234238422653106
+    second: pfx_electric_strike_27
+  - first:
+      213: -5675984671846183513
+    second: pfx_electric_strike_28
+  - first:
+      213: -7821056913870012027
+    second: pfx_electric_strike_29
+  - first:
+      213: -6036969806328249959
+    second: pfx_electric_strike_30
+  - first:
+      213: 6834729261574831866
+    second: pfx_electric_strike_31
+  - first:
+      213: 2254036748255903345
+    second: pfx_electric_strike_32
+  - first:
+      213: 2981321006830346722
+    second: pfx_electric_strike_33
+  - first:
+      213: 5564127216853038507
+    second: pfx_electric_strike_34
+  - first:
+      213: -8572758136006649211
+    second: pfx_electric_strike_35
+  - first:
+      213: -314801128549023363
+    second: pfx_electric_strike_36
+  - first:
+      213: 7874930697122125074
+    second: pfx_electric_strike_37
+  - first:
+      213: -4446000402337970056
+    second: pfx_electric_strike_38
+  - first:
+      213: -1432683830351666461
+    second: pfx_electric_strike_39
+  - first:
+      213: 3977288673502823100
+    second: pfx_electric_strike_40
+  - first:
+      213: 6782136403033713114
+    second: pfx_electric_strike_41
+  - first:
+      213: 8730784897705620813
+    second: pfx_electric_strike_42
+  - first:
+      213: -989875177328953404
+    second: pfx_electric_strike_43
+  - first:
+      213: 3371909106093946785
+    second: pfx_electric_strike_44
+  - first:
+      213: -9000649820632356222
+    second: pfx_electric_strike_45
+  - first:
+      213: -340137486283874824
+    second: pfx_electric_strike_46
+  - first:
+      213: 4965980984513016391
+    second: pfx_electric_strike_47
+  - first:
+      213: -1959286569178082820
+    second: pfx_electric_strike_48
+  - first:
+      213: 3460173900808903533
+    second: pfx_electric_strike_49
+  - first:
+      213: -4220441047031397762
+    second: pfx_electric_strike_50
+  - first:
+      213: 1680280601682471238
+    second: pfx_electric_strike_51
+  - first:
+      213: 5624607467899467693
+    second: pfx_electric_strike_52
+  - first:
+      213: 5670783716949196451
+    second: pfx_electric_strike_53
+  - first:
+      213: -2902202023726048346
+    second: pfx_electric_strike_54
+  - first:
+      213: -367401138029489340
+    second: pfx_electric_strike_55
+  - first:
+      213: 5207277752600559694
+    second: pfx_electric_strike_56
+  - first:
+      213: -393490671985636829
+    second: pfx_electric_strike_57
+  - first:
+      213: 6517472208984313330
+    second: pfx_electric_strike_58
+  - first:
+      213: 2580232332982921901
+    second: pfx_electric_strike_59
+  - first:
+      213: -588946198000585540
+    second: pfx_electric_strike_60
+  - first:
+      213: -2610192216239333671
+    second: pfx_electric_strike_61
+  - first:
+      213: 8807703398992500548
+    second: pfx_electric_strike_62
+  - first:
+      213: 415707714455667580
+    second: pfx_electric_strike_63
+  - first:
+      213: -4468150542132136209
+    second: pfx_electric_strike_64
+  - first:
+      213: 705577674349670469
+    second: pfx_electric_strike_65
+  - first:
+      213: -2124322039497642657
+    second: pfx_electric_strike_66
+  - first:
+      213: -2000394003314071157
+    second: pfx_electric_strike_67
+  - first:
+      213: 7062270583495486175
+    second: pfx_electric_strike_68
+  - first:
+      213: -4754476292685725761
+    second: pfx_electric_strike_69
+  - first:
+      213: -3277632192990113083
+    second: pfx_electric_strike_70
+  - first:
+      213: -7874236246718692147
+    second: pfx_electric_strike_71
+  - first:
+      213: -3945014755638759447
+    second: pfx_electric_strike_72
+  - first:
+      213: -6949476256618618224
+    second: pfx_electric_strike_73
+  - first:
+      213: 3774827713159053651
+    second: pfx_electric_strike_74
+  - first:
+      213: -580451815489209686
+    second: pfx_electric_strike_75
+  - first:
+      213: -2697261693590665590
+    second: pfx_electric_strike_76
+  - first:
+      213: -2120906282601869353
+    second: pfx_electric_strike_77
+  - first:
+      213: -5617777444836653573
+    second: pfx_electric_strike_78
+  - first:
+      213: -9162302355983665700
+    second: pfx_electric_strike_79
+  - first:
+      213: 6592229539609394042
+    second: pfx_electric_strike_80
+  - first:
+      213: -7268306677402516588
+    second: pfx_electric_strike_81
+  - first:
+      213: -1466937644996073150
+    second: pfx_electric_strike_82
+  - first:
+      213: 2827691834857536654
+    second: pfx_electric_strike_83
+  - first:
+      213: 2315423513415126770
+    second: pfx_electric_strike_84
+  - first:
+      213: 8991860155068563055
+    second: pfx_electric_strike_85
+  - first:
+      213: 9057436476239919201
+    second: pfx_electric_strike_86
+  - first:
+      213: 1311300639813327945
+    second: pfx_electric_strike_87
+  - first:
+      213: 5081372443426175814
+    second: pfx_electric_strike_88
+  - first:
+      213: -8535288233151779939
+    second: pfx_electric_strike_89
+  - first:
+      213: 3957173790405597928
+    second: pfx_electric_strike_90
+  - first:
+      213: 6883938128226433197
+    second: pfx_electric_strike_91
+  - first:
+      213: 66868367365413678
+    second: pfx_electric_strike_92
+  - first:
+      213: 2823923537710834714
+    second: pfx_electric_strike_93
+  - first:
+      213: -3992461118530375183
+    second: pfx_electric_strike_94
+  - first:
+      213: -7393679962470987376
+    second: pfx_electric_strike_95
+  - first:
+      213: -2292756811423445210
+    second: pfx_electric_strike_96
+  - first:
+      213: 6212305758138992396
+    second: pfx_electric_strike_97
+  - first:
+      213: 4017992934202220277
+    second: pfx_electric_strike_98
+  - first:
+      213: -5088202044210911722
+    second: pfx_electric_strike_99
+  - first:
+      213: -5110465743417552346
+    second: pfx_electric_strike_100
+  - first:
+      213: -294659654756977785
+    second: pfx_electric_strike_101
+  - first:
+      213: -2485248208733397250
+    second: pfx_electric_strike_102
+  - first:
+      213: 1514334211796069879
+    second: pfx_electric_strike_103
+  - first:
+      213: -8525162577004930065
+    second: pfx_electric_strike_104
+  - first:
+      213: -2865183539620780591
+    second: pfx_electric_strike_105
+  - first:
+      213: 150071703108457147
+    second: pfx_electric_strike_106
+  - first:
+      213: -4684603555818509126
+    second: pfx_electric_strike_107
+  - first:
+      213: 8757836137877809921
+    second: pfx_electric_strike_108
+  - first:
+      213: -2483869259015914815
+    second: pfx_electric_strike_109
+  - first:
+      213: -1743518821595688442
+    second: pfx_electric_strike_110
+  - first:
+      213: -7215798237165957409
+    second: pfx_electric_strike_111
+  - first:
+      213: 4467898590011881426
+    second: pfx_electric_strike_112
+  - first:
+      213: -8414858624998456388
+    second: pfx_electric_strike_113
+  - first:
+      213: -3499675398694614653
+    second: pfx_electric_strike_114
+  - first:
+      213: -497378294858845742
+    second: pfx_electric_strike_115
+  - first:
+      213: 4374920084344767432
+    second: pfx_electric_strike_116
+  - first:
+      213: -3826235354205833636
+    second: pfx_electric_strike_117
+  - first:
+      213: 3024599375985386217
+    second: pfx_electric_strike_118
+  - first:
+      213: -8652516124812370989
+    second: pfx_electric_strike_119
+  - first:
+      213: -8240914160090685431
+    second: pfx_electric_strike_120
+  - first:
+      213: -3665320778064930836
+    second: pfx_electric_strike_121
+  - first:
+      213: 7141370771081701475
+    second: pfx_electric_strike_122
+  - first:
+      213: 827601962841356290
+    second: pfx_electric_strike_123
+  - first:
+      213: 5587729024448335656
+    second: pfx_electric_strike_124
+  - first:
+      213: 3191134597535112344
+    second: pfx_electric_strike_125
+  - first:
+      213: 612164163047693825
+    second: pfx_electric_strike_126
+  - first:
+      213: 5100175589835645908
+    second: pfx_electric_strike_127
+  - first:
+      213: -6781196009052201276
+    second: pfx_electric_strike_128
+  - first:
+      213: 5518561230349296072
+    second: pfx_electric_strike_129
+  - first:
+      213: -2830102575053892096
+    second: pfx_electric_strike_130
+  - first:
+      213: 6815064158625703459
+    second: pfx_electric_strike_131
+  - first:
+      213: -8038773189208808854
+    second: pfx_electric_strike_132
+  - first:
+      213: -8462311184260143555
+    second: pfx_electric_strike_133
+  - first:
+      213: 6092323460655552106
+    second: pfx_electric_strike_134
+  - first:
+      213: 6975634481910741767
+    second: pfx_electric_strike_135
+  - first:
+      213: -3847981980625821153
+    second: pfx_electric_strike_136
+  - first:
+      213: -5938348866061735817
+    second: pfx_electric_strike_137
+  - first:
+      213: 2441729792677336834
+    second: pfx_electric_strike_138
+  - first:
+      213: 7148538181682033511
+    second: pfx_electric_strike_139
+  - first:
+      213: 3523298680877369005
+    second: pfx_electric_strike_140
+  - first:
+      213: -1213238888848242846
+    second: pfx_electric_strike_141
+  - first:
+      213: -8745494651095996486
+    second: pfx_electric_strike_142
+  - first:
+      213: 2647510038438766675
+    second: pfx_electric_strike_143
+  - first:
+      213: -4595806799195310138
+    second: pfx_electric_strike_144
+  - first:
+      213: -1876507562477994475
+    second: pfx_electric_strike_145
+  - first:
+      213: 8934673169920272437
+    second: pfx_electric_strike_146
+  - first:
+      213: -8970310989232901515
+    second: pfx_electric_strike_147
+  - first:
+      213: 8866865529313331096
+    second: pfx_electric_strike_148
+  - first:
+      213: -897955536626839892
+    second: pfx_electric_strike_149
+  - first:
+      213: 1536475050264418468
+    second: pfx_electric_strike_150
+  - first:
+      213: -4471284371705097452
+    second: pfx_electric_strike_151
+  - first:
+      213: -850156118216144688
+    second: pfx_electric_strike_152
+  - first:
+      213: -2511522426022145049
+    second: pfx_electric_strike_153
+  - first:
+      213: -6153045630282719358
+    second: pfx_electric_strike_154
+  - first:
+      213: 3313387671727881243
+    second: pfx_electric_strike_155
+  - first:
+      213: 9202797647858852133
+    second: pfx_electric_strike_156
+  - first:
+      213: -5448876638845282755
+    second: pfx_electric_strike_157
+  - first:
+      213: -4304717703264307336
+    second: pfx_electric_strike_158
+  - first:
+      213: -3424558947674910545
+    second: pfx_electric_strike_159
+  - first:
+      213: 8127562170449409011
+    second: pfx_electric_strike_160
+  - first:
+      213: -3384895215745704795
+    second: pfx_electric_strike_161
+  - first:
+      213: -3372723432856990087
+    second: pfx_electric_strike_162
+  - first:
+      213: 8337251824398979423
+    second: pfx_electric_strike_163
+  - first:
+      213: -1828156820747671747
+    second: pfx_electric_strike_164
+  - first:
+      213: -6376464847286675558
+    second: pfx_electric_strike_165
+  - first:
+      213: -5196113453131152038
+    second: pfx_electric_strike_166
+  - first:
+      213: -9169926408318614288
+    second: pfx_electric_strike_167
+  - first:
+      213: -360639989786103129
+    second: pfx_electric_strike_168
+  - first:
+      213: 1053284061691220372
+    second: pfx_electric_strike_169
+  - first:
+      213: 3541746716490047102
+    second: pfx_electric_strike_170
+  - first:
+      213: 551026130720099526
+    second: pfx_electric_strike_171
+  - first:
+      213: -3602457477587963559
+    second: pfx_electric_strike_172
+  - first:
+      213: 3387433003635759407
+    second: pfx_electric_strike_173
+  - first:
+      213: -1039354101600497864
+    second: pfx_electric_strike_174
+  - first:
+      213: 7857970642640374181
+    second: pfx_electric_strike_175
+  - first:
+      213: -1620663045541439276
+    second: pfx_electric_strike_176
+  - first:
+      213: -5274510922552527616
+    second: pfx_electric_strike_177
+  - first:
+      213: 3418644392411474514
+    second: pfx_electric_strike_178
+  - first:
+      213: -3185244779615345573
+    second: pfx_electric_strike_179
+  - first:
+      213: -8285703693109792613
+    second: pfx_electric_strike_180
+  - first:
+      213: -2222598204069953580
+    second: pfx_electric_strike_181
+  - first:
+      213: -8455095945285639911
+    second: pfx_electric_strike_182
+  - first:
+      213: 4742959760622067142
+    second: pfx_electric_strike_183
+  - first:
+      213: -58378578068064591
+    second: pfx_electric_strike_184
+  - first:
+      213: -9017727570093174715
+    second: pfx_electric_strike_185
+  - first:
+      213: -6042470415418483355
+    second: pfx_electric_strike_186
+  - first:
+      213: -2397853758291514126
+    second: pfx_electric_strike_187
+  - first:
+      213: -1311396235970361709
+    second: pfx_electric_strike_188
+  - first:
+      213: -840613552530450690
+    second: pfx_electric_strike_189
+  - first:
+      213: 5426201920066548119
+    second: pfx_electric_strike_190
+  - first:
+      213: -5104512912842103987
+    second: pfx_electric_strike_191
+  - first:
+      213: 3475355013174421663
+    second: pfx_electric_strike_192
+  - first:
+      213: -3426727693895124909
+    second: pfx_electric_strike_193
+  - first:
+      213: 4345656145272416323
+    second: pfx_electric_strike_194
+  - first:
+      213: -6077941803493760585
+    second: pfx_electric_strike_195
+  - first:
+      213: -2040709013115956312
+    second: pfx_electric_strike_196
+  - first:
+      213: 4195799804125130555
+    second: pfx_electric_strike_197
+  - first:
+      213: 5410638356880463325
+    second: pfx_electric_strike_198
+  - first:
+      213: -7950906543869380596
+    second: pfx_electric_strike_199
+  - first:
+      213: 2543979027510575602
+    second: pfx_electric_strike_200
+  - first:
+      213: -7398680171271130831
+    second: pfx_electric_strike_201
+  - first:
+      213: 3433614132485252331
+    second: pfx_electric_strike_202
+  - first:
+      213: 6502627444243607640
+    second: pfx_electric_strike_203
+  - first:
+      213: -3416080217314035095
+    second: pfx_electric_strike_204
+  - first:
+      213: -5190792925576611489
+    second: pfx_electric_strike_205
+  - first:
+      213: 3706412129973842707
+    second: pfx_electric_strike_206
+  - first:
+      213: 440640927666452210
+    second: pfx_electric_strike_207
+  - first:
+      213: 4540549565921300884
+    second: pfx_electric_strike_208
+  - first:
+      213: -5331441067977894115
+    second: pfx_electric_strike_209
+  - first:
+      213: -5932048669488358728
+    second: pfx_electric_strike_210
+  - first:
+      213: -7360076968905866249
+    second: pfx_electric_strike_211
+  - first:
+      213: -2420413841681040924
+    second: pfx_electric_strike_212
+  - first:
+      213: 5687230011615441970
+    second: pfx_electric_strike_213
+  - first:
+      213: -790776848914657533
+    second: pfx_electric_strike_214
+  - first:
+      213: 5840529225516832266
+    second: pfx_electric_strike_215
+  - first:
+      213: 1220428409687069146
+    second: pfx_electric_strike_216
+  - first:
+      213: 4778181146588231904
+    second: pfx_electric_strike_217
+  - first:
+      213: -6187107978264148120
+    second: pfx_electric_strike_218
+  - first:
+      213: 6303565918725900340
+    second: pfx_electric_strike_219
+  - first:
+      213: 4193476507248259934
+    second: pfx_electric_strike_220
+  - first:
+      213: 7511250395092766016
+    second: pfx_electric_strike_221
+  - first:
+      213: -2950076846477942485
+    second: pfx_electric_strike_222
+  - first:
+      213: 4652975995987813939
+    second: pfx_electric_strike_223
+  - first:
+      213: -1083929739346986755
+    second: pfx_electric_strike_224
+  - first:
+      213: -4563605837766478557
+    second: pfx_electric_strike_225
+  - first:
+      213: 9079401423132537408
+    second: pfx_electric_strike_226
+  - first:
+      213: 442963814165755530
+    second: pfx_electric_strike_227
+  - first:
+      213: -3009436775659082508
+    second: pfx_electric_strike_228
+  - first:
+      213: -1606115379756605221
+    second: pfx_electric_strike_229
+  - first:
+      213: 6113274267592183337
+    second: pfx_electric_strike_230
+  - first:
+      213: -2567936483506590061
+    second: pfx_electric_strike_231
+  - first:
+      213: -7383145259518380654
+    second: pfx_electric_strike_232
+  - first:
+      213: 7104343588107634864
+    second: pfx_electric_strike_233
+  - first:
+      213: -3911127685788713857
+    second: pfx_electric_strike_234
+  - first:
+      213: -4247102700156835803
+    second: pfx_electric_strike_235
+  - first:
+      213: -5866391236679215122
+    second: pfx_electric_strike_236
+  - first:
+      213: 8533894940987000361
+    second: pfx_electric_strike_237
+  - first:
+      213: -309713105439668680
+    second: pfx_electric_strike_238
+  - first:
+      213: 2238076066015225414
+    second: pfx_electric_strike_239
+  - first:
+      213: -7996311649301747426
+    second: pfx_electric_strike_240
+  - first:
+      213: -2347604094794096777
+    second: pfx_electric_strike_241
+  - first:
+      213: -4273974632106557564
+    second: pfx_electric_strike_242
+  - first:
+      213: 5021763867826629649
+    second: pfx_electric_strike_243
+  - first:
+      213: 7172522099633226371
+    second: pfx_electric_strike_244
+  - first:
+      213: -1799746717352069022
+    second: pfx_electric_strike_245
+  - first:
+      213: 3906035457113664182
+    second: pfx_electric_strike_246
+  - first:
+      213: 898486319667585831
+    second: pfx_electric_strike_247
+  - first:
+      213: 3949891900052683051
+    second: pfx_electric_strike_248
+  - first:
+      213: 8027669207635903325
+    second: pfx_electric_strike_249
+  - first:
+      213: 6044830389682121569
+    second: pfx_electric_strike_250
+  - first:
+      213: 8456948066676989305
+    second: pfx_electric_strike_251
+  - first:
+      213: -5483651965512523604
+    second: pfx_electric_strike_252
+  - first:
+      213: -11229641882897393
+    second: pfx_electric_strike_253
+  - first:
+      213: -9136476899190676843
+    second: pfx_electric_strike_254
+  - first:
+      213: -9070871300165801403
+    second: pfx_electric_strike_255
+  - first:
+      213: -7062282703069437651
+    second: pfx_electric_strike_256
+  - first:
+      213: 3079160215124539536
+    second: pfx_electric_strike_257
+  - first:
+      213: -4588850989217731038
+    second: pfx_electric_strike_258
+  - first:
+      213: -1294431960830566122
+    second: pfx_electric_strike_259
+  - first:
+      213: 7830422067129614289
+    second: pfx_electric_strike_260
+  - first:
+      213: 3555400116383186501
+    second: pfx_electric_strike_261
+  - first:
+      213: 7482600733133515945
+    second: pfx_electric_strike_262
+  - first:
+      213: -8038677343260592034
+    second: pfx_electric_strike_263
+  - first:
+      213: 307110617870652960
+    second: pfx_electric_strike_264
+  - first:
+      213: 8196011610188276070
+    second: pfx_electric_strike_265
+  - first:
+      213: -7557346399813934098
+    second: pfx_electric_strike_266
+  - first:
+      213: 9137363833778230745
+    second: pfx_electric_strike_267
+  - first:
+      213: 8617800453133803766
+    second: pfx_electric_strike_268
+  - first:
+      213: 7470777784068427927
+    second: pfx_electric_strike_269
+  - first:
+      213: 5316492458856203941
+    second: pfx_electric_strike_270
+  - first:
+      213: 2503233729646536077
+    second: pfx_electric_strike_271
+  - first:
+      213: 1115614805262406918
+    second: pfx_electric_strike_272
+  - first:
+      213: 5312525489100196084
+    second: pfx_electric_strike_273
+  - first:
+      213: -6992890083486435315
+    second: pfx_electric_strike_274
+  - first:
+      213: 8248297551313865231
+    second: pfx_electric_strike_275
+  - first:
+      213: 6890588583784935252
+    second: pfx_electric_strike_276
+  - first:
+      213: -2888597285756046260
+    second: pfx_electric_strike_277
+  - first:
+      213: 949796157262500754
+    second: pfx_electric_strike_278
+  - first:
+      213: 587137606750287486
+    second: pfx_electric_strike_279
+  - first:
+      213: 5884732853407229052
+    second: pfx_electric_strike_280
+  - first:
+      213: 1378678577221510011
+    second: pfx_electric_strike_281
+  - first:
+      213: 8391172532994647388
+    second: pfx_electric_strike_282
+  - first:
+      213: -2435047700977570671
+    second: pfx_electric_strike_283
+  - first:
+      213: 7153348975950708404
+    second: pfx_electric_strike_284
+  - first:
+      213: -8603639829814227970
+    second: pfx_electric_strike_285
+  - first:
+      213: 1823227653744201503
+    second: pfx_electric_strike_286
+  - first:
+      213: -4511177077374553764
+    second: pfx_electric_strike_287
+  - first:
+      213: 6705637570758763618
+    second: pfx_electric_strike_288
+  - first:
+      213: 3263411803876960347
+    second: pfx_electric_strike_289
+  - first:
+      213: -1579586156093336061
+    second: pfx_electric_strike_290
+  - first:
+      213: -1234748454565733396
+    second: pfx_electric_strike_291
+  - first:
+      213: -8076847460378569050
+    second: pfx_electric_strike_292
+  - first:
+      213: 1707644142469477041
+    second: pfx_electric_strike_293
+  - first:
+      213: 6768733333392840861
+    second: pfx_electric_strike_294
+  - first:
+      213: -4994436887572044664
+    second: pfx_electric_strike_295
+  - first:
+      213: -2368119808639103088
+    second: pfx_electric_strike_296
+  - first:
+      213: -6303066559388747658
+    second: pfx_electric_strike_297
+  - first:
+      213: -4826902455841822946
+    second: pfx_electric_strike_298
+  - first:
+      213: 7527071590773166702
+    second: pfx_electric_strike_299
+  - first:
+      213: -7837782529820984688
+    second: pfx_electric_strike_300
+  - first:
+      213: 2634521368648032412
+    second: pfx_electric_strike_301
+  - first:
+      213: -1861478529108871964
+    second: pfx_electric_strike_302
+  - first:
+      213: 1549550290841374166
+    second: pfx_electric_strike_303
+  - first:
+      213: -3530702884367126436
+    second: pfx_electric_strike_304
+  - first:
+      213: 2770829908871691753
+    second: pfx_electric_strike_305
+  - first:
+      213: -7481948804607667400
+    second: pfx_electric_strike_306
+  - first:
+      213: 6164622925642880930
+    second: pfx_electric_strike_307
+  - first:
+      213: -2212100777933292000
+    second: pfx_electric_strike_308
+  - first:
+      213: -5606682392401630104
+    second: pfx_electric_strike_309
+  - first:
+      213: 1096386338082399420
+    second: pfx_electric_strike_310
+  - first:
+      213: 464125112290643322
+    second: pfx_electric_strike_311
+  - first:
+      213: 1883408769679038884
+    second: pfx_electric_strike_312
+  - first:
+      213: 4726230131589531201
+    second: pfx_electric_strike_313
+  - first:
+      213: -8019297784569484633
+    second: pfx_electric_strike_314
+  - first:
+      213: 2356434187295422463
+    second: pfx_electric_strike_315
+  - first:
+      213: -5013803970680743021
+    second: pfx_electric_strike_316
+  - first:
+      213: -1950115411817519133
+    second: pfx_electric_strike_317
+  - first:
+      213: 5883324154356192012
+    second: pfx_electric_strike_318
+  - first:
+      213: -7285942594857548694
+    second: pfx_electric_strike_319
+  - first:
+      213: 3383942734431822364
+    second: pfx_electric_strike_320
+  - first:
+      213: 5637583453082446124
+    second: pfx_electric_strike_321
+  - first:
+      213: -18655908611657837
+    second: pfx_electric_strike_322
+  - first:
+      213: 8007350305757279897
+    second: pfx_electric_strike_323
+  - first:
+      213: -1315453636002952276
+    second: pfx_electric_strike_324
+  - first:
+      213: 4308650103174275367
+    second: pfx_electric_strike_325
+  - first:
+      213: -5818481909968808698
+    second: pfx_electric_strike_326
+  - first:
+      213: -6356152162468706937
+    second: pfx_electric_strike_327
+  - first:
+      213: -4141228133151208979
+    second: pfx_electric_strike_328
+  - first:
+      213: 5384035977967256719
+    second: pfx_electric_strike_329
+  - first:
+      213: 3181287021031098206
+    second: pfx_electric_strike_330
+  - first:
+      213: 3998318154615403112
+    second: pfx_electric_strike_331
+  - first:
+      213: 4551208923823791319
+    second: pfx_electric_strike_332
+  - first:
+      213: 4251628501062606064
+    second: pfx_electric_strike_333
+  - first:
+      213: 8902273369562232656
+    second: pfx_electric_strike_334
+  - first:
+      213: 7983015938963417939
+    second: pfx_electric_strike_335
+  - first:
+      213: -7641223093133506514
+    second: pfx_electric_strike_336
+  - first:
+      213: 1697212046351951700
+    second: pfx_electric_strike_337
+  - first:
+      213: -4888899828305668604
+    second: pfx_electric_strike_338
+  - first:
+      213: 8704199430385908253
+    second: pfx_electric_strike_339
+  - first:
+      213: 6207464912515886554
+    second: pfx_electric_strike_340
+  - first:
+      213: 1743463510681928092
+    second: pfx_electric_strike_341
+  - first:
+      213: 4061299620946715556
+    second: pfx_electric_strike_342
+  - first:
+      213: -139388358915038196
+    second: pfx_electric_strike_343
+  - first:
+      213: -4650597207290987402
+    second: pfx_electric_strike_344
+  - first:
+      213: 1756105052303987609
+    second: pfx_electric_strike_345
+  - first:
+      213: 4049493135496936579
+    second: pfx_electric_strike_346
+  - first:
+      213: -8160626774961729335
+    second: pfx_electric_strike_347
+  - first:
+      213: -7228019043871103213
+    second: pfx_electric_strike_348
+  - first:
+      213: 2484162390547202224
+    second: pfx_electric_strike_349
+  - first:
+      213: 4912660437691659263
+    second: pfx_electric_strike_350
+  - first:
+      213: 5046863237274577726
+    second: pfx_electric_strike_351
+  - first:
+      213: 7147527372231546761
+    second: pfx_electric_strike_352
+  - first:
+      213: 5969390951603154691
+    second: pfx_electric_strike_353
+  - first:
+      213: 2662017988945174327
+    second: pfx_electric_strike_354
+  - first:
+      213: 8378923339647399763
+    second: pfx_electric_strike_355
+  - first:
+      213: 7220840756772538788
+    second: pfx_electric_strike_356
+  - first:
+      213: 4878183156384503030
+    second: pfx_electric_strike_357
+  - first:
+      213: 2131083220101132843
+    second: pfx_electric_strike_358
+  - first:
+      213: 9032803068390064114
+    second: pfx_electric_strike_359
+  - first:
+      213: 8533716304518453455
+    second: pfx_electric_strike_360
+  - first:
+      213: -6978032683985986303
+    second: pfx_electric_strike_361
+  - first:
+      213: -2862300033035160032
+    second: pfx_electric_strike_362
+  - first:
+      213: -171015381704850597
+    second: pfx_electric_strike_363
+  - first:
+      213: -271419409086589494
+    second: pfx_electric_strike_364
+  - first:
+      213: -1689917813403112721
+    second: pfx_electric_strike_365
+  - first:
+      213: -8316824546983670231
+    second: pfx_electric_strike_366
+  - first:
+      213: 683361524385379899
+    second: pfx_electric_strike_367
+  - first:
+      213: 7229059786014618133
+    second: pfx_electric_strike_368
+  - first:
+      213: 3805340231829111984
+    second: pfx_electric_strike_369
+  - first:
+      213: 3430620956697694752
+    second: pfx_electric_strike_370
+  - first:
+      213: -918521152389194168
+    second: pfx_electric_strike_371
+  - first:
+      213: -6296641342277350108
+    second: pfx_electric_strike_372
+  - first:
+      213: 3655882328088835347
+    second: pfx_electric_strike_373
+  - first:
+      213: 5885113818286362478
+    second: pfx_electric_strike_374
+  - first:
+      213: 4522485161749157602
+    second: pfx_electric_strike_375
+  - first:
+      213: -377146085217183502
+    second: pfx_electric_strike_376
+  - first:
+      213: 2009323429681425491
+    second: pfx_electric_strike_377
+  - first:
+      213: 503532531596089718
+    second: pfx_electric_strike_378
+  - first:
+      213: -2925898647828765636
+    second: pfx_electric_strike_379
+  - first:
+      213: 5687510382793080967
+    second: pfx_electric_strike_380
+  - first:
+      213: -305341680997599069
+    second: pfx_electric_strike_381
+  - first:
+      213: -2270887037417218007
+    second: pfx_electric_strike_382
+  - first:
+      213: 5162349064077796651
+    second: pfx_electric_strike_383
+  - first:
+      213: -3543002001420667495
+    second: pfx_electric_strike_384
+  - first:
+      213: 6729199836837815914
+    second: pfx_electric_strike_385
+  - first:
+      213: -7619739367106513574
+    second: pfx_electric_strike_386
+  - first:
+      213: -2007036592058588281
+    second: pfx_electric_strike_387
+  - first:
+      213: 5243465840101079390
+    second: pfx_electric_strike_388
+  - first:
+      213: -5043579464595581254
+    second: pfx_electric_strike_389
+  - first:
+      213: 6777271244179309218
+    second: pfx_electric_strike_390
+  - first:
+      213: -2291118173189655497
+    second: pfx_electric_strike_391
+  - first:
+      213: -4864965377611574472
+    second: pfx_electric_strike_392
+  - first:
+      213: -3202060837340143212
+    second: pfx_electric_strike_393
+  - first:
+      213: 122510249688294092
+    second: pfx_electric_strike_394
+  - first:
+      213: -1942065453039334761
+    second: pfx_electric_strike_395
+  - first:
+      213: 8945259359470481157
+    second: pfx_electric_strike_396
+  - first:
+      213: 5399902006315861565
+    second: pfx_electric_strike_397
+  - first:
+      213: -3655122046402517104
+    second: pfx_electric_strike_398
+  - first:
+      213: 4598097612116679198
+    second: pfx_electric_strike_399
+  - first:
+      213: 5185736041194861719
+    second: pfx_electric_strike_400
+  - first:
+      213: 6910854615375705681
+    second: pfx_electric_strike_401
+  - first:
+      213: 4965191427453940842
+    second: pfx_electric_strike_402
+  - first:
+      213: -6447600680378863546
+    second: pfx_electric_strike_403
+  - first:
+      213: 7662219016575825668
+    second: pfx_electric_strike_404
+  - first:
+      213: -2981870391629253018
+    second: pfx_electric_strike_405
+  - first:
+      213: 3364534480620695940
+    second: pfx_electric_strike_406
+  - first:
+      213: 1667681072579168581
+    second: pfx_electric_strike_407
+  - first:
+      213: -236864564399956432
+    second: pfx_electric_strike_000
+  - first:
+      213: -4454645654854058394
+    second: pfx_electric_strike_001
+  - first:
+      213: 4613372679571372321
+    second: pfx_electric_strike_002
+  - first:
+      213: 3017555479875349412
+    second: pfx_electric_strike_003
+  - first:
+      213: -4783331654206744789
+    second: pfx_electric_strike_004
+  - first:
+      213: -2909464232761441852
+    second: pfx_electric_strike_005
+  - first:
+      213: 1156682413020333936
+    second: pfx_electric_strike_006
+  - first:
+      213: -329176283847507461
+    second: pfx_electric_strike_007
+  - first:
+      213: 7519218541586487155
+    second: pfx_electric_strike_008
+  - first:
+      213: 1950081597641873213
+    second: pfx_electric_strike_009
+  - first:
+      213: 8182661160498866357
+    second: pfx_electric_strike_010
+  - first:
+      213: 6096572423090988290
+    second: pfx_electric_strike_011
+  - first:
+      213: -2744336761591889273
+    second: pfx_electric_strike_012
+  - first:
+      213: -4003933556571134002
+    second: pfx_electric_strike_013
+  - first:
+      213: -2014139398882503740
+    second: pfx_electric_strike_014
+  - first:
+      213: 7469721129503721692
+    second: pfx_electric_strike_015
+  - first:
+      213: 425570312691475545
+    second: pfx_electric_strike_016
+  - first:
+      213: 5537323963118640613
+    second: pfx_electric_strike_017
+  - first:
+      213: -4816373412729208525
+    second: pfx_electric_strike_018
+  - first:
+      213: 7436501316623754832
+    second: pfx_electric_strike_019
+  - first:
+      213: 5977163147436527004
+    second: pfx_electric_strike_020
+  - first:
+      213: 7578926877926070385
+    second: pfx_electric_strike_021
+  - first:
+      213: 6503815359546785534
+    second: pfx_electric_strike_022
+  - first:
+      213: 95033635422128374
+    second: pfx_electric_strike_023
+  - first:
+      213: -9060663003953919883
+    second: pfx_electric_strike_024
+  - first:
+      213: 4820509434958450007
+    second: pfx_electric_strike_025
+  - first:
+      213: -842864697200964494
+    second: pfx_electric_strike_026
+  - first:
+      213: -4357869461047744281
+    second: pfx_electric_strike_027
+  - first:
+      213: -7087345232198024576
+    second: pfx_electric_strike_028
+  - first:
+      213: 4918555120965184372
+    second: pfx_electric_strike_029
+  - first:
+      213: -936134500945921331
+    second: pfx_electric_strike_030
+  - first:
+      213: 3545497548021179885
+    second: pfx_electric_strike_031
+  - first:
+      213: -8080090864712459464
+    second: pfx_electric_strike_032
+  - first:
+      213: 1220054526261654209
+    second: pfx_electric_strike_033
+  - first:
+      213: 5950559001790679719
+    second: pfx_electric_strike_034
+  - first:
+      213: 7469850393330161423
+    second: pfx_electric_strike_035
+  - first:
+      213: 923200246059289449
+    second: pfx_electric_strike_036
+  - first:
+      213: 6833193921342756222
+    second: pfx_electric_strike_037
+  - first:
+      213: -7574277560763003337
+    second: pfx_electric_strike_038
+  - first:
+      213: -5673111074663274359
+    second: pfx_electric_strike_039
+  - first:
+      213: -4680619882518387228
+    second: pfx_electric_strike_040
+  - first:
+      213: 397156259409654819
+    second: pfx_electric_strike_041
+  - first:
+      213: 7898125040822878686
+    second: pfx_electric_strike_042
+  - first:
+      213: 7575624834885737884
+    second: pfx_electric_strike_043
+  - first:
+      213: 5443781556282107932
+    second: pfx_electric_strike_044
+  - first:
+      213: 5442947673086698416
+    second: pfx_electric_strike_045
+  - first:
+      213: -3836445905785748254
+    second: pfx_electric_strike_046
+  - first:
+      213: 6213155977516441543
+    second: pfx_electric_strike_047
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pfx_electric_strike_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1579
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e10130fec76bcf0800000000000000
+      internalID: -236864564399956432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_001
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1579
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ebf2ee06bed22c0800000000000000
+      internalID: -4454645654854058394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_002
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1579
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129f756620ef50040800000000000000
+      internalID: 4613372679571372321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_003
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1579
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4abe004a8b280e920800000000000000
+      internalID: 3017555479875349412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_004
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1579
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27102424313e9db0800000000000000
+      internalID: -4783331654206744789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_005
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1579
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1cc8ff1b18f97d0800000000000000
+      internalID: -2909464232761441852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_006
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1579
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077c40ab68c5d0010800000000000000
+      internalID: 1156682413020333936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_007
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1579
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf149c4f9e78e6bf0800000000000000
+      internalID: -329176283847507461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1315
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3771bcfcc61a95860800000000000000
+      internalID: 7519218541586487155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_009
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1315
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37587e81e4101b10800000000000000
+      internalID: 1950081597641873213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_010
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1315
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8abecc8f6ae8170800000000000000
+      internalID: 8182661160498866357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_011
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1315
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205e7c951506b9450800000000000000
+      internalID: 6096572423090988290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_012
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1315
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782054561482ae9d0800000000000000
+      internalID: -2744336761591889273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_013
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1315
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7af40e4ab2f68c0800000000000000
+      internalID: -4003933556571134002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_014
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1315
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c35d7953e65c04e0800000000000000
+      internalID: -2014139398882503740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_015
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1315
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd88c4f7ac7c9a760800000000000000
+      internalID: 7469721129503721692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1051
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9546de2d1fde7e500800000000000000
+      internalID: 425570312691475545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_017
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1051
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edd1f37ec688dc40800000000000000
+      internalID: 5537323963118640613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_018
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1051
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331c3ac36edc82db0800000000000000
+      internalID: -4816373412729208525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_019
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1051
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05665151c82c33760800000000000000
+      internalID: 7436501316623754832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_020
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1051
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d8287d63623f250800000000000000
+      internalID: 5977163147436527004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_021
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1051
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178917137d1cd2960800000000000000
+      internalID: 7578926877926070385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_022
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1051
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efef38e5c91324a50800000000000000
+      internalID: 6503815359546785534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_023
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1051
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8cc018690a15100800000000000000
+      internalID: 95033635422128374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 787
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5788dcbd00f024280800000000000000
+      internalID: -9060663003953919883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_025
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 787
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d0e1b7ac3e5e240800000000000000
+      internalID: 4820509434958450007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_026
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 787
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c8e99060b8d44f0800000000000000
+      internalID: -842864697200964494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_027
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 787
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8e9bc60dcb583c0800000000000000
+      internalID: -4357869461047744281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_028
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 787
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082474acf01b4ad90800000000000000
+      internalID: -7087345232198024576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_029
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 787
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bee49a2d7324440800000000000000
+      internalID: 4918555120965184372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_030
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 787
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca712991ae2203f0800000000000000
+      internalID: -936134500945921331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_031
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 787
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de522dd2c33243130800000000000000
+      internalID: 3545497548021179885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 523
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b5fef2b20cddf80800000000000000
+      internalID: -8080090864712459464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_033
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 523
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2fe64a0218ee010800000000000000
+      internalID: 1220054526261654209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_034
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 523
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa8cbc72e1a49250800000000000000
+      internalID: 5950559001790679719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_035
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 523
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0791c31b5d3aa760800000000000000
+      internalID: 7469850393330161423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_036
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 523
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bcae28bbddfcc00800000000000000
+      internalID: 923200246059289449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_037
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 523
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e755efaeaa164de50800000000000000
+      internalID: 6833193921342756222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_038
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 523
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e428050b2c2e690800000000000000
+      internalID: -7574277560763003337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_039
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 523
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9886c57f88f0541b0800000000000000
+      internalID: -5673111074663274359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 259
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e56cdd04091b0fb0800000000000000
+      internalID: -4680619882518387228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_041
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 259
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3247f62838bf28500800000000000000
+      internalID: 397156259409654819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_042
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 259
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed18dd9e0e6cb9d60800000000000000
+      internalID: 7898125040822878686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_043
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 259
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9dddf266a6022960800000000000000
+      internalID: 7575624834885737884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_044
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 259
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18a409ab723c8b40800000000000000
+      internalID: 5443781556282107932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_045
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 259
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b32f59121c398b40800000000000000
+      internalID: 5442947673086698416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_046
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 259
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e483a966c432cac0800000000000000
+      internalID: -3836445905785748254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_electric_strike_047
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 259
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf56fd5170993650800000000000000
+      internalID: 6213155977516441543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pfx_electric_strike_0: 1257713610450209473
+      pfx_electric_strike_000: -236864564399956432
+      pfx_electric_strike_001: -4454645654854058394
+      pfx_electric_strike_002: 4613372679571372321
+      pfx_electric_strike_003: 3017555479875349412
+      pfx_electric_strike_004: -4783331654206744789
+      pfx_electric_strike_005: -2909464232761441852
+      pfx_electric_strike_006: 1156682413020333936
+      pfx_electric_strike_007: -329176283847507461
+      pfx_electric_strike_008: 7519218541586487155
+      pfx_electric_strike_009: 1950081597641873213
+      pfx_electric_strike_010: 8182661160498866357
+      pfx_electric_strike_011: 6096572423090988290
+      pfx_electric_strike_012: -2744336761591889273
+      pfx_electric_strike_013: -4003933556571134002
+      pfx_electric_strike_014: -2014139398882503740
+      pfx_electric_strike_015: 7469721129503721692
+      pfx_electric_strike_016: 425570312691475545
+      pfx_electric_strike_017: 5537323963118640613
+      pfx_electric_strike_018: -4816373412729208525
+      pfx_electric_strike_019: 7436501316623754832
+      pfx_electric_strike_020: 5977163147436527004
+      pfx_electric_strike_021: 7578926877926070385
+      pfx_electric_strike_022: 6503815359546785534
+      pfx_electric_strike_023: 95033635422128374
+      pfx_electric_strike_024: -9060663003953919883
+      pfx_electric_strike_025: 4820509434958450007
+      pfx_electric_strike_026: -842864697200964494
+      pfx_electric_strike_027: -4357869461047744281
+      pfx_electric_strike_028: -7087345232198024576
+      pfx_electric_strike_029: 4918555120965184372
+      pfx_electric_strike_030: -936134500945921331
+      pfx_electric_strike_031: 3545497548021179885
+      pfx_electric_strike_032: -8080090864712459464
+      pfx_electric_strike_033: 1220054526261654209
+      pfx_electric_strike_034: 5950559001790679719
+      pfx_electric_strike_035: 7469850393330161423
+      pfx_electric_strike_036: 923200246059289449
+      pfx_electric_strike_037: 6833193921342756222
+      pfx_electric_strike_038: -7574277560763003337
+      pfx_electric_strike_039: -5673111074663274359
+      pfx_electric_strike_040: -4680619882518387228
+      pfx_electric_strike_041: 397156259409654819
+      pfx_electric_strike_042: 7898125040822878686
+      pfx_electric_strike_043: 7575624834885737884
+      pfx_electric_strike_044: 5443781556282107932
+      pfx_electric_strike_045: 5442947673086698416
+      pfx_electric_strike_046: -3836445905785748254
+      pfx_electric_strike_047: 6213155977516441543
+      pfx_electric_strike_1: -5883392580371390939
+      pfx_electric_strike_10: -5777649788899193887
+      pfx_electric_strike_100: -5110465743417552346
+      pfx_electric_strike_101: -294659654756977785
+      pfx_electric_strike_102: -2485248208733397250
+      pfx_electric_strike_103: 1514334211796069879
+      pfx_electric_strike_104: -8525162577004930065
+      pfx_electric_strike_105: -2865183539620780591
+      pfx_electric_strike_106: 150071703108457147
+      pfx_electric_strike_107: -4684603555818509126
+      pfx_electric_strike_108: 8757836137877809921
+      pfx_electric_strike_109: -2483869259015914815
+      pfx_electric_strike_11: -2335927940567039435
+      pfx_electric_strike_110: -1743518821595688442
+      pfx_electric_strike_111: -7215798237165957409
+      pfx_electric_strike_112: 4467898590011881426
+      pfx_electric_strike_113: -8414858624998456388
+      pfx_electric_strike_114: -3499675398694614653
+      pfx_electric_strike_115: -497378294858845742
+      pfx_electric_strike_116: 4374920084344767432
+      pfx_electric_strike_117: -3826235354205833636
+      pfx_electric_strike_118: 3024599375985386217
+      pfx_electric_strike_119: -8652516124812370989
+      pfx_electric_strike_12: -6602601354356325
+      pfx_electric_strike_120: -8240914160090685431
+      pfx_electric_strike_121: -3665320778064930836
+      pfx_electric_strike_122: 7141370771081701475
+      pfx_electric_strike_123: 827601962841356290
+      pfx_electric_strike_124: 5587729024448335656
+      pfx_electric_strike_125: 3191134597535112344
+      pfx_electric_strike_126: 612164163047693825
+      pfx_electric_strike_127: 5100175589835645908
+      pfx_electric_strike_128: -6781196009052201276
+      pfx_electric_strike_129: 5518561230349296072
+      pfx_electric_strike_13: 7183059501711733511
+      pfx_electric_strike_130: -2830102575053892096
+      pfx_electric_strike_131: 6815064158625703459
+      pfx_electric_strike_132: -8038773189208808854
+      pfx_electric_strike_133: -8462311184260143555
+      pfx_electric_strike_134: 6092323460655552106
+      pfx_electric_strike_135: 6975634481910741767
+      pfx_electric_strike_136: -3847981980625821153
+      pfx_electric_strike_137: -5938348866061735817
+      pfx_electric_strike_138: 2441729792677336834
+      pfx_electric_strike_139: 7148538181682033511
+      pfx_electric_strike_14: 7324126660192356441
+      pfx_electric_strike_140: 3523298680877369005
+      pfx_electric_strike_141: -1213238888848242846
+      pfx_electric_strike_142: -8745494651095996486
+      pfx_electric_strike_143: 2647510038438766675
+      pfx_electric_strike_144: -4595806799195310138
+      pfx_electric_strike_145: -1876507562477994475
+      pfx_electric_strike_146: 8934673169920272437
+      pfx_electric_strike_147: -8970310989232901515
+      pfx_electric_strike_148: 8866865529313331096
+      pfx_electric_strike_149: -897955536626839892
+      pfx_electric_strike_15: 268803072177922487
+      pfx_electric_strike_150: 1536475050264418468
+      pfx_electric_strike_151: -4471284371705097452
+      pfx_electric_strike_152: -850156118216144688
+      pfx_electric_strike_153: -2511522426022145049
+      pfx_electric_strike_154: -6153045630282719358
+      pfx_electric_strike_155: 3313387671727881243
+      pfx_electric_strike_156: 9202797647858852133
+      pfx_electric_strike_157: -5448876638845282755
+      pfx_electric_strike_158: -4304717703264307336
+      pfx_electric_strike_159: -3424558947674910545
+      pfx_electric_strike_16: -7913723053490628691
+      pfx_electric_strike_160: 8127562170449409011
+      pfx_electric_strike_161: -3384895215745704795
+      pfx_electric_strike_162: -3372723432856990087
+      pfx_electric_strike_163: 8337251824398979423
+      pfx_electric_strike_164: -1828156820747671747
+      pfx_electric_strike_165: -6376464847286675558
+      pfx_electric_strike_166: -5196113453131152038
+      pfx_electric_strike_167: -9169926408318614288
+      pfx_electric_strike_168: -360639989786103129
+      pfx_electric_strike_169: 1053284061691220372
+      pfx_electric_strike_17: -2106478644890292630
+      pfx_electric_strike_170: 3541746716490047102
+      pfx_electric_strike_171: 551026130720099526
+      pfx_electric_strike_172: -3602457477587963559
+      pfx_electric_strike_173: 3387433003635759407
+      pfx_electric_strike_174: -1039354101600497864
+      pfx_electric_strike_175: 7857970642640374181
+      pfx_electric_strike_176: -1620663045541439276
+      pfx_electric_strike_177: -5274510922552527616
+      pfx_electric_strike_178: 3418644392411474514
+      pfx_electric_strike_179: -3185244779615345573
+      pfx_electric_strike_18: -7203891428881171503
+      pfx_electric_strike_180: -8285703693109792613
+      pfx_electric_strike_181: -2222598204069953580
+      pfx_electric_strike_182: -8455095945285639911
+      pfx_electric_strike_183: 4742959760622067142
+      pfx_electric_strike_184: -58378578068064591
+      pfx_electric_strike_185: -9017727570093174715
+      pfx_electric_strike_186: -6042470415418483355
+      pfx_electric_strike_187: -2397853758291514126
+      pfx_electric_strike_188: -1311396235970361709
+      pfx_electric_strike_189: -840613552530450690
+      pfx_electric_strike_19: -4076116844204621545
+      pfx_electric_strike_190: 5426201920066548119
+      pfx_electric_strike_191: -5104512912842103987
+      pfx_electric_strike_192: 3475355013174421663
+      pfx_electric_strike_193: -3426727693895124909
+      pfx_electric_strike_194: 4345656145272416323
+      pfx_electric_strike_195: -6077941803493760585
+      pfx_electric_strike_196: -2040709013115956312
+      pfx_electric_strike_197: 4195799804125130555
+      pfx_electric_strike_198: 5410638356880463325
+      pfx_electric_strike_199: -7950906543869380596
+      pfx_electric_strike_2: 3435914572605485206
+      pfx_electric_strike_20: -7853469877503356145
+      pfx_electric_strike_200: 2543979027510575602
+      pfx_electric_strike_201: -7398680171271130831
+      pfx_electric_strike_202: 3433614132485252331
+      pfx_electric_strike_203: 6502627444243607640
+      pfx_electric_strike_204: -3416080217314035095
+      pfx_electric_strike_205: -5190792925576611489
+      pfx_electric_strike_206: 3706412129973842707
+      pfx_electric_strike_207: 440640927666452210
+      pfx_electric_strike_208: 4540549565921300884
+      pfx_electric_strike_209: -5331441067977894115
+      pfx_electric_strike_21: -6700197439897016905
+      pfx_electric_strike_210: -5932048669488358728
+      pfx_electric_strike_211: -7360076968905866249
+      pfx_electric_strike_212: -2420413841681040924
+      pfx_electric_strike_213: 5687230011615441970
+      pfx_electric_strike_214: -790776848914657533
+      pfx_electric_strike_215: 5840529225516832266
+      pfx_electric_strike_216: 1220428409687069146
+      pfx_electric_strike_217: 4778181146588231904
+      pfx_electric_strike_218: -6187107978264148120
+      pfx_electric_strike_219: 6303565918725900340
+      pfx_electric_strike_22: -7451460711721731523
+      pfx_electric_strike_220: 4193476507248259934
+      pfx_electric_strike_221: 7511250395092766016
+      pfx_electric_strike_222: -2950076846477942485
+      pfx_electric_strike_223: 4652975995987813939
+      pfx_electric_strike_224: -1083929739346986755
+      pfx_electric_strike_225: -4563605837766478557
+      pfx_electric_strike_226: 9079401423132537408
+      pfx_electric_strike_227: 442963814165755530
+      pfx_electric_strike_228: -3009436775659082508
+      pfx_electric_strike_229: -1606115379756605221
+      pfx_electric_strike_23: 5461414729466349824
+      pfx_electric_strike_230: 6113274267592183337
+      pfx_electric_strike_231: -2567936483506590061
+      pfx_electric_strike_232: -7383145259518380654
+      pfx_electric_strike_233: 7104343588107634864
+      pfx_electric_strike_234: -3911127685788713857
+      pfx_electric_strike_235: -4247102700156835803
+      pfx_electric_strike_236: -5866391236679215122
+      pfx_electric_strike_237: 8533894940987000361
+      pfx_electric_strike_238: -309713105439668680
+      pfx_electric_strike_239: 2238076066015225414
+      pfx_electric_strike_24: 8707374693583602355
+      pfx_electric_strike_240: -7996311649301747426
+      pfx_electric_strike_241: -2347604094794096777
+      pfx_electric_strike_242: -4273974632106557564
+      pfx_electric_strike_243: 5021763867826629649
+      pfx_electric_strike_244: 7172522099633226371
+      pfx_electric_strike_245: -1799746717352069022
+      pfx_electric_strike_246: 3906035457113664182
+      pfx_electric_strike_247: 898486319667585831
+      pfx_electric_strike_248: 3949891900052683051
+      pfx_electric_strike_249: 8027669207635903325
+      pfx_electric_strike_25: -7977694494734303534
+      pfx_electric_strike_250: 6044830389682121569
+      pfx_electric_strike_251: 8456948066676989305
+      pfx_electric_strike_252: -5483651965512523604
+      pfx_electric_strike_253: -11229641882897393
+      pfx_electric_strike_254: -9136476899190676843
+      pfx_electric_strike_255: -9070871300165801403
+      pfx_electric_strike_256: -7062282703069437651
+      pfx_electric_strike_257: 3079160215124539536
+      pfx_electric_strike_258: -4588850989217731038
+      pfx_electric_strike_259: -1294431960830566122
+      pfx_electric_strike_26: -4217626262896517866
+      pfx_electric_strike_260: 7830422067129614289
+      pfx_electric_strike_261: 3555400116383186501
+      pfx_electric_strike_262: 7482600733133515945
+      pfx_electric_strike_263: -8038677343260592034
+      pfx_electric_strike_264: 307110617870652960
+      pfx_electric_strike_265: 8196011610188276070
+      pfx_electric_strike_266: -7557346399813934098
+      pfx_electric_strike_267: 9137363833778230745
+      pfx_electric_strike_268: 8617800453133803766
+      pfx_electric_strike_269: 7470777784068427927
+      pfx_electric_strike_27: -3215234238422653106
+      pfx_electric_strike_270: 5316492458856203941
+      pfx_electric_strike_271: 2503233729646536077
+      pfx_electric_strike_272: 1115614805262406918
+      pfx_electric_strike_273: 5312525489100196084
+      pfx_electric_strike_274: -6992890083486435315
+      pfx_electric_strike_275: 8248297551313865231
+      pfx_electric_strike_276: 6890588583784935252
+      pfx_electric_strike_277: -2888597285756046260
+      pfx_electric_strike_278: 949796157262500754
+      pfx_electric_strike_279: 587137606750287486
+      pfx_electric_strike_28: -5675984671846183513
+      pfx_electric_strike_280: 5884732853407229052
+      pfx_electric_strike_281: 1378678577221510011
+      pfx_electric_strike_282: 8391172532994647388
+      pfx_electric_strike_283: -2435047700977570671
+      pfx_electric_strike_284: 7153348975950708404
+      pfx_electric_strike_285: -8603639829814227970
+      pfx_electric_strike_286: 1823227653744201503
+      pfx_electric_strike_287: -4511177077374553764
+      pfx_electric_strike_288: 6705637570758763618
+      pfx_electric_strike_289: 3263411803876960347
+      pfx_electric_strike_29: -7821056913870012027
+      pfx_electric_strike_290: -1579586156093336061
+      pfx_electric_strike_291: -1234748454565733396
+      pfx_electric_strike_292: -8076847460378569050
+      pfx_electric_strike_293: 1707644142469477041
+      pfx_electric_strike_294: 6768733333392840861
+      pfx_electric_strike_295: -4994436887572044664
+      pfx_electric_strike_296: -2368119808639103088
+      pfx_electric_strike_297: -6303066559388747658
+      pfx_electric_strike_298: -4826902455841822946
+      pfx_electric_strike_299: 7527071590773166702
+      pfx_electric_strike_3: 7475322537531241892
+      pfx_electric_strike_30: -6036969806328249959
+      pfx_electric_strike_300: -7837782529820984688
+      pfx_electric_strike_301: 2634521368648032412
+      pfx_electric_strike_302: -1861478529108871964
+      pfx_electric_strike_303: 1549550290841374166
+      pfx_electric_strike_304: -3530702884367126436
+      pfx_electric_strike_305: 2770829908871691753
+      pfx_electric_strike_306: -7481948804607667400
+      pfx_electric_strike_307: 6164622925642880930
+      pfx_electric_strike_308: -2212100777933292000
+      pfx_electric_strike_309: -5606682392401630104
+      pfx_electric_strike_31: 6834729261574831866
+      pfx_electric_strike_310: 1096386338082399420
+      pfx_electric_strike_311: 464125112290643322
+      pfx_electric_strike_312: 1883408769679038884
+      pfx_electric_strike_313: 4726230131589531201
+      pfx_electric_strike_314: -8019297784569484633
+      pfx_electric_strike_315: 2356434187295422463
+      pfx_electric_strike_316: -5013803970680743021
+      pfx_electric_strike_317: -1950115411817519133
+      pfx_electric_strike_318: 5883324154356192012
+      pfx_electric_strike_319: -7285942594857548694
+      pfx_electric_strike_32: 2254036748255903345
+      pfx_electric_strike_320: 3383942734431822364
+      pfx_electric_strike_321: 5637583453082446124
+      pfx_electric_strike_322: -18655908611657837
+      pfx_electric_strike_323: 8007350305757279897
+      pfx_electric_strike_324: -1315453636002952276
+      pfx_electric_strike_325: 4308650103174275367
+      pfx_electric_strike_326: -5818481909968808698
+      pfx_electric_strike_327: -6356152162468706937
+      pfx_electric_strike_328: -4141228133151208979
+      pfx_electric_strike_329: 5384035977967256719
+      pfx_electric_strike_33: 2981321006830346722
+      pfx_electric_strike_330: 3181287021031098206
+      pfx_electric_strike_331: 3998318154615403112
+      pfx_electric_strike_332: 4551208923823791319
+      pfx_electric_strike_333: 4251628501062606064
+      pfx_electric_strike_334: 8902273369562232656
+      pfx_electric_strike_335: 7983015938963417939
+      pfx_electric_strike_336: -7641223093133506514
+      pfx_electric_strike_337: 1697212046351951700
+      pfx_electric_strike_338: -4888899828305668604
+      pfx_electric_strike_339: 8704199430385908253
+      pfx_electric_strike_34: 5564127216853038507
+      pfx_electric_strike_340: 6207464912515886554
+      pfx_electric_strike_341: 1743463510681928092
+      pfx_electric_strike_342: 4061299620946715556
+      pfx_electric_strike_343: -139388358915038196
+      pfx_electric_strike_344: -4650597207290987402
+      pfx_electric_strike_345: 1756105052303987609
+      pfx_electric_strike_346: 4049493135496936579
+      pfx_electric_strike_347: -8160626774961729335
+      pfx_electric_strike_348: -7228019043871103213
+      pfx_electric_strike_349: 2484162390547202224
+      pfx_electric_strike_35: -8572758136006649211
+      pfx_electric_strike_350: 4912660437691659263
+      pfx_electric_strike_351: 5046863237274577726
+      pfx_electric_strike_352: 7147527372231546761
+      pfx_electric_strike_353: 5969390951603154691
+      pfx_electric_strike_354: 2662017988945174327
+      pfx_electric_strike_355: 8378923339647399763
+      pfx_electric_strike_356: 7220840756772538788
+      pfx_electric_strike_357: 4878183156384503030
+      pfx_electric_strike_358: 2131083220101132843
+      pfx_electric_strike_359: 9032803068390064114
+      pfx_electric_strike_36: -314801128549023363
+      pfx_electric_strike_360: 8533716304518453455
+      pfx_electric_strike_361: -6978032683985986303
+      pfx_electric_strike_362: -2862300033035160032
+      pfx_electric_strike_363: -171015381704850597
+      pfx_electric_strike_364: -271419409086589494
+      pfx_electric_strike_365: -1689917813403112721
+      pfx_electric_strike_366: -8316824546983670231
+      pfx_electric_strike_367: 683361524385379899
+      pfx_electric_strike_368: 7229059786014618133
+      pfx_electric_strike_369: 3805340231829111984
+      pfx_electric_strike_37: 7874930697122125074
+      pfx_electric_strike_370: 3430620956697694752
+      pfx_electric_strike_371: -918521152389194168
+      pfx_electric_strike_372: -6296641342277350108
+      pfx_electric_strike_373: 3655882328088835347
+      pfx_electric_strike_374: 5885113818286362478
+      pfx_electric_strike_375: 4522485161749157602
+      pfx_electric_strike_376: -377146085217183502
+      pfx_electric_strike_377: 2009323429681425491
+      pfx_electric_strike_378: 503532531596089718
+      pfx_electric_strike_379: -2925898647828765636
+      pfx_electric_strike_38: -4446000402337970056
+      pfx_electric_strike_380: 5687510382793080967
+      pfx_electric_strike_381: -305341680997599069
+      pfx_electric_strike_382: -2270887037417218007
+      pfx_electric_strike_383: 5162349064077796651
+      pfx_electric_strike_384: -3543002001420667495
+      pfx_electric_strike_385: 6729199836837815914
+      pfx_electric_strike_386: -7619739367106513574
+      pfx_electric_strike_387: -2007036592058588281
+      pfx_electric_strike_388: 5243465840101079390
+      pfx_electric_strike_389: -5043579464595581254
+      pfx_electric_strike_39: -1432683830351666461
+      pfx_electric_strike_390: 6777271244179309218
+      pfx_electric_strike_391: -2291118173189655497
+      pfx_electric_strike_392: -4864965377611574472
+      pfx_electric_strike_393: -3202060837340143212
+      pfx_electric_strike_394: 122510249688294092
+      pfx_electric_strike_395: -1942065453039334761
+      pfx_electric_strike_396: 8945259359470481157
+      pfx_electric_strike_397: 5399902006315861565
+      pfx_electric_strike_398: -3655122046402517104
+      pfx_electric_strike_399: 4598097612116679198
+      pfx_electric_strike_4: 3017890919698620150
+      pfx_electric_strike_40: 3977288673502823100
+      pfx_electric_strike_400: 5185736041194861719
+      pfx_electric_strike_401: 6910854615375705681
+      pfx_electric_strike_402: 4965191427453940842
+      pfx_electric_strike_403: -6447600680378863546
+      pfx_electric_strike_404: 7662219016575825668
+      pfx_electric_strike_405: -2981870391629253018
+      pfx_electric_strike_406: 3364534480620695940
+      pfx_electric_strike_407: 1667681072579168581
+      pfx_electric_strike_41: 6782136403033713114
+      pfx_electric_strike_42: 8730784897705620813
+      pfx_electric_strike_43: -989875177328953404
+      pfx_electric_strike_44: 3371909106093946785
+      pfx_electric_strike_45: -9000649820632356222
+      pfx_electric_strike_46: -340137486283874824
+      pfx_electric_strike_47: 4965980984513016391
+      pfx_electric_strike_48: -1959286569178082820
+      pfx_electric_strike_49: 3460173900808903533
+      pfx_electric_strike_5: 7259643223973679679
+      pfx_electric_strike_50: -4220441047031397762
+      pfx_electric_strike_51: 1680280601682471238
+      pfx_electric_strike_52: 5624607467899467693
+      pfx_electric_strike_53: 5670783716949196451
+      pfx_electric_strike_54: -2902202023726048346
+      pfx_electric_strike_55: -367401138029489340
+      pfx_electric_strike_56: 5207277752600559694
+      pfx_electric_strike_57: -393490671985636829
+      pfx_electric_strike_58: 6517472208984313330
+      pfx_electric_strike_59: 2580232332982921901
+      pfx_electric_strike_6: 3299969401134745409
+      pfx_electric_strike_60: -588946198000585540
+      pfx_electric_strike_61: -2610192216239333671
+      pfx_electric_strike_62: 8807703398992500548
+      pfx_electric_strike_63: 415707714455667580
+      pfx_electric_strike_64: -4468150542132136209
+      pfx_electric_strike_65: 705577674349670469
+      pfx_electric_strike_66: -2124322039497642657
+      pfx_electric_strike_67: -2000394003314071157
+      pfx_electric_strike_68: 7062270583495486175
+      pfx_electric_strike_69: -4754476292685725761
+      pfx_electric_strike_7: 3205230253550706544
+      pfx_electric_strike_70: -3277632192990113083
+      pfx_electric_strike_71: -7874236246718692147
+      pfx_electric_strike_72: -3945014755638759447
+      pfx_electric_strike_73: -6949476256618618224
+      pfx_electric_strike_74: 3774827713159053651
+      pfx_electric_strike_75: -580451815489209686
+      pfx_electric_strike_76: -2697261693590665590
+      pfx_electric_strike_77: -2120906282601869353
+      pfx_electric_strike_78: -5617777444836653573
+      pfx_electric_strike_79: -9162302355983665700
+      pfx_electric_strike_8: -77282084096321360
+      pfx_electric_strike_80: 6592229539609394042
+      pfx_electric_strike_81: -7268306677402516588
+      pfx_electric_strike_82: -1466937644996073150
+      pfx_electric_strike_83: 2827691834857536654
+      pfx_electric_strike_84: 2315423513415126770
+      pfx_electric_strike_85: 8991860155068563055
+      pfx_electric_strike_86: 9057436476239919201
+      pfx_electric_strike_87: 1311300639813327945
+      pfx_electric_strike_88: 5081372443426175814
+      pfx_electric_strike_89: -8535288233151779939
+      pfx_electric_strike_9: -6614600331929107563
+      pfx_electric_strike_90: 3957173790405597928
+      pfx_electric_strike_91: 6883938128226433197
+      pfx_electric_strike_92: 66868367365413678
+      pfx_electric_strike_93: 2823923537710834714
+      pfx_electric_strike_94: -3992461118530375183
+      pfx_electric_strike_95: -7393679962470987376
+      pfx_electric_strike_96: -2292756811423445210
+      pfx_electric_strike_97: 6212305758138992396
+      pfx_electric_strike_98: 4017992934202220277
+      pfx_electric_strike_99: -5088202044210911722
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

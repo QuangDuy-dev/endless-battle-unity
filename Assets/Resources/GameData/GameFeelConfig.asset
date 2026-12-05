@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0ffb6911995cce47b1065e535547896, type: 3}
+  m_Name: GameFeelConfig
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Core.GameFeelConfigSO
+  hitStopNormalSec: 0.055
+  hitStopHeavySec: 0.095
+  cameraTraumaNormal: 0.22
+  cameraTraumaHeavy: 0.55
+  maxShakeOffset: 0.28
+  knockbackDistance: 0.24
+  uiModalOpenSec: 0.22
+  uiPageFlipSec: 0.18
+  sfxVolume: 0.78
+  bgmVolume: 0.22

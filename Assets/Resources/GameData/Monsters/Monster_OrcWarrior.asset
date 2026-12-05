@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50915796a43a3e9459f1030c791a9c27, type: 3}
+  m_Name: Monster_OrcWarrior
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
+  monsterId: mon_orc_warrior
+  monsterName: Orc Warrior
+  sprite: {fileID: -7193780634215836745, guid: 3016a621d3f04da4d899ecfa4032ce14, type: 3}
+  isBoss: 0
+  bodySize: 0
+  preferredTier: 0
+  baseHP: 140
+  basePAtk: 18
+  baseMAtk: 4
+  basePDef: 10
+  baseMDef: 6
+  elementalType: 3
+  weaknessElementalType: 1
+  skills:
+  - {fileID: 11400000, guid: d16876d851d5be84c8ab5928e6b4d2af, type: 2}
+  expReward: 30
+  goldReward: 12

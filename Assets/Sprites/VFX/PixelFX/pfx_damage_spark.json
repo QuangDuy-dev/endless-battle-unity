@@ -1,0 +1,303 @@
+{
+ "frames": [
+  {
+   "filename": "pfx_damage_spark 0",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 68
+   },
+   "duration": 33
+  },
+  {
+   "filename": "pfx_damage_spark 1",
+   "frame": {
+    "x": 76,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 68
+   },
+   "duration": 33
+  },
+  {
+   "filename": "pfx_damage_spark 2",
+   "frame": {
+    "x": 152,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 68
+   },
+   "duration": 33
+  },
+  {
+   "filename": "pfx_damage_spark 3",
+   "frame": {
+    "x": 228,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 68
+   },
+   "duration": 33
+  },
+  {
+   "filename": "pfx_damage_spark 4",
+   "frame": {
+    "x": 0,
+    "y": 68,
+    "w": 76,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 68
+   },
+   "duration": 33
+  },
+  {
+   "filename": "pfx_damage_spark 5",
+   "frame": {
+    "x": 76,
+    "y": 68,
+    "w": 76,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 68
+   },
+   "duration": 33
+  },
+  {
+   "filename": "pfx_damage_spark 6",
+   "frame": {
+    "x": 152,
+    "y": 68,
+    "w": 76,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 68
+   },
+   "duration": 33
+  },
+  {
+   "filename": "pfx_damage_spark 7",
+   "frame": {
+    "x": 228,
+    "y": 68,
+    "w": 76,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 68
+   },
+   "duration": 33
+  },
+  {
+   "filename": "pfx_damage_spark 8",
+   "frame": {
+    "x": 0,
+    "y": 136,
+    "w": 76,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 68
+   },
+   "duration": 33
+  },
+  {
+   "filename": "pfx_damage_spark 9",
+   "frame": {
+    "x": 76,
+    "y": 136,
+    "w": 76,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 68
+   },
+   "duration": 33
+  },
+  {
+   "filename": "pfx_damage_spark 10",
+   "frame": {
+    "x": 152,
+    "y": 136,
+    "w": 76,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 68
+   },
+   "duration": 33
+  },
+  {
+   "filename": "pfx_damage_spark 11",
+   "frame": {
+    "x": 228,
+    "y": 136,
+    "w": 76,
+    "h": 68
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 76,
+    "h": 68
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 68
+   },
+   "duration": 33
+  }
+ ],
+ "meta": {
+  "app": "https://github.com/patch-gg/pixelfx",
+  "version": "1",
+  "image": "pfx_damage_spark.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 304,
+   "h": 204
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "pfx_damage_spark",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ],
+  "pixelfx": {
+   "id": "pfx_damage_spark",
+   "name": "Damage spark",
+   "fps": 30,
+   "loop": false,
+   "frames": 12,
+   "frameSize": [
+    76,
+    68
+   ],
+   "pivot": [
+    38,
+    34
+   ],
+   "columns": 4
+  }
+ }
+}

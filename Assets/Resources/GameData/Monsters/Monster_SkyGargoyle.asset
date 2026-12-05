@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50915796a43a3e9459f1030c791a9c27, type: 3}
+  m_Name: Monster_SkyGargoyle
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
+  monsterId: mon_sky_gargoyle
+  monsterName: Sky Gargoyle
+  sprite: {fileID: -4306913896306734227, guid: e51bf81fd59a97a49913562affeb0248, type: 3}
+  isBoss: 0
+  bodySize: 0
+  preferredTier: 2
+  baseHP: 160
+  basePAtk: 22
+  baseMAtk: 14
+  basePDef: 14
+  baseMDef: 12
+  elementalType: 3
+  weaknessElementalType: 4
+  skills:
+  - {fileID: 11400000, guid: a3fee87d39ed8d04a8b6e8f30b4212b6, type: 2}
+  expReward: 65
+  goldReward: 26

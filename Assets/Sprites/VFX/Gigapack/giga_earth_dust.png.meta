@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 85ac3d937ddc8ef449e7a5e11de92511
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8810058249179810646
+    second: giga_earth_dust_0
+  - first:
+      213: 7326818415161263192
+    second: giga_earth_dust_1
+  - first:
+      213: -2424091045645750373
+    second: giga_earth_dust_2
+  - first:
+      213: -1003810012299013928
+    second: giga_earth_dust_3
+  - first:
+      213: -7064888512313836708
+    second: giga_earth_dust_4
+  - first:
+      213: -1441135581584332842
+    second: giga_earth_dust_5
+  - first:
+      213: -1650155865901332161
+    second: giga_earth_dust_6
+  - first:
+      213: 3950934319665462446
+    second: giga_earth_dust_7
+  - first:
+      213: -3106294018986953279
+    second: giga_earth_dust_8
+  - first:
+      213: 9096469232462486903
+    second: giga_earth_dust_9
+  - first:
+      213: 1919740193820359098
+    second: giga_earth_dust_10
+  - first:
+      213: -2184071769989729739
+    second: giga_earth_dust_11
+  - first:
+      213: -463421310258222279
+    second: giga_earth_dust_12
+  - first:
+      213: 3473544589490638695
+    second: giga_earth_dust_13
+  - first:
+      213: -1711918572882667937
+    second: giga_earth_dust_14
+  - first:
+      213: -3500335775832555012
+    second: giga_earth_dust_15
+  - first:
+      213: 6671947451903842011
+    second: giga_earth_dust_16
+  - first:
+      213: 2365615326423014710
+    second: giga_earth_dust_17
+  - first:
+      213: -8106517916561343537
+    second: giga_earth_dust_18
+  - first:
+      213: 2519631199873612587
+    second: giga_earth_dust_000
+  - first:
+      213: 6701882068048872697
+    second: giga_earth_dust_001
+  - first:
+      213: 2758033137671969815
+    second: giga_earth_dust_002
+  - first:
+      213: -4855798303462672199
+    second: giga_earth_dust_003
+  - first:
+      213: 5381989892140292139
+    second: giga_earth_dust_004
+  - first:
+      213: 4322303403626142312
+    second: giga_earth_dust_005
+  - first:
+      213: -5551463986033320900
+    second: giga_earth_dust_006
+  - first:
+      213: -2877651845584268093
+    second: giga_earth_dust_007
+  - first:
+      213: 1210529544630531738
+    second: giga_earth_dust_008
+  - first:
+      213: -858728701207718905
+    second: giga_earth_dust_009
+  - first:
+      213: 8518617409825843672
+    second: giga_earth_dust_010
+  - first:
+      213: -8391748768011799552
+    second: giga_earth_dust_011
+  - first:
+      213: 8140455446462821703
+    second: giga_earth_dust_012
+  - first:
+      213: 4021752945052412992
+    second: giga_earth_dust_013
+  - first:
+      213: -6393229679343649782
+    second: giga_earth_dust_014
+  - first:
+      213: 3120545550658986992
+    second: giga_earth_dust_015
+  - first:
+      213: -7697955422155172667
+    second: giga_earth_dust_016
+  - first:
+      213: 66743512351901728
+    second: giga_earth_dust_017
+  - first:
+      213: 8989825884289896476
+    second: giga_earth_dust_018
+  - first:
+      213: -9108759559997432553
+    second: giga_earth_dust_019
+  - first:
+      213: 7735281450919836081
+    second: giga_earth_dust_020
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: giga_earth_dust_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b35790a3787f220800000000000000
+      internalID: 2519631199873612587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_001
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f40d989b3ed10d50800000000000000
+      internalID: 6701882068048872697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_002
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c91b9a680864620800000000000000
+      internalID: 2758033137671969815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_003
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8b92d8b2dbc9cb0800000000000000
+      internalID: -4855798303462672199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_004
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28d3c9ba4ba0ba40800000000000000
+      internalID: 5381989892140292139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_005
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a19988b08ebfb30800000000000000
+      internalID: 4322303403626142312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_006
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c1c19eaec35f2b0800000000000000
+      internalID: -5551463986033320900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_007
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4d3b494e68018d0800000000000000
+      internalID: -2877651845584268093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_008
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9671d9053aacc010800000000000000
+      internalID: 1210529544630531738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_009
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704d416cbce2514f0800000000000000
+      internalID: -858728701207718905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_010
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9a0229665383670800000000000000
+      internalID: 8518617409825843672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_011
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004b556f4f48a8b80800000000000000
+      internalID: -8391748768011799552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_012
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7457f4c3915b8f070800000000000000
+      internalID: 8140455446462821703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_013
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cea30def220d730800000000000000
+      internalID: 4021752945052412992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_014
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0cbc3bba7fa647a0800000000000000
+      internalID: -6393229679343649782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_015
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3647c15a76e4b20800000000000000
+      internalID: 3120545550658986992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_016
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c416ad345e5b2590800000000000000
+      internalID: -7697955422155172667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_017
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0280cc0fede1de000800000000000000
+      internalID: 66743512351901728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_018
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1016b9f20742cc70800000000000000
+      internalID: 8989825884289896476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_019
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71dd8e1c07f279180800000000000000
+      internalID: -9108759559997432553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_earth_dust_020
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9bebf0f7d395b60800000000000000
+      internalID: 7735281450919836081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      giga_earth_dust_0: 8810058249179810646
+      giga_earth_dust_000: 2519631199873612587
+      giga_earth_dust_001: 6701882068048872697
+      giga_earth_dust_002: 2758033137671969815
+      giga_earth_dust_003: -4855798303462672199
+      giga_earth_dust_004: 5381989892140292139
+      giga_earth_dust_005: 4322303403626142312
+      giga_earth_dust_006: -5551463986033320900
+      giga_earth_dust_007: -2877651845584268093
+      giga_earth_dust_008: 1210529544630531738
+      giga_earth_dust_009: -858728701207718905
+      giga_earth_dust_010: 8518617409825843672
+      giga_earth_dust_011: -8391748768011799552
+      giga_earth_dust_012: 8140455446462821703
+      giga_earth_dust_013: 4021752945052412992
+      giga_earth_dust_014: -6393229679343649782
+      giga_earth_dust_015: 3120545550658986992
+      giga_earth_dust_016: -7697955422155172667
+      giga_earth_dust_017: 66743512351901728
+      giga_earth_dust_018: 8989825884289896476
+      giga_earth_dust_019: -9108759559997432553
+      giga_earth_dust_020: 7735281450919836081
+      giga_earth_dust_1: 7326818415161263192
+      giga_earth_dust_10: 1919740193820359098
+      giga_earth_dust_11: -2184071769989729739
+      giga_earth_dust_12: -463421310258222279
+      giga_earth_dust_13: 3473544589490638695
+      giga_earth_dust_14: -1711918572882667937
+      giga_earth_dust_15: -3500335775832555012
+      giga_earth_dust_16: 6671947451903842011
+      giga_earth_dust_17: 2365615326423014710
+      giga_earth_dust_18: -8106517916561343537
+      giga_earth_dust_2: -2424091045645750373
+      giga_earth_dust_3: -1003810012299013928
+      giga_earth_dust_4: -7064888512313836708
+      giga_earth_dust_5: -1441135581584332842
+      giga_earth_dust_6: -1650155865901332161
+      giga_earth_dust_7: 3950934319665462446
+      giga_earth_dust_8: -3106294018986953279
+      giga_earth_dust_9: 9096469232462486903
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

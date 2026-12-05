@@ -1,0 +1,2423 @@
+fileFormatVersion: 2
+guid: b9a16beeaed4e59449452787bc69c5e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8379209119014351286
+    second: pfx_water_splash_0
+  - first:
+      213: -3912635990090938910
+    second: pfx_water_splash_1
+  - first:
+      213: 7839791004351086618
+    second: pfx_water_splash_2
+  - first:
+      213: -6843326969114142275
+    second: pfx_water_splash_3
+  - first:
+      213: -7997072111180556553
+    second: pfx_water_splash_4
+  - first:
+      213: 2242557311252298651
+    second: pfx_water_splash_5
+  - first:
+      213: -4147463426137726938
+    second: pfx_water_splash_6
+  - first:
+      213: -990318774922178157
+    second: pfx_water_splash_7
+  - first:
+      213: -2108920702743171757
+    second: pfx_water_splash_8
+  - first:
+      213: -3840860200026168144
+    second: pfx_water_splash_9
+  - first:
+      213: 370924705708584714
+    second: pfx_water_splash_10
+  - first:
+      213: 4168379987215789116
+    second: pfx_water_splash_11
+  - first:
+      213: -6741393321392157988
+    second: pfx_water_splash_12
+  - first:
+      213: 2522320436742548531
+    second: pfx_water_splash_13
+  - first:
+      213: 8063533693497145493
+    second: pfx_water_splash_14
+  - first:
+      213: 2460782903352520900
+    second: pfx_water_splash_15
+  - first:
+      213: 2260704221176605010
+    second: pfx_water_splash_16
+  - first:
+      213: -6076924040489087465
+    second: pfx_water_splash_17
+  - first:
+      213: 5798663024283403997
+    second: pfx_water_splash_18
+  - first:
+      213: -2811022326098918665
+    second: pfx_water_splash_19
+  - first:
+      213: -3178724523956081490
+    second: pfx_water_splash_20
+  - first:
+      213: -9161039264581008967
+    second: pfx_water_splash_21
+  - first:
+      213: -8974145205488466871
+    second: pfx_water_splash_22
+  - first:
+      213: 5280140922948322986
+    second: pfx_water_splash_23
+  - first:
+      213: -2913047887328581135
+    second: pfx_water_splash_24
+  - first:
+      213: 4404033262128293315
+    second: pfx_water_splash_25
+  - first:
+      213: 4612340394392792319
+    second: pfx_water_splash_26
+  - first:
+      213: -7516923960117329579
+    second: pfx_water_splash_27
+  - first:
+      213: 2512493986893770701
+    second: pfx_water_splash_28
+  - first:
+      213: 2840046622709479647
+    second: pfx_water_splash_29
+  - first:
+      213: -1185063984581907899
+    second: pfx_water_splash_30
+  - first:
+      213: -274516088785253383
+    second: pfx_water_splash_31
+  - first:
+      213: -5486883715055541373
+    second: pfx_water_splash_32
+  - first:
+      213: 3538012588343979988
+    second: pfx_water_splash_33
+  - first:
+      213: 5726990324718082957
+    second: pfx_water_splash_34
+  - first:
+      213: -2882603407921053879
+    second: pfx_water_splash_35
+  - first:
+      213: 2845607466146707096
+    second: pfx_water_splash_36
+  - first:
+      213: -9138937134259737539
+    second: pfx_water_splash_37
+  - first:
+      213: -4574317614051682294
+    second: pfx_water_splash_38
+  - first:
+      213: 7504159383348129780
+    second: pfx_water_splash_39
+  - first:
+      213: 2782738045840612844
+    second: pfx_water_splash_40
+  - first:
+      213: 4204496223550326514
+    second: pfx_water_splash_41
+  - first:
+      213: 4696395268178693002
+    second: pfx_water_splash_42
+  - first:
+      213: 2882349118617162083
+    second: pfx_water_splash_43
+  - first:
+      213: 3637646854663998820
+    second: pfx_water_splash_44
+  - first:
+      213: 2405161607688668238
+    second: pfx_water_splash_45
+  - first:
+      213: 6793279203947734081
+    second: pfx_water_splash_46
+  - first:
+      213: 3314929410131534492
+    second: pfx_water_splash_47
+  - first:
+      213: 3104538254023835937
+    second: pfx_water_splash_48
+  - first:
+      213: -6106140293297652440
+    second: pfx_water_splash_49
+  - first:
+      213: 1946881792097363590
+    second: pfx_water_splash_50
+  - first:
+      213: -6336772373005316799
+    second: pfx_water_splash_51
+  - first:
+      213: 3013543477980761836
+    second: pfx_water_splash_52
+  - first:
+      213: -8496235776681779888
+    second: pfx_water_splash_53
+  - first:
+      213: -1614497336345515439
+    second: pfx_water_splash_54
+  - first:
+      213: 8225638675405021572
+    second: pfx_water_splash_55
+  - first:
+      213: 1604547374790099678
+    second: pfx_water_splash_56
+  - first:
+      213: 9077634255517164526
+    second: pfx_water_splash_57
+  - first:
+      213: -3301624143619536737
+    second: pfx_water_splash_58
+  - first:
+      213: -5866518209476366857
+    second: pfx_water_splash_59
+  - first:
+      213: 4017163498704005862
+    second: pfx_water_splash_60
+  - first:
+      213: 7259110828334358388
+    second: pfx_water_splash_61
+  - first:
+      213: -9045996840265077450
+    second: pfx_water_splash_62
+  - first:
+      213: 4848252539845170431
+    second: pfx_water_splash_63
+  - first:
+      213: 8108327015768674529
+    second: pfx_water_splash_64
+  - first:
+      213: -1404493556923158426
+    second: pfx_water_splash_65
+  - first:
+      213: -2991940796772875097
+    second: pfx_water_splash_66
+  - first:
+      213: -5008455058531982207
+    second: pfx_water_splash_67
+  - first:
+      213: -951700968859371093
+    second: pfx_water_splash_68
+  - first:
+      213: -2528889201225781230
+    second: pfx_water_splash_69
+  - first:
+      213: 7557933802646297548
+    second: pfx_water_splash_70
+  - first:
+      213: 5655827361843778786
+    second: pfx_water_splash_71
+  - first:
+      213: -4859509554836339389
+    second: pfx_water_splash_72
+  - first:
+      213: 1187408761336847772
+    second: pfx_water_splash_73
+  - first:
+      213: -777460057915295852
+    second: pfx_water_splash_74
+  - first:
+      213: 2319588677594593037
+    second: pfx_water_splash_75
+  - first:
+      213: -3066166735511550516
+    second: pfx_water_splash_76
+  - first:
+      213: -2466568257833431338
+    second: pfx_water_splash_77
+  - first:
+      213: 900871475104491256
+    second: pfx_water_splash_78
+  - first:
+      213: 2244036086085929633
+    second: pfx_water_splash_79
+  - first:
+      213: 8708756196823427506
+    second: pfx_water_splash_80
+  - first:
+      213: -4157723948265703584
+    second: pfx_water_splash_81
+  - first:
+      213: -5967488871265482447
+    second: pfx_water_splash_000
+  - first:
+      213: 4827893651744125436
+    second: pfx_water_splash_001
+  - first:
+      213: -7093685165944588558
+    second: pfx_water_splash_002
+  - first:
+      213: 7143688256011687331
+    second: pfx_water_splash_003
+  - first:
+      213: -9037426546946251552
+    second: pfx_water_splash_004
+  - first:
+      213: -3710895894820968872
+    second: pfx_water_splash_005
+  - first:
+      213: 8437667752822279991
+    second: pfx_water_splash_006
+  - first:
+      213: 1474880532210118532
+    second: pfx_water_splash_007
+  - first:
+      213: -2040537710274902462
+    second: pfx_water_splash_008
+  - first:
+      213: 4271805698272633481
+    second: pfx_water_splash_009
+  - first:
+      213: 7502424367078535880
+    second: pfx_water_splash_010
+  - first:
+      213: 4563427654810061621
+    second: pfx_water_splash_011
+  - first:
+      213: -5604739855105999583
+    second: pfx_water_splash_012
+  - first:
+      213: 3637455352725147523
+    second: pfx_water_splash_013
+  - first:
+      213: -2838967592292161198
+    second: pfx_water_splash_014
+  - first:
+      213: -7518768392856236197
+    second: pfx_water_splash_015
+  - first:
+      213: -4102552090062275061
+    second: pfx_water_splash_016
+  - first:
+      213: 5590154460244738765
+    second: pfx_water_splash_017
+  - first:
+      213: 3991970609943133753
+    second: pfx_water_splash_018
+  - first:
+      213: 4621132844872785600
+    second: pfx_water_splash_019
+  - first:
+      213: -7316493532623823304
+    second: pfx_water_splash_020
+  - first:
+      213: 7511155117354374379
+    second: pfx_water_splash_021
+  - first:
+      213: 3181947515695530856
+    second: pfx_water_splash_022
+  - first:
+      213: -3514538443004699699
+    second: pfx_water_splash_023
+  - first:
+      213: 3718912059405794138
+    second: pfx_water_splash_024
+  - first:
+      213: 1314706855909765283
+    second: pfx_water_splash_025
+  - first:
+      213: 6439564074566695262
+    second: pfx_water_splash_026
+  - first:
+      213: 844228489373410228
+    second: pfx_water_splash_027
+  - first:
+      213: 6767535670992919481
+    second: pfx_water_splash_028
+  - first:
+      213: 4278670278244536111
+    second: pfx_water_splash_029
+  - first:
+      213: -1564739237887534179
+    second: pfx_water_splash_030
+  - first:
+      213: -6743079270679101962
+    second: pfx_water_splash_031
+  - first:
+      213: -7813217104688873108
+    second: pfx_water_splash_032
+  - first:
+      213: -6107124272860448688
+    second: pfx_water_splash_033
+  - first:
+      213: -7627891016125818398
+    second: pfx_water_splash_034
+  - first:
+      213: 3936506079847537715
+    second: pfx_water_splash_035
+  - first:
+      213: 2837602072293597384
+    second: pfx_water_splash_036
+  - first:
+      213: -7120047001397695539
+    second: pfx_water_splash_037
+  - first:
+      213: -3030506896942851685
+    second: pfx_water_splash_038
+  - first:
+      213: -3864629001236220756
+    second: pfx_water_splash_039
+  - first:
+      213: -1084697746608596177
+    second: pfx_water_splash_040
+  - first:
+      213: 1715745679599522091
+    second: pfx_water_splash_041
+  - first:
+      213: 4320532280752580238
+    second: pfx_water_splash_042
+  - first:
+      213: 4420226012571749405
+    second: pfx_water_splash_043
+  - first:
+      213: 972330673081104396
+    second: pfx_water_splash_044
+  - first:
+      213: -8494964167690957673
+    second: pfx_water_splash_045
+  - first:
+      213: 2590754918936433171
+    second: pfx_water_splash_046
+  - first:
+      213: -3395542070385785219
+    second: pfx_water_splash_047
+  - first:
+      213: -7402995301815288432
+    second: pfx_water_splash_048
+  - first:
+      213: 5935579506878834387
+    second: pfx_water_splash_049
+  - first:
+      213: 2619485924785626552
+    second: pfx_water_splash_050
+  - first:
+      213: 6549924133491867617
+    second: pfx_water_splash_051
+  - first:
+      213: -2617378258258459558
+    second: pfx_water_splash_052
+  - first:
+      213: 35843689302739423
+    second: pfx_water_splash_053
+  - first:
+      213: -1216617825995212479
+    second: pfx_water_splash_054
+  - first:
+      213: 3473003379460474843
+    second: pfx_water_splash_055
+  - first:
+      213: 1813822606252984398
+    second: pfx_water_splash_056
+  - first:
+      213: -2230769616694768374
+    second: pfx_water_splash_057
+  - first:
+      213: -5542496095974219007
+    second: pfx_water_splash_058
+  - first:
+      213: -6295973549285955198
+    second: pfx_water_splash_059
+  - first:
+      213: -6585915985275093348
+    second: pfx_water_splash_060
+  - first:
+      213: 8816683054970648991
+    second: pfx_water_splash_061
+  - first:
+      213: 3957706052238685727
+    second: pfx_water_splash_062
+  - first:
+      213: 6622965576970860220
+    second: pfx_water_splash_063
+  - first:
+      213: 8535799201398760375
+    second: pfx_water_splash_064
+  - first:
+      213: -2012601956668763223
+    second: pfx_water_splash_065
+  - first:
+      213: 4605641793407911715
+    second: pfx_water_splash_066
+  - first:
+      213: -6936241807900719241
+    second: pfx_water_splash_067
+  - first:
+      213: -1777311243854400092
+    second: pfx_water_splash_068
+  - first:
+      213: -1376463493426647003
+    second: pfx_water_splash_069
+  - first:
+      213: 5087704329458570965
+    second: pfx_water_splash_070
+  - first:
+      213: 4770459217656211707
+    second: pfx_water_splash_071
+  - first:
+      213: 4094451559931785706
+    second: pfx_water_splash_072
+  - first:
+      213: 4689315064539585052
+    second: pfx_water_splash_073
+  - first:
+      213: -5049572026172986186
+    second: pfx_water_splash_074
+  - first:
+      213: 7946662486714512440
+    second: pfx_water_splash_075
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pfx_water_splash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139cf1b1d783f2da0800000000000000
+      internalID: -5967488871265482447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_001
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1729d62bf100340800000000000000
+      internalID: 4827893651744125436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_002
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f63a6fecea2e8d90800000000000000
+      internalID: -7093685165944588558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_003
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5d4b5be9a732360800000000000000
+      internalID: 7143688256011687331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_004
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e46599107c949280800000000000000
+      internalID: -9037426546946251552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_005
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856adb648df308cc0800000000000000
+      internalID: -3710895894820968872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_006
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 1000
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f8db3dd1e981570800000000000000
+      internalID: 8437667752822279991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fe580a704d77410800000000000000
+      internalID: 1474880532210118532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_008
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246864483cd8ea3e0800000000000000
+      internalID: -2040537710274902462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_009
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982a70b46a0884b30800000000000000
+      internalID: 4271805698272633481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_010
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c273f95637fd1860800000000000000
+      internalID: 7502424367078535880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_011
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bc523264d845f30800000000000000
+      internalID: 4563427654810061621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_012
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12dbee50cc6f732b0800000000000000
+      internalID: -5604739855105999583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_013
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 900
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f86890f56da7230800000000000000
+      internalID: 3637455352725147523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259649c2406f998d0800000000000000
+      internalID: -2838967592292161198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_015
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f8e5b9bf7f7a790800000000000000
+      internalID: -7518768392856236197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_016
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e3d4f3c9ec017c0800000000000000
+      internalID: -4102552090062275061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_017
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2047a1dd7349d40800000000000000
+      internalID: 5590154460244738765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_018
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93eb57f8e14566730800000000000000
+      internalID: 3991970609943133753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_019
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce588ea6df812040800000000000000
+      internalID: 4621132844872785600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_020
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 800
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e938285e7967a90800000000000000
+      internalID: -7316493532623823304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4d3ce88cbfc3860800000000000000
+      internalID: 7511155117354374379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_022
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86308f6286c882c20800000000000000
+      internalID: 3181947515695530856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_023
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb104b28e9d93fc0800000000000000
+      internalID: -3514538443004699699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_024
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b7ccb70da3c9330800000000000000
+      internalID: 3718912059405794138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_025
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0b54a7be6ce3210800000000000000
+      internalID: 1314706855909765283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_026
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e593ae4586ded5950800000000000000
+      internalID: 6439564074566695262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_027
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 700
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3ed52965d47bb00800000000000000
+      internalID: 844228489373410228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb515a36dd1bed50800000000000000
+      internalID: 6767535670992919481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_029
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f89cdd2f3e06b30800000000000000
+      internalID: 4278670278244536111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_030
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b199714fde84ae0800000000000000
+      internalID: -1564739237887534179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_031
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd3fd23125cb62a0800000000000000
+      internalID: -6743079270679101962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_032
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6183028070e19390800000000000000
+      internalID: -7813217104688873108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_033
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058bcfca4d22f3ba0800000000000000
+      internalID: -6107124272860448688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_034
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 600
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e95d6ef889442690800000000000000
+      internalID: -7627891016125818398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c5a715c6741a630800000000000000
+      internalID: 3936506079847537715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_036
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0e8fcec00316720800000000000000
+      internalID: 2837602072293597384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_037
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbea91d9f2803d90800000000000000
+      internalID: -7120047001397695539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_038
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b999956980a71f5d0800000000000000
+      internalID: -3030506896942851685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_039
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca474a826641e5ac0800000000000000
+      internalID: -3864629001236220756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_040
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b5abc752162f0f0800000000000000
+      internalID: -1084697746608596177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_041
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 500
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21d07dea9d8fc710800000000000000
+      internalID: 1715745679599522091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86addad73d95fb30800000000000000
+      internalID: 4320532280752580238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_043
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1cc74a932cc75d30800000000000000
+      internalID: 4420226012571749405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_044
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08373578996e7d00800000000000000
+      internalID: 972330673081104396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_045
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ccb150913db1a80800000000000000
+      internalID: -8494964167690957673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_046
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3125d435fd534f320800000000000000
+      internalID: 2590754918936433171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_047
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76c2c23a7c90e0d0800000000000000
+      internalID: -3395542070385785219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_048
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 400
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09df969eef6434990800000000000000
+      internalID: -7402995301815288432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6e99b0d1a6f5250800000000000000
+      internalID: 5935579506878834387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_050
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd9bf8e1984a5420800000000000000
+      internalID: 2619485924785626552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_051
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef7a82eb4106ea50800000000000000
+      internalID: 6549924133491867617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_052
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a548ca177543dabd0800000000000000
+      internalID: -2617378258258459558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_053
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9445045a75f7000800000000000000
+      internalID: 35843689302739423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_054
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149b52e7884bd1fe0800000000000000
+      internalID: -1216617825995212479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_055
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 300
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd709704c26923030800000000000000
+      internalID: 3473003379460474843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e484843ec0efb2910800000000000000
+      internalID: 1813822606252984398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_057
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d8c2d4ad6ba01e0800000000000000
+      internalID: -2230769616694768374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_058
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103a7768a291513b0800000000000000
+      internalID: -5542496095974219007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_059
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2892e871a6530a8a0800000000000000
+      internalID: -6295973549285955198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_060
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e7c191e402a94a0800000000000000
+      internalID: -6585915985275093348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_061
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f993bb496862b5a70800000000000000
+      internalID: 8816683054970648991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_062
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 200
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16b9198fa89ce630800000000000000
+      internalID: 3957706052238685727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6fcfe2a1089eb50800000000000000
+      internalID: 6622965576970860220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_064
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3af692620457670800000000000000
+      internalID: 8535799201398760375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_065
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a390820f2dc114e0800000000000000
+      internalID: -2012601956668763223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_066
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32785c23fc68aef30800000000000000
+      internalID: 4605641793407911715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_067
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7774dd353d48dbf90800000000000000
+      internalID: -6936241807900719241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_068
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a530ce17d8b557e0800000000000000
+      internalID: -1777311243854400092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_069
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 100
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520f20cdeb1d5ece0800000000000000
+      internalID: -1376463493426647003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6589fb1282b9640800000000000000
+      internalID: 5087704329458570965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_071
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8e2eb2263143240800000000000000
+      internalID: 4770459217656211707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_072
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae137cb100a62d830800000000000000
+      internalID: 4094451559931785706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_073
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a15c5c43bc31140800000000000000
+      internalID: 4689315064539585052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_074
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bca538fef05ce9b0800000000000000
+      internalID: -5049572026172986186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_water_splash_075
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 176
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8347a8ead67384e60800000000000000
+      internalID: 7946662486714512440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pfx_water_splash_0: -8379209119014351286
+      pfx_water_splash_000: -5967488871265482447
+      pfx_water_splash_001: 4827893651744125436
+      pfx_water_splash_002: -7093685165944588558
+      pfx_water_splash_003: 7143688256011687331
+      pfx_water_splash_004: -9037426546946251552
+      pfx_water_splash_005: -3710895894820968872
+      pfx_water_splash_006: 8437667752822279991
+      pfx_water_splash_007: 1474880532210118532
+      pfx_water_splash_008: -2040537710274902462
+      pfx_water_splash_009: 4271805698272633481
+      pfx_water_splash_010: 7502424367078535880
+      pfx_water_splash_011: 4563427654810061621
+      pfx_water_splash_012: -5604739855105999583
+      pfx_water_splash_013: 3637455352725147523
+      pfx_water_splash_014: -2838967592292161198
+      pfx_water_splash_015: -7518768392856236197
+      pfx_water_splash_016: -4102552090062275061
+      pfx_water_splash_017: 5590154460244738765
+      pfx_water_splash_018: 3991970609943133753
+      pfx_water_splash_019: 4621132844872785600
+      pfx_water_splash_020: -7316493532623823304
+      pfx_water_splash_021: 7511155117354374379
+      pfx_water_splash_022: 3181947515695530856
+      pfx_water_splash_023: -3514538443004699699
+      pfx_water_splash_024: 3718912059405794138
+      pfx_water_splash_025: 1314706855909765283
+      pfx_water_splash_026: 6439564074566695262
+      pfx_water_splash_027: 844228489373410228
+      pfx_water_splash_028: 6767535670992919481
+      pfx_water_splash_029: 4278670278244536111
+      pfx_water_splash_030: -1564739237887534179
+      pfx_water_splash_031: -6743079270679101962
+      pfx_water_splash_032: -7813217104688873108
+      pfx_water_splash_033: -6107124272860448688
+      pfx_water_splash_034: -7627891016125818398
+      pfx_water_splash_035: 3936506079847537715
+      pfx_water_splash_036: 2837602072293597384
+      pfx_water_splash_037: -7120047001397695539
+      pfx_water_splash_038: -3030506896942851685
+      pfx_water_splash_039: -3864629001236220756
+      pfx_water_splash_040: -1084697746608596177
+      pfx_water_splash_041: 1715745679599522091
+      pfx_water_splash_042: 4320532280752580238
+      pfx_water_splash_043: 4420226012571749405
+      pfx_water_splash_044: 972330673081104396
+      pfx_water_splash_045: -8494964167690957673
+      pfx_water_splash_046: 2590754918936433171
+      pfx_water_splash_047: -3395542070385785219
+      pfx_water_splash_048: -7402995301815288432
+      pfx_water_splash_049: 5935579506878834387
+      pfx_water_splash_050: 2619485924785626552
+      pfx_water_splash_051: 6549924133491867617
+      pfx_water_splash_052: -2617378258258459558
+      pfx_water_splash_053: 35843689302739423
+      pfx_water_splash_054: -1216617825995212479
+      pfx_water_splash_055: 3473003379460474843
+      pfx_water_splash_056: 1813822606252984398
+      pfx_water_splash_057: -2230769616694768374
+      pfx_water_splash_058: -5542496095974219007
+      pfx_water_splash_059: -6295973549285955198
+      pfx_water_splash_060: -6585915985275093348
+      pfx_water_splash_061: 8816683054970648991
+      pfx_water_splash_062: 3957706052238685727
+      pfx_water_splash_063: 6622965576970860220
+      pfx_water_splash_064: 8535799201398760375
+      pfx_water_splash_065: -2012601956668763223
+      pfx_water_splash_066: 4605641793407911715
+      pfx_water_splash_067: -6936241807900719241
+      pfx_water_splash_068: -1777311243854400092
+      pfx_water_splash_069: -1376463493426647003
+      pfx_water_splash_070: 5087704329458570965
+      pfx_water_splash_071: 4770459217656211707
+      pfx_water_splash_072: 4094451559931785706
+      pfx_water_splash_073: 4689315064539585052
+      pfx_water_splash_074: -5049572026172986186
+      pfx_water_splash_075: 7946662486714512440
+      pfx_water_splash_1: -3912635990090938910
+      pfx_water_splash_10: 370924705708584714
+      pfx_water_splash_11: 4168379987215789116
+      pfx_water_splash_12: -6741393321392157988
+      pfx_water_splash_13: 2522320436742548531
+      pfx_water_splash_14: 8063533693497145493
+      pfx_water_splash_15: 2460782903352520900
+      pfx_water_splash_16: 2260704221176605010
+      pfx_water_splash_17: -6076924040489087465
+      pfx_water_splash_18: 5798663024283403997
+      pfx_water_splash_19: -2811022326098918665
+      pfx_water_splash_2: 7839791004351086618
+      pfx_water_splash_20: -3178724523956081490
+      pfx_water_splash_21: -9161039264581008967
+      pfx_water_splash_22: -8974145205488466871
+      pfx_water_splash_23: 5280140922948322986
+      pfx_water_splash_24: -2913047887328581135
+      pfx_water_splash_25: 4404033262128293315
+      pfx_water_splash_26: 4612340394392792319
+      pfx_water_splash_27: -7516923960117329579
+      pfx_water_splash_28: 2512493986893770701
+      pfx_water_splash_29: 2840046622709479647
+      pfx_water_splash_3: -6843326969114142275
+      pfx_water_splash_30: -1185063984581907899
+      pfx_water_splash_31: -274516088785253383
+      pfx_water_splash_32: -5486883715055541373
+      pfx_water_splash_33: 3538012588343979988
+      pfx_water_splash_34: 5726990324718082957
+      pfx_water_splash_35: -2882603407921053879
+      pfx_water_splash_36: 2845607466146707096
+      pfx_water_splash_37: -9138937134259737539
+      pfx_water_splash_38: -4574317614051682294
+      pfx_water_splash_39: 7504159383348129780
+      pfx_water_splash_4: -7997072111180556553
+      pfx_water_splash_40: 2782738045840612844
+      pfx_water_splash_41: 4204496223550326514
+      pfx_water_splash_42: 4696395268178693002
+      pfx_water_splash_43: 2882349118617162083
+      pfx_water_splash_44: 3637646854663998820
+      pfx_water_splash_45: 2405161607688668238
+      pfx_water_splash_46: 6793279203947734081
+      pfx_water_splash_47: 3314929410131534492
+      pfx_water_splash_48: 3104538254023835937
+      pfx_water_splash_49: -6106140293297652440
+      pfx_water_splash_5: 2242557311252298651
+      pfx_water_splash_50: 1946881792097363590
+      pfx_water_splash_51: -6336772373005316799
+      pfx_water_splash_52: 3013543477980761836
+      pfx_water_splash_53: -8496235776681779888
+      pfx_water_splash_54: -1614497336345515439
+      pfx_water_splash_55: 8225638675405021572
+      pfx_water_splash_56: 1604547374790099678
+      pfx_water_splash_57: 9077634255517164526
+      pfx_water_splash_58: -3301624143619536737
+      pfx_water_splash_59: -5866518209476366857
+      pfx_water_splash_6: -4147463426137726938
+      pfx_water_splash_60: 4017163498704005862
+      pfx_water_splash_61: 7259110828334358388
+      pfx_water_splash_62: -9045996840265077450
+      pfx_water_splash_63: 4848252539845170431
+      pfx_water_splash_64: 8108327015768674529
+      pfx_water_splash_65: -1404493556923158426
+      pfx_water_splash_66: -2991940796772875097
+      pfx_water_splash_67: -5008455058531982207
+      pfx_water_splash_68: -951700968859371093
+      pfx_water_splash_69: -2528889201225781230
+      pfx_water_splash_7: -990318774922178157
+      pfx_water_splash_70: 7557933802646297548
+      pfx_water_splash_71: 5655827361843778786
+      pfx_water_splash_72: -4859509554836339389
+      pfx_water_splash_73: 1187408761336847772
+      pfx_water_splash_74: -777460057915295852
+      pfx_water_splash_75: 2319588677594593037
+      pfx_water_splash_76: -3066166735511550516
+      pfx_water_splash_77: -2466568257833431338
+      pfx_water_splash_78: 900871475104491256
+      pfx_water_splash_79: 2244036086085929633
+      pfx_water_splash_8: -2108920702743171757
+      pfx_water_splash_80: 8708756196823427506
+      pfx_water_splash_81: -4157723948265703584
+      pfx_water_splash_9: -3840860200026168144
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

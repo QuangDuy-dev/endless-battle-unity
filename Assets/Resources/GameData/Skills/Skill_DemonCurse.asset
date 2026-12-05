@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_DemonCurse
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: skill_demon_curse
+  skillName: Warlock Bolt
+  description: Lightning curse from high altitude.
+  icon: {fileID: 21300000, guid: 89f4930b535fb09479ae9dd51914fc5d, type: 3}
+  category: 1
+  weight: 1
+  castDuration: 0.75
+  cooldownDuration: 2.8
+  hitCount: 1
+  delayBetweenHits: 0.1
+  targetFilter: {fileID: 11400000, guid: 97a926cc6d4bbbd47880d7d10cb180b7, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 10c7c871678bbdd4cb714fcb9737fa94, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: 0eac56c99f0c5cd40a07350f90804ccc, type: 2}
+  - {fileID: 11400000, guid: 59c72af144e315f498080a126829aec0, type: 2}
+  visualAudio: {fileID: 11400000, guid: 43b7e96f516550646a6a8d3129f4e32d, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

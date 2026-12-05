@@ -1,0 +1,625 @@
+fileFormatVersion: 2
+guid: 1d9d2eac33be99e4eb0af238d96dd3df
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2668465466561800727
+    second: giga_explosion_fire_0
+  - first:
+      213: -7308834536639199980
+    second: giga_explosion_fire_1
+  - first:
+      213: -3111338497973847548
+    second: giga_explosion_fire_2
+  - first:
+      213: -4255289148987878851
+    second: giga_explosion_fire_3
+  - first:
+      213: 7322688916071535672
+    second: giga_explosion_fire_4
+  - first:
+      213: 5871072068653843888
+    second: giga_explosion_fire_5
+  - first:
+      213: -167453588074268836
+    second: giga_explosion_fire_6
+  - first:
+      213: -1020352690960726312
+    second: giga_explosion_fire_7
+  - first:
+      213: -5280453876851497993
+    second: giga_explosion_fire_8
+  - first:
+      213: -5753737908192805147
+    second: giga_explosion_fire_9
+  - first:
+      213: 7839799717654235987
+    second: giga_explosion_fire_10
+  - first:
+      213: 1717753020641441223
+    second: giga_explosion_fire_11
+  - first:
+      213: -5470925700341328713
+    second: giga_explosion_fire_12
+  - first:
+      213: -3770568485206937134
+    second: giga_explosion_fire_13
+  - first:
+      213: 3402390763817575667
+    second: giga_explosion_fire_14
+  - first:
+      213: 4744885344929544870
+    second: giga_explosion_fire_15
+  - first:
+      213: -2949067387327917054
+    second: giga_explosion_fire_16
+  - first:
+      213: 1696192909131853779
+    second: giga_explosion_fire_17
+  - first:
+      213: 8842980590266004495
+    second: giga_explosion_fire_18
+  - first:
+      213: -8632032931955716881
+    second: giga_explosion_fire_19
+  - first:
+      213: 7985856129507051978
+    second: giga_explosion_fire_20
+  - first:
+      213: -1635599615637990217
+    second: giga_explosion_fire_21
+  - first:
+      213: 1279903594070346444
+    second: giga_explosion_fire_22
+  - first:
+      213: 4511150331020542945
+    second: giga_explosion_fire_23
+  - first:
+      213: -5985068718925543439
+    second: giga_explosion_fire_24
+  - first:
+      213: 3009991188444588350
+    second: giga_explosion_fire_25
+  - first:
+      213: -8704059390649243469
+    second: giga_explosion_fire_26
+  - first:
+      213: -4956063151393367985
+    second: giga_explosion_fire_27
+  - first:
+      213: 4823478287578829984
+    second: giga_explosion_fire_28
+  - first:
+      213: 8510775361978467900
+    second: giga_explosion_fire_29
+  - first:
+      213: -7660155273549640983
+    second: giga_explosion_fire_30
+  - first:
+      213: 6103676324237914635
+    second: giga_explosion_fire_31
+  - first:
+      213: -2644967047685927164
+    second: giga_explosion_fire_32
+  - first:
+      213: 3111911430265683855
+    second: giga_explosion_fire_33
+  - first:
+      213: -4097013683134213986
+    second: giga_explosion_fire_34
+  - first:
+      213: 8608326398962987179
+    second: giga_explosion_fire_35
+  - first:
+      213: 8447005209875949372
+    second: giga_explosion_fire_36
+  - first:
+      213: 4378455841719406215
+    second: giga_explosion_fire_37
+  - first:
+      213: 3650310129697249992
+    second: giga_explosion_fire_38
+  - first:
+      213: 6410080108096760434
+    second: giga_explosion_fire_39
+  - first:
+      213: 278792397723042391
+    second: giga_explosion_fire_40
+  - first:
+      213: 4353619622217584710
+    second: giga_explosion_fire_41
+  - first:
+      213: -5635268507532168799
+    second: giga_explosion_fire_000
+  - first:
+      213: 5306870274497870431
+    second: giga_explosion_fire_001
+  - first:
+      213: 6725239989430184572
+    second: giga_explosion_fire_002
+  - first:
+      213: -4325994392377453860
+    second: giga_explosion_fire_003
+  - first:
+      213: -1272682206418549123
+    second: giga_explosion_fire_004
+  - first:
+      213: -6095259191695606353
+    second: giga_explosion_fire_005
+  - first:
+      213: 6380669540751267124
+    second: giga_explosion_fire_006
+  - first:
+      213: 1017299774739741913
+    second: giga_explosion_fire_007
+  - first:
+      213: -8247780156428782440
+    second: giga_explosion_fire_008
+  - first:
+      213: 5630004256633421883
+    second: giga_explosion_fire_009
+  - first:
+      213: 937503406280080745
+    second: giga_explosion_fire_010
+  - first:
+      213: -7872016980287907399
+    second: giga_explosion_fire_011
+  - first:
+      213: -2054410855749830860
+    second: giga_explosion_fire_012
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: giga_explosion_fire_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1799a36218bc1b0800000000000000
+      internalID: -5635268507532168799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_explosion_fire_001
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a768cc56ac5a940800000000000000
+      internalID: 5306870274497870431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_explosion_fire_002
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7aec37732ad45d50800000000000000
+      internalID: 6725239989430184572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_explosion_fire_003
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2920e250bf6f3c0800000000000000
+      internalID: -4325994392377453860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_explosion_fire_004
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d764676b646865ee0800000000000000
+      internalID: -1272682206418549123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_explosion_fire_005
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad7c092f0a496ba0800000000000000
+      internalID: -6095259191695606353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_explosion_fire_006
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43552ad1421bc8850800000000000000
+      internalID: 6380669540751267124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_explosion_fire_007
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc727751cc2e1e00800000000000000
+      internalID: 1017299774739741913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_explosion_fire_008
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894fb8675aff98d80800000000000000
+      internalID: -8247780156428782440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_explosion_fire_009
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b308298da0bc12e40800000000000000
+      internalID: 5630004256633421883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_explosion_fire_010
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96dfa03816ea20d00800000000000000
+      internalID: 937503406280080745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_explosion_fire_011
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b99810a34af0c290800000000000000
+      internalID: -7872016980287907399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_explosion_fire_012
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437335026344d73e0800000000000000
+      internalID: -2054410855749830860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      giga_explosion_fire_0: -2668465466561800727
+      giga_explosion_fire_000: -5635268507532168799
+      giga_explosion_fire_001: 5306870274497870431
+      giga_explosion_fire_002: 6725239989430184572
+      giga_explosion_fire_003: -4325994392377453860
+      giga_explosion_fire_004: -1272682206418549123
+      giga_explosion_fire_005: -6095259191695606353
+      giga_explosion_fire_006: 6380669540751267124
+      giga_explosion_fire_007: 1017299774739741913
+      giga_explosion_fire_008: -8247780156428782440
+      giga_explosion_fire_009: 5630004256633421883
+      giga_explosion_fire_010: 937503406280080745
+      giga_explosion_fire_011: -7872016980287907399
+      giga_explosion_fire_012: -2054410855749830860
+      giga_explosion_fire_1: -7308834536639199980
+      giga_explosion_fire_10: 7839799717654235987
+      giga_explosion_fire_11: 1717753020641441223
+      giga_explosion_fire_12: -5470925700341328713
+      giga_explosion_fire_13: -3770568485206937134
+      giga_explosion_fire_14: 3402390763817575667
+      giga_explosion_fire_15: 4744885344929544870
+      giga_explosion_fire_16: -2949067387327917054
+      giga_explosion_fire_17: 1696192909131853779
+      giga_explosion_fire_18: 8842980590266004495
+      giga_explosion_fire_19: -8632032931955716881
+      giga_explosion_fire_2: -3111338497973847548
+      giga_explosion_fire_20: 7985856129507051978
+      giga_explosion_fire_21: -1635599615637990217
+      giga_explosion_fire_22: 1279903594070346444
+      giga_explosion_fire_23: 4511150331020542945
+      giga_explosion_fire_24: -5985068718925543439
+      giga_explosion_fire_25: 3009991188444588350
+      giga_explosion_fire_26: -8704059390649243469
+      giga_explosion_fire_27: -4956063151393367985
+      giga_explosion_fire_28: 4823478287578829984
+      giga_explosion_fire_29: 8510775361978467900
+      giga_explosion_fire_3: -4255289148987878851
+      giga_explosion_fire_30: -7660155273549640983
+      giga_explosion_fire_31: 6103676324237914635
+      giga_explosion_fire_32: -2644967047685927164
+      giga_explosion_fire_33: 3111911430265683855
+      giga_explosion_fire_34: -4097013683134213986
+      giga_explosion_fire_35: 8608326398962987179
+      giga_explosion_fire_36: 8447005209875949372
+      giga_explosion_fire_37: 4378455841719406215
+      giga_explosion_fire_38: 3650310129697249992
+      giga_explosion_fire_39: 6410080108096760434
+      giga_explosion_fire_4: 7322688916071535672
+      giga_explosion_fire_40: 278792397723042391
+      giga_explosion_fire_41: 4353619622217584710
+      giga_explosion_fire_5: 5871072068653843888
+      giga_explosion_fire_6: -167453588074268836
+      giga_explosion_fire_7: -1020352690960726312
+      giga_explosion_fire_8: -5280453876851497993
+      giga_explosion_fire_9: -5753737908192805147
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

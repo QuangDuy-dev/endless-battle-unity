@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="32" result="Passed" total="32" passed="32" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.1727449">
+  <test-suite type="TestSuite" id="1000" name="project 2d slide" fullname="project 2d slide" runstate="Runnable" testcasecount="32" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.172745" total="32" passed="32" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1046" name="EndlessBattle.Tests.dll" fullname="D:/UNITY/project 2d slide/Library/ScriptAssemblies/EndlessBattle.Tests.dll" runstate="Runnable" testcasecount="32" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.164755" total="32" passed="32" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="27772" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1047" name="EndlessBattle" fullname="EndlessBattle" runstate="Runnable" testcasecount="32" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.163782" total="32" passed="32" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1048" name="Tests" fullname="EndlessBattle.Tests" runstate="Runnable" testcasecount="32" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.163391" total="32" passed="32" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1049" name="EditMode" fullname="EndlessBattle.Tests.EditMode" runstate="Runnable" testcasecount="32" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.162908" total="32" passed="32" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="AtomicSaveRecoveryTests" fullname="EndlessBattle.Tests.EditMode.AtomicSaveRecoveryTests" classname="EndlessBattle.Tests.EditMode.AtomicSaveRecoveryTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.076096" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1002" name="AtomicSave_WritesFileAndCleansUpTemp" fullname="EndlessBattle.Tests.EditMode.AtomicSaveRecoveryTests.AtomicSave_WritesFileAndCleansUpTemp" methodname="AtomicSave_WritesFileAndCleansUpTemp" classname="EndlessBattle.Tests.EditMode.AtomicSaveRecoveryTests" runstate="Runnable" seed="255590372" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.035970" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1003" name="CorruptedSave_RecoversAutomaticallyFromBackup" fullname="EndlessBattle.Tests.EditMode.AtomicSaveRecoveryTests.CorruptedSave_RecoversAutomaticallyFromBackup" methodname="CorruptedSave_RecoversAutomaticallyFromBackup" classname="EndlessBattle.Tests.EditMode.AtomicSaveRecoveryTests" runstate="Runnable" seed="641901884" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.024619" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[LocalJsonSaveService] Error reading main save file: JSON parse error: Missing a name for object member.
+[LocalJsonSaveService] Error reading main save file: JSON parse error: Missing a name for object member.
+[LocalJsonSaveService] Successfully recovered save slot 0 from backup file.
+[LocalJsonSaveService] Successfully recovered save slot 0 from backup file.
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1004" name="DamageFormulaTests" fullname="EndlessBattle.Tests.EditMode.DamageFormulaTests" classname="EndlessBattle.Tests.EditMode.DamageFormulaTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.009068" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1005" name="AsymptoticDefense_ReducesDamageCorrectly" fullname="EndlessBattle.Tests.EditMode.DamageFormulaTests.AsymptoticDefense_ReducesDamageCorrectly" methodname="AsymptoticDefense_ReducesDamageCorrectly" classname="EndlessBattle.Tests.EditMode.DamageFormulaTests" runstate="Runnable" seed="970620697" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.003572" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="DamageAmpAndReduction_CalculatesFinalDamageCorrectly" fullname="EndlessBattle.Tests.EditMode.DamageFormulaTests.DamageAmpAndReduction_CalculatesFinalDamageCorrectly" methodname="DamageAmpAndReduction_CalculatesFinalDamageCorrectly" classname="EndlessBattle.Tests.EditMode.DamageFormulaTests" runstate="Runnable" seed="358834468" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.000497" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1006" name="ElementalBonus_GrantsThirtyPercentUnresisted" fullname="EndlessBattle.Tests.EditMode.DamageFormulaTests.ElementalBonus_GrantsThirtyPercentUnresisted" methodname="ElementalBonus_GrantsThirtyPercentUnresisted" classname="EndlessBattle.Tests.EditMode.DamageFormulaTests" runstate="Runnable" seed="783613501" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.000618" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1008" name="MultiHitSettlement_AccumulatesAndTriggersTrueDamageCharge" fullname="EndlessBattle.Tests.EditMode.DamageFormulaTests.MultiHitSettlement_AccumulatesAndTriggersTrueDamageCharge" methodname="MultiHitSettlement_AccumulatesAndTriggersTrueDamageCharge" classname="EndlessBattle.Tests.EditMode.DamageFormulaTests" runstate="Runnable" seed="31195526" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.002574" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1009" name="EventBusAndSaveCoordinatorTests" fullname="EndlessBattle.Tests.EditMode.EventBusAndSaveCoordinatorTests" classname="EndlessBattle.Tests.EditMode.EventBusAndSaveCoordinatorTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.027064" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1012" name="AutoSave_TriggersOnWaveCompletion" fullname="EndlessBattle.Tests.EditMode.EventBusAndSaveCoordinatorTests.AutoSave_TriggersOnWaveCompletion" methodname="AutoSave_TriggersOnWaveCompletion" classname="EndlessBattle.Tests.EditMode.EventBusAndSaveCoordinatorTests" runstate="Runnable" seed="265091531" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.008274" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1010" name="EventBus_DispatchesOnce_AndDoesNotGhostSpawnOnDeath" fullname="EndlessBattle.Tests.EditMode.EventBusAndSaveCoordinatorTests.EventBus_DispatchesOnce_AndDoesNotGhostSpawnOnDeath" methodname="EventBus_DispatchesOnce_AndDoesNotGhostSpawnOnDeath" classname="EndlessBattle.Tests.EditMode.EventBusAndSaveCoordinatorTests" runstate="Runnable" seed="64425018" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.003498" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1011" name="GameSaveCoordinator_SavesAndRestoresAllSubsystems" fullname="EndlessBattle.Tests.EditMode.EventBusAndSaveCoordinatorTests.GameSaveCoordinator_SavesAndRestoresAllSubsystems" methodname="GameSaveCoordinator_SavesAndRestoresAllSubsystems" classname="EndlessBattle.Tests.EditMode.EventBusAndSaveCoordinatorTests" runstate="Runnable" seed="1675077703" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.013894" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1013" name="HeightTargetingTests" fullname="EndlessBattle.Tests.EditMode.HeightTargetingTests" classname="EndlessBattle.Tests.EditMode.HeightTargetingTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.003500" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1014" name="GroundMelee_CannotHitSuperHighTier" fullname="EndlessBattle.Tests.EditMode.HeightTargetingTests.GroundMelee_CannotHitSuperHighTier" methodname="GroundMelee_CannotHitSuperHighTier" classname="EndlessBattle.Tests.EditMode.HeightTargetingTests" runstate="Runnable" seed="896619806" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.001471" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1015" name="RangedAndSpecial_CanHitSuperHighTier" fullname="EndlessBattle.Tests.EditMode.HeightTargetingTests.RangedAndSpecial_CanHitSuperHighTier" methodname="RangedAndSpecial_CanHitSuperHighTier" classname="EndlessBattle.Tests.EditMode.HeightTargetingTests" runstate="Runnable" seed="1905818407" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.000756" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1016" name="LifestealAndElementalDefenseTests" fullname="EndlessBattle.Tests.EditMode.LifestealAndElementalDefenseTests" classname="EndlessBattle.Tests.EditMode.LifestealAndElementalDefenseTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.006014" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1018" name="DefensiveEquipment_GrantsElementalResistance" fullname="EndlessBattle.Tests.EditMode.LifestealAndElementalDefenseTests.DefensiveEquipment_GrantsElementalResistance" methodname="DefensiveEquipment_GrantsElementalResistance" classname="EndlessBattle.Tests.EditMode.LifestealAndElementalDefenseTests" runstate="Runnable" seed="1214295043" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.002712" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1019" name="DirectImpact_HonorsHeightConstraint_AgainstSuperHighTier" fullname="EndlessBattle.Tests.EditMode.LifestealAndElementalDefenseTests.DirectImpact_HonorsHeightConstraint_AgainstSuperHighTier" methodname="DirectImpact_HonorsHeightConstraint_AgainstSuperHighTier" classname="EndlessBattle.Tests.EditMode.LifestealAndElementalDefenseTests" runstate="Runnable" seed="2091979876" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.001271" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1017" name="Lifesteal_HealsCaster_ProportionateToFinalDamageDealt" fullname="EndlessBattle.Tests.EditMode.LifestealAndElementalDefenseTests.Lifesteal_HealsCaster_ProportionateToFinalDamageDealt" methodname="Lifesteal_HealsCaster_ProportionateToFinalDamageDealt" classname="EndlessBattle.Tests.EditMode.LifestealAndElementalDefenseTests" runstate="Runnable" seed="480985442" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.000871" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1020" name="QueueTimingTests" fullname="EndlessBattle.Tests.EditMode.QueueTimingTests" classname="EndlessBattle.Tests.EditMode.QueueTimingTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.004883" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1022" name="GlobalCDR_ReducesCooldownDuration" fullname="EndlessBattle.Tests.EditMode.QueueTimingTests.GlobalCDR_ReducesCooldownDuration" methodname="GlobalCDR_ReducesCooldownDuration" classname="EndlessBattle.Tests.EditMode.QueueTimingTests" runstate="Runnable" seed="1366920420" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.002249" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1021" name="QueueTiming_TCastChannelsBeforeTCdCountsDown" fullname="EndlessBattle.Tests.EditMode.QueueTimingTests.QueueTiming_TCastChannelsBeforeTCdCountsDown" methodname="QueueTiming_TCastChannelsBeforeTCdCountsDown" classname="EndlessBattle.Tests.EditMode.QueueTimingTests" runstate="Runnable" seed="197561599" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.001636" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1023" name="RoundManagerAndRewardsTests" fullname="EndlessBattle.Tests.EditMode.RoundManagerAndRewardsTests" classname="EndlessBattle.Tests.EditMode.RoundManagerAndRewardsTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.012835" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1024" name="EnemyDefeat_AwardsExpAndGold_AndAdvancesWave" fullname="EndlessBattle.Tests.EditMode.RoundManagerAndRewardsTests.EnemyDefeat_AwardsExpAndGold_AndAdvancesWave" methodname="EnemyDefeat_AwardsExpAndGold_AndAdvancesWave" classname="EndlessBattle.Tests.EditMode.RoundManagerAndRewardsTests" runstate="Runnable" seed="20376811" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.009121" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1025" name="Lv90BossDefeat_AwardsWishStar" fullname="EndlessBattle.Tests.EditMode.RoundManagerAndRewardsTests.Lv90BossDefeat_AwardsWishStar" methodname="Lv90BossDefeat_AwardsWishStar" classname="EndlessBattle.Tests.EditMode.RoundManagerAndRewardsTests" runstate="Runnable" seed="1731503370" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.001176" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1026" name="WaveDoesNotComplete_WhileReinforcementsArePending" fullname="EndlessBattle.Tests.EditMode.RoundManagerAndRewardsTests.WaveDoesNotComplete_WhileReinforcementsArePending" methodname="WaveDoesNotComplete_WhileReinforcementsArePending" classname="EndlessBattle.Tests.EditMode.RoundManagerAndRewardsTests" runstate="Runnable" seed="1436483048" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.001322" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1027" name="StatAggregationAndNoLeakTests" fullname="EndlessBattle.Tests.EditMode.StatAggregationAndNoLeakTests" classname="EndlessBattle.Tests.EditMode.StatAggregationAndNoLeakTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.004044" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1029" name="LevelUp_PreservesEquippedStatsAndTalents" fullname="EndlessBattle.Tests.EditMode.StatAggregationAndNoLeakTests.LevelUp_PreservesEquippedStatsAndTalents" methodname="LevelUp_PreservesEquippedStatsAndTalents" classname="EndlessBattle.Tests.EditMode.StatAggregationAndNoLeakTests" runstate="Runnable" seed="153492363" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.001705" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1028" name="RepeatedEquipUnequip_DoesNotLeakStats" fullname="EndlessBattle.Tests.EditMode.StatAggregationAndNoLeakTests.RepeatedEquipUnequip_DoesNotLeakStats" methodname="RepeatedEquipUnequip_DoesNotLeakStats" classname="EndlessBattle.Tests.EditMode.StatAggregationAndNoLeakTests" runstate="Runnable" seed="667966747" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.001320" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1030" name="StatusEffectFreezeDotAndMeteorTests" fullname="EndlessBattle.Tests.EditMode.StatusEffectFreezeDotAndMeteorTests" classname="EndlessBattle.Tests.EditMode.StatusEffectFreezeDotAndMeteorTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.004176" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1032" name="DotState_TicksDamageOverTime" fullname="EndlessBattle.Tests.EditMode.StatusEffectFreezeDotAndMeteorTests.DotState_TicksDamageOverTime" methodname="DotState_TicksDamageOverTime" classname="EndlessBattle.Tests.EditMode.StatusEffectFreezeDotAndMeteorTests" runstate="Runnable" seed="1003183657" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.001455" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1031" name="FreezeState_HaltsCooldownTimersInQueue" fullname="EndlessBattle.Tests.EditMode.StatusEffectFreezeDotAndMeteorTests.FreezeState_HaltsCooldownTimersInQueue" methodname="FreezeState_HaltsCooldownTimersInQueue" classname="EndlessBattle.Tests.EditMode.StatusEffectFreezeDotAndMeteorTests" runstate="Runnable" seed="710199080" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.000994" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1033" name="MeteorStormState_TriggersMeteorDamageOnSettlement" fullname="EndlessBattle.Tests.EditMode.StatusEffectFreezeDotAndMeteorTests.MeteorStormState_TriggersMeteorDamageOnSettlement" methodname="MeteorStormState_TriggersMeteorDamageOnSettlement" classname="EndlessBattle.Tests.EditMode.StatusEffectFreezeDotAndMeteorTests" runstate="Runnable" seed="1544463151" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.000576" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1034" name="SubStatScalingTests" fullname="EndlessBattle.Tests.EditMode.SubStatScalingTests" classname="EndlessBattle.Tests.EditMode.SubStatScalingTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.001692" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1035" name="SubStats_BasicStatsAtLevel1_EqualOneQuarterOfCharacterBase" fullname="EndlessBattle.Tests.EditMode.SubStatScalingTests.SubStats_BasicStatsAtLevel1_EqualOneQuarterOfCharacterBase" methodname="SubStats_BasicStatsAtLevel1_EqualOneQuarterOfCharacterBase" classname="EndlessBattle.Tests.EditMode.SubStatScalingTests" runstate="Runnable" seed="1871240763" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.000383" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1036" name="SubStats_CritRateAndCritDmg_ScaleSmoothlyToLevel90" fullname="EndlessBattle.Tests.EditMode.SubStatScalingTests.SubStats_CritRateAndCritDmg_ScaleSmoothlyToLevel90" methodname="SubStats_CritRateAndCritDmg_ScaleSmoothlyToLevel90" classname="EndlessBattle.Tests.EditMode.SubStatScalingTests" runstate="Runnable" seed="454606273" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.000238" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1037" name="SummonQueueWaitTests" fullname="EndlessBattle.Tests.EditMode.SummonQueueWaitTests" classname="EndlessBattle.Tests.EditMode.SummonQueueWaitTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.003656" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1038" name="SummonSkill_WaitsInQueueWhenSlotOccupied_AndExecutesWhenSlotOpens" fullname="EndlessBattle.Tests.EditMode.SummonQueueWaitTests.SummonSkill_WaitsInQueueWhenSlotOccupied_AndExecutesWhenSlotOpens" methodname="SummonSkill_WaitsInQueueWhenSlotOccupied_AndExecutesWhenSlotOpens" classname="EndlessBattle.Tests.EditMode.SummonQueueWaitTests" runstate="Runnable" seed="6066809" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.003064" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1039" name="TrueDamageShieldBypassTests" fullname="EndlessBattle.Tests.EditMode.TrueDamageShieldBypassTests" classname="EndlessBattle.Tests.EditMode.TrueDamageShieldBypassTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.004317" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1041" name="NormalDamage_DamagesShieldFirst" fullname="EndlessBattle.Tests.EditMode.TrueDamageShieldBypassTests.NormalDamage_DamagesShieldFirst" methodname="NormalDamage_DamagesShieldFirst" classname="EndlessBattle.Tests.EditMode.TrueDamageShieldBypassTests" runstate="Runnable" seed="1449532730" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.001748" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1040" name="TrueDamage_BypassesShieldAndStrikesHpDirectly" fullname="EndlessBattle.Tests.EditMode.TrueDamageShieldBypassTests.TrueDamage_BypassesShieldAndStrikesHpDirectly" methodname="TrueDamage_BypassesShieldAndStrikesHpDirectly" classname="EndlessBattle.Tests.EditMode.TrueDamageShieldBypassTests" runstate="Runnable" seed="1274515983" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.000688" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1042" name="TrueDamage_IgnoresDefenseAndModifiers" fullname="EndlessBattle.Tests.EditMode.TrueDamageShieldBypassTests.TrueDamage_IgnoresDefenseAndModifiers" methodname="TrueDamage_IgnoresDefenseAndModifiers" classname="EndlessBattle.Tests.EditMode.TrueDamageShieldBypassTests" runstate="Runnable" seed="1560897087" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.000635" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1043" name="UIControllersAndPaletteTests" fullname="EndlessBattle.Tests.EditMode.UIControllersAndPaletteTests" classname="EndlessBattle.Tests.EditMode.UIControllersAndPaletteTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.002982" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1045" name="DualModeWindowManager_TogglesMiniBarModeCorrectly" fullname="EndlessBattle.Tests.EditMode.UIControllersAndPaletteTests.DualModeWindowManager_TogglesMiniBarModeCorrectly" methodname="DualModeWindowManager_TogglesMiniBarModeCorrectly" classname="EndlessBattle.Tests.EditMode.UIControllersAndPaletteTests" runstate="Runnable" seed="1223988024" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.000785" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1044" name="PixelFxPaletteMapper_ReturnsCorrectElementColors" fullname="EndlessBattle.Tests.EditMode.UIControllersAndPaletteTests.PixelFxPaletteMapper_ReturnsCorrectElementColors" methodname="PixelFxPaletteMapper_ReturnsCorrectElementColors" classname="EndlessBattle.Tests.EditMode.UIControllersAndPaletteTests" runstate="Runnable" seed="714669786" result="Passed" start-time="2026-11-14 00:01:45Z" end-time="2026-11-14 00:01:45Z" duration="0.000962" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/ADMIN/AppData/LocalLow/DefaultCompany/project 2d slide\TestResults.xml
+Saving results to: C:/Users/ADMIN/AppData/LocalLow/DefaultCompany/project 2d slide\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

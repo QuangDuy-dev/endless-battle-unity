@@ -1,0 +1,371 @@
+fileFormatVersion: 2
+guid: b67cddf4ca0e6314a8155d273e5ed84a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -54603013079127563
+    second: Blood Monster_A_Attack02_0
+  - first:
+      213: -2968407065631280377
+    second: Blood Monster_A_Attack02_1
+  - first:
+      213: -7289957141519966953
+    second: Blood Monster_A_Attack02_2
+  - first:
+      213: -1363772023793656961
+    second: Blood Monster_A_Attack02_3
+  - first:
+      213: 5303404458336507052
+    second: Blood Monster_A_Attack02_4
+  - first:
+      213: 4705815591623768086
+    second: Blood Monster_A_Attack02_5
+  - first:
+      213: 1691439912947909856
+    second: Blood Monster_A_Attack02_6
+  - first:
+      213: 3364768132235204497
+    second: Blood Monster_A_Attack02_7
+  - first:
+      213: 4452906538001760123
+    second: Blood Monster_A_Attack02_8
+  - first:
+      213: -7875510618989365105
+    second: Blood Monster_A_Attack02_9
+  - first:
+      213: 6139075040682254313
+    second: Blood Monster_A_Attack02_10
+  - first:
+      213: -5937022880709262354
+    second: Blood Monster_A_Attack02_000
+  - first:
+      213: 1605229078070632644
+    second: Blood Monster_A_Attack02_001
+  - first:
+      213: 7713563209523327729
+    second: Blood Monster_A_Attack02_002
+  - first:
+      213: -1037210953900620200
+    second: Blood Monster_A_Attack02_003
+  - first:
+      213: 2679004979344631511
+    second: Blood Monster_A_Attack02_004
+  - first:
+      213: -3005358998102639639
+    second: Blood Monster_A_Attack02_005
+  - first:
+      213: -6058188684255140884
+    second: Blood Monster_A_Attack02_006
+  - first:
+      213: -987281534612197361
+    second: Blood Monster_A_Attack02_007
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blood Monster_A_Attack02_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee345fb45257b9da0800000000000000
+      internalID: -5937022880709262354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Monster_A_Attack02_001
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c02785775be64610800000000000000
+      internalID: 1605229078070632644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Monster_A_Attack02_002
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2f820fed41c0b60800000000000000
+      internalID: 7713563209523327729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Monster_A_Attack02_003
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8560c9ff1261b91f0800000000000000
+      internalID: -1037210953900620200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Monster_A_Attack02_004
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6e651b5dcbd2520800000000000000
+      internalID: 2679004979344631511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Monster_A_Attack02_005
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb719f0ae1da46d0800000000000000
+      internalID: -3005358998102639639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Monster_A_Attack02_006
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce36ea44d7dfceba0800000000000000
+      internalID: -6058188684255140884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood Monster_A_Attack02_007
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f003324dca87c42f0800000000000000
+      internalID: -987281534612197361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blood Monster_A_Attack02_0: -54603013079127563
+      Blood Monster_A_Attack02_000: -5937022880709262354
+      Blood Monster_A_Attack02_001: 1605229078070632644
+      Blood Monster_A_Attack02_002: 7713563209523327729
+      Blood Monster_A_Attack02_003: -1037210953900620200
+      Blood Monster_A_Attack02_004: 2679004979344631511
+      Blood Monster_A_Attack02_005: -3005358998102639639
+      Blood Monster_A_Attack02_006: -6058188684255140884
+      Blood Monster_A_Attack02_007: -987281534612197361
+      Blood Monster_A_Attack02_1: -2968407065631280377
+      Blood Monster_A_Attack02_10: 6139075040682254313
+      Blood Monster_A_Attack02_2: -7289957141519966953
+      Blood Monster_A_Attack02_3: -1363772023793656961
+      Blood Monster_A_Attack02_4: 5303404458336507052
+      Blood Monster_A_Attack02_5: 4705815591623768086
+      Blood Monster_A_Attack02_6: 1691439912947909856
+      Blood Monster_A_Attack02_7: 3364768132235204497
+      Blood Monster_A_Attack02_8: 4452906538001760123
+      Blood Monster_A_Attack02_9: -7875510618989365105
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

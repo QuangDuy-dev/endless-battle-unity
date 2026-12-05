@@ -1,0 +1,629 @@
+fileFormatVersion: 2
+guid: 4b2b2f27b8540014b9cd4056d40daae7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7417935778728379468
+    second: pfx_font_digits_0
+  - first:
+      213: -7872935509789398129
+    second: pfx_font_digits_1
+  - first:
+      213: 3823055072640769251
+    second: pfx_font_digits_2
+  - first:
+      213: 5816743832949276095
+    second: pfx_font_digits_3
+  - first:
+      213: 6364462640331135951
+    second: pfx_font_digits_4
+  - first:
+      213: 2914380477382681976
+    second: pfx_font_digits_5
+  - first:
+      213: -7635492807421498595
+    second: pfx_font_digits_6
+  - first:
+      213: -8356582204937400883
+    second: pfx_font_digits_7
+  - first:
+      213: -5390820526196030352
+    second: pfx_font_digits_8
+  - first:
+      213: 1602258868386423139
+    second: pfx_font_digits_9
+  - first:
+      213: -1142122396238723014
+    second: pfx_font_digits_10
+  - first:
+      213: -8434358724300651490
+    second: pfx_font_digits_11
+  - first:
+      213: -7076211528666465585
+    second: pfx_font_digits_12
+  - first:
+      213: -2590104748085712686
+    second: pfx_font_digits_13
+  - first:
+      213: -1466451703037088538
+    second: pfx_font_digits_14
+  - first:
+      213: 3145411888906690785
+    second: pfx_font_digits_15
+  - first:
+      213: 2694475148817776868
+    second: pfx_font_digits_16
+  - first:
+      213: 8320935096859738995
+    second: pfx_font_digits_000
+  - first:
+      213: 6099165490328605696
+    second: pfx_font_digits_001
+  - first:
+      213: -6306403939246041168
+    second: pfx_font_digits_002
+  - first:
+      213: 3083600435766002511
+    second: pfx_font_digits_003
+  - first:
+      213: -3604899902283336537
+    second: pfx_font_digits_004
+  - first:
+      213: -7993403085757787505
+    second: pfx_font_digits_005
+  - first:
+      213: -1212897710396871197
+    second: pfx_font_digits_006
+  - first:
+      213: 4612978003025936573
+    second: pfx_font_digits_007
+  - first:
+      213: -1784989607319509296
+    second: pfx_font_digits_008
+  - first:
+      213: -4475455263487778630
+    second: pfx_font_digits_009
+  - first:
+      213: -8243808364092768005
+    second: pfx_font_digits_010
+  - first:
+      213: 3356397251122689808
+    second: pfx_font_digits_011
+  - first:
+      213: 454457693087395842
+    second: pfx_font_digits_012
+  - first:
+      213: 2924222239992827796
+    second: pfx_font_digits_013
+  - first:
+      213: 3522061800567428676
+    second: pfx_font_digits_014
+  - first:
+      213: 713376958521615646
+    second: pfx_font_digits_015
+  - first:
+      213: -7499743361587824457
+    second: pfx_font_digits_016
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pfx_font_digits_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373c7676266e97370800000000000000
+      internalID: 8320935096859738995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_001
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0049b5dd2b694a450800000000000000
+      internalID: 6099165490328605696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_002
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b79d1fa7072b78a0800000000000000
+      internalID: -6306403939246041168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_003
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43821b32462bca20800000000000000
+      internalID: 3083600435766002511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_004
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4bf8173a2d8fdc0800000000000000
+      internalID: -3604899902283336537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_005
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8255ee8e3ab11190800000000000000
+      internalID: -7993403085757787505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_006
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ede8e665fbea2fe0800000000000000
+      internalID: -1212897710396871197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_007
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db04d0b9d07940040800000000000000
+      internalID: 4612978003025936573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_008
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6e4ffc8617a37e0800000000000000
+      internalID: -1784989607319509296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_009
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0a8ab562df3e1c0800000000000000
+      internalID: -4475455263487778630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_010
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf04bdd68fb189d80800000000000000
+      internalID: -8243808364092768005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_011
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017f3465481549e20800000000000000
+      internalID: 3356397251122689808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_012
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200fae13dde8e4600800000000000000
+      internalID: 454457693087395842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_013
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fc11352ace49820800000000000000
+      internalID: 2924222239992827796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_014
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4465bc30c80e0e030800000000000000
+      internalID: 3522061800567428676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_015
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1521ab609c66e900800000000000000
+      internalID: 713376958521615646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pfx_font_digits_016
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8b6f1e52f8be790800000000000000
+      internalID: -7499743361587824457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pfx_font_digits_0: -7417935778728379468
+      pfx_font_digits_000: 8320935096859738995
+      pfx_font_digits_001: 6099165490328605696
+      pfx_font_digits_002: -6306403939246041168
+      pfx_font_digits_003: 3083600435766002511
+      pfx_font_digits_004: -3604899902283336537
+      pfx_font_digits_005: -7993403085757787505
+      pfx_font_digits_006: -1212897710396871197
+      pfx_font_digits_007: 4612978003025936573
+      pfx_font_digits_008: -1784989607319509296
+      pfx_font_digits_009: -4475455263487778630
+      pfx_font_digits_010: -8243808364092768005
+      pfx_font_digits_011: 3356397251122689808
+      pfx_font_digits_012: 454457693087395842
+      pfx_font_digits_013: 2924222239992827796
+      pfx_font_digits_014: 3522061800567428676
+      pfx_font_digits_015: 713376958521615646
+      pfx_font_digits_016: -7499743361587824457
+      pfx_font_digits_1: -7872935509789398129
+      pfx_font_digits_10: -1142122396238723014
+      pfx_font_digits_11: -8434358724300651490
+      pfx_font_digits_12: -7076211528666465585
+      pfx_font_digits_13: -2590104748085712686
+      pfx_font_digits_14: -1466451703037088538
+      pfx_font_digits_15: 3145411888906690785
+      pfx_font_digits_16: 2694475148817776868
+      pfx_font_digits_2: 3823055072640769251
+      pfx_font_digits_3: 5816743832949276095
+      pfx_font_digits_4: 6364462640331135951
+      pfx_font_digits_5: 2914380477382681976
+      pfx_font_digits_6: -7635492807421498595
+      pfx_font_digits_7: -8356582204937400883
+      pfx_font_digits_8: -5390820526196030352
+      pfx_font_digits_9: 1602258868386423139
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

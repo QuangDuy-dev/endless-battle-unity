@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e7e9541ff70e4041bd37fe511689f8d, type: 3}
+  m_Name: Talent_Lifesteal
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Progression.TalentNodeSO
+  talentId: talent_lifesteal
+  talentName: Vampiric Touch
+  description: Restores HP equal to 1.5% of Final Damage dealt per level.
+  icon: {fileID: 21300000, guid: cbaa951e310bbc1469aeedab5c8c7e96, type: 3}
+  maxLevel: 10
+  costPerLevel: 1
+  statType: 8
+  valuePerLevel: 1.5

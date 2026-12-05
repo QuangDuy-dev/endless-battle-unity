@@ -1,0 +1,655 @@
+fileFormatVersion: 2
+guid: e71e9cddad1a46442922a60e497c23ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1780156834381173457
+    second: giga_heal_aura_0
+  - first:
+      213: 726364343273730163
+    second: giga_heal_aura_1
+  - first:
+      213: -5917865222074306029
+    second: giga_heal_aura_2
+  - first:
+      213: 2250602455054100637
+    second: giga_heal_aura_3
+  - first:
+      213: 3756711092635035518
+    second: giga_heal_aura_4
+  - first:
+      213: 2240482811326339477
+    second: giga_heal_aura_5
+  - first:
+      213: 4931915396478921592
+    second: giga_heal_aura_6
+  - first:
+      213: -1384673236259786444
+    second: giga_heal_aura_7
+  - first:
+      213: -7500427073150302199
+    second: giga_heal_aura_8
+  - first:
+      213: -5118037172237987874
+    second: giga_heal_aura_9
+  - first:
+      213: -2928344814949727440
+    second: giga_heal_aura_10
+  - first:
+      213: -6915126404445117225
+    second: giga_heal_aura_11
+  - first:
+      213: -7253569034451026904
+    second: giga_heal_aura_12
+  - first:
+      213: -2582694037966030736
+    second: giga_heal_aura_13
+  - first:
+      213: -190891355481486542
+    second: giga_heal_aura_14
+  - first:
+      213: -5574017272556528431
+    second: giga_heal_aura_15
+  - first:
+      213: 1979090625607276052
+    second: giga_heal_aura_16
+  - first:
+      213: 293373485149028269
+    second: giga_heal_aura_17
+  - first:
+      213: 7925338754146722863
+    second: giga_heal_aura_18
+  - first:
+      213: -7049671927983212223
+    second: giga_heal_aura_19
+  - first:
+      213: 9097598582050184306
+    second: giga_heal_aura_20
+  - first:
+      213: -698137050872782248
+    second: giga_heal_aura_21
+  - first:
+      213: -1473875665153607693
+    second: giga_heal_aura_22
+  - first:
+      213: -6008134207659894419
+    second: giga_heal_aura_23
+  - first:
+      213: -2328961640061420944
+    second: giga_heal_aura_24
+  - first:
+      213: 7912212143116729843
+    second: giga_heal_aura_25
+  - first:
+      213: -7069828618520001757
+    second: giga_heal_aura_26
+  - first:
+      213: 3457330365541435777
+    second: giga_heal_aura_27
+  - first:
+      213: 4526206272566709746
+    second: giga_heal_aura_28
+  - first:
+      213: 7616130361720441359
+    second: giga_heal_aura_29
+  - first:
+      213: -47915298536850951
+    second: giga_heal_aura_000
+  - first:
+      213: 8213632998844891014
+    second: giga_heal_aura_001
+  - first:
+      213: 2659977808381106504
+    second: giga_heal_aura_002
+  - first:
+      213: -8905730605390169440
+    second: giga_heal_aura_003
+  - first:
+      213: 4899979915854282573
+    second: giga_heal_aura_004
+  - first:
+      213: -3955014013078955524
+    second: giga_heal_aura_005
+  - first:
+      213: 5387592225206716051
+    second: giga_heal_aura_006
+  - first:
+      213: -5138373505712192902
+    second: giga_heal_aura_007
+  - first:
+      213: 2692413313810376820
+    second: giga_heal_aura_008
+  - first:
+      213: 804913434818292941
+    second: giga_heal_aura_009
+  - first:
+      213: -4281239831969403556
+    second: giga_heal_aura_010
+  - first:
+      213: 4383564351830447242
+    second: giga_heal_aura_011
+  - first:
+      213: -4398931773201894389
+    second: giga_heal_aura_012
+  - first:
+      213: -7582463493260090861
+    second: giga_heal_aura_013
+  - first:
+      213: -7837768961480086903
+    second: giga_heal_aura_014
+  - first:
+      213: -1730373532710998547
+    second: giga_heal_aura_015
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: giga_heal_aura_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f977633a45c55ff0800000000000000
+      internalID: -47915298536850951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_001
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f739bd1bfacf170800000000000000
+      internalID: 8213632998844891014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_002
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8495afa39b32ae420800000000000000
+      internalID: 2659977808381106504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_003
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aaf460f23d786480800000000000000
+      internalID: -8905730605390169440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_004
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ffa03b5c9300440800000000000000
+      internalID: 4899979915854282573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_005
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf99cbca5b7fc19c0800000000000000
+      internalID: -3955014013078955524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_006
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3964a1a859294ca40800000000000000
+      internalID: 5387592225206716051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_007
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a720fb45584d0b8b0800000000000000
+      internalID: -5138373505712192902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_008
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4782336d4af5d5520800000000000000
+      internalID: 2692413313810376820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_009
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcca84d1180ab2b00800000000000000
+      internalID: 804913434818292941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_010
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5de5394e0bf594c0800000000000000
+      internalID: -4281239831969403556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_011
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a845be88d8c85dc30800000000000000
+      internalID: 4383564351830447242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_012
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b043f1bdbdad3f2c0800000000000000
+      internalID: -4398931773201894389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_013
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3126dd160ada5c690800000000000000
+      internalID: -7582463493260090861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_014
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98aa563e7a6aa3390800000000000000
+      internalID: -7837768961480086903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: giga_heal_aura_015
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dede50e907a7cf7e0800000000000000
+      internalID: -1730373532710998547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      giga_heal_aura_0: 1780156834381173457
+      giga_heal_aura_000: -47915298536850951
+      giga_heal_aura_001: 8213632998844891014
+      giga_heal_aura_002: 2659977808381106504
+      giga_heal_aura_003: -8905730605390169440
+      giga_heal_aura_004: 4899979915854282573
+      giga_heal_aura_005: -3955014013078955524
+      giga_heal_aura_006: 5387592225206716051
+      giga_heal_aura_007: -5138373505712192902
+      giga_heal_aura_008: 2692413313810376820
+      giga_heal_aura_009: 804913434818292941
+      giga_heal_aura_010: -4281239831969403556
+      giga_heal_aura_011: 4383564351830447242
+      giga_heal_aura_012: -4398931773201894389
+      giga_heal_aura_013: -7582463493260090861
+      giga_heal_aura_014: -7837768961480086903
+      giga_heal_aura_015: -1730373532710998547
+      giga_heal_aura_1: 726364343273730163
+      giga_heal_aura_10: -2928344814949727440
+      giga_heal_aura_11: -6915126404445117225
+      giga_heal_aura_12: -7253569034451026904
+      giga_heal_aura_13: -2582694037966030736
+      giga_heal_aura_14: -190891355481486542
+      giga_heal_aura_15: -5574017272556528431
+      giga_heal_aura_16: 1979090625607276052
+      giga_heal_aura_17: 293373485149028269
+      giga_heal_aura_18: 7925338754146722863
+      giga_heal_aura_19: -7049671927983212223
+      giga_heal_aura_2: -5917865222074306029
+      giga_heal_aura_20: 9097598582050184306
+      giga_heal_aura_21: -698137050872782248
+      giga_heal_aura_22: -1473875665153607693
+      giga_heal_aura_23: -6008134207659894419
+      giga_heal_aura_24: -2328961640061420944
+      giga_heal_aura_25: 7912212143116729843
+      giga_heal_aura_26: -7069828618520001757
+      giga_heal_aura_27: 3457330365541435777
+      giga_heal_aura_28: 4526206272566709746
+      giga_heal_aura_29: 7616130361720441359
+      giga_heal_aura_3: 2250602455054100637
+      giga_heal_aura_4: 3756711092635035518
+      giga_heal_aura_5: 2240482811326339477
+      giga_heal_aura_6: 4931915396478921592
+      giga_heal_aura_7: -1384673236259786444
+      giga_heal_aura_8: -7500427073150302199
+      giga_heal_aura_9: -5118037172237987874
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

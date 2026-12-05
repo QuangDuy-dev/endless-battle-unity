@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44e190fc7c965bc4ea008009395fa764, type: 3}
+  m_Name: VAB_PhysicalSlash
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.VisualAudioBindingSO
+  deliveryVfxPrefab: {fileID: 6292975276542616388, guid: 4a18721992a1da547bf399eccf633246, type: 3}
+  impactVfxPrefab: {fileID: 319287561412338962, guid: 02061a9111be08941aef972f91ff5b26, type: 3}
+  animationTrigger: Attack01
+  pixelFxId: slash_physical
+  projectileVfxId: 
+  impactVfxId: hit_spark
+  element: 0
+  tintColor: {r: 1, g: 1, b: 1, a: 1}
+  vfxSpawnOffset: {x: 0, y: 0.35}
+  castShowcaseScale: 0.95
+  castShowcaseHoldDuration: 0.65
+  castSound: {fileID: 0}
+  impactSound: {fileID: 0}
+  hitStopDuration: 0.04
