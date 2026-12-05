@@ -16,13 +16,13 @@ Chào mừng bạn tham gia dự án **Endless Battle**! Đọc kỹ hướng d�
 
 ### Cách A — Dùng GitHub Desktop (Dễ nhất)
 1. Mở **GitHub Desktop** → Đăng nhập tài khoản GitHub đã được mời vào dự án.
-2. Chọn **File → Clone Repository** → chọn repo dự án → chọn thư mục lưu (VD: `D:\UNITY\endless-battle`).
+2. Chọn **File → Clone Repository** → chọn repo `QuangDuy-dev/endless-battle-unity` → chọn thư mục lưu (VD: `D:\UNITY\endless-battle`).
 3. Bấm **Clone** và đợi tải xong.
 
 ### Cách B — Dùng Terminal / PowerShell
 ```powershell
 git lfs install
-git clone <URL_REPO_GITHUB>
+git clone https://github.com/QuangDuy-dev/endless-battle-unity.git
 ```
 
 ### Mở trong Unity Hub
