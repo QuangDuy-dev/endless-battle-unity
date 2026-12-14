@@ -1,0 +1,50 @@
+{
+  "setId": "BossGolemFurnace",
+  "size": [
+    208,
+    176
+  ],
+  "origin": [
+    104,
+    128
+  ],
+  "duration": 1.15,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.28
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Fire"
+  ],
+  "layers": [
+    {
+      "effect": "fire/fire-ring",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 211,
+      "light": 1,
+      "palettes": {
+        "Fire": "fire"
+      }
+    },
+    {
+      "effect": "scifi/emp-blast",
+      "startTime": 0.05,
+      "offset": [
+        0,
+        -16
+      ],
+      "seed": 212,
+      "light": 0.9,
+      "palettes": {
+        "Fire": "ember"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1eae28cf3d374541a4d16dcb8d42799, type: 3}
+  m_Name: Wave_R06_03_Boss
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Progression.WaveDataSO
+  waveIndex: 3
+  levelOverride: 0
+  subWaves:
+  - SubWaveIndex: 1
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns: []
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  normalTrickle:
+    Enabled: 0
+    TotalNormalQuota: 0
+    MaxSimultaneousOnBoard: 10
+    SpawnIntervalSec: 1.25
+    NormalCandidates: []
+  equipmentPool: []
+  initialSpawns: []
+  reinforcementSpawns: []
+  reinforcementDelay: 4

@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1eae28cf3d374541a4d16dcb8d42799, type: 3}
+  m_Name: Wave_Dungeon_CathedralBossRush_03_01
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Progression.WaveDataSO
+  waveIndex: 1
+  levelOverride: 0
+  subWaves:
+  - SubWaveIndex: 1
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns:
+    - Monster: {fileID: 11400000, guid: b9485eb543fd95c46ae523bf02c7161c, type: 2}
+      SlotIndex: 0
+      Delay: 0
+      LevelOverride: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  - SubWaveIndex: 2
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns:
+    - Monster: {fileID: 11400000, guid: e7075bb221e2e9b46a8467f4eeb92f92, type: 2}
+      SlotIndex: 0
+      Delay: 0
+      LevelOverride: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  - SubWaveIndex: 3
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns:
+    - Monster: {fileID: 11400000, guid: a457f7bd68fe382498b6af91d7081736, type: 2}
+      SlotIndex: 2
+      Delay: 0
+      LevelOverride: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  - SubWaveIndex: 4
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns:
+    - Monster: {fileID: 11400000, guid: b9485eb543fd95c46ae523bf02c7161c, type: 2}
+      SlotIndex: 0
+      Delay: 0
+      LevelOverride: 0
+    - Monster: {fileID: 11400000, guid: a457f7bd68fe382498b6af91d7081736, type: 2}
+      SlotIndex: 3
+      Delay: 0
+      LevelOverride: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  - SubWaveIndex: 5
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns:
+    - Monster: {fileID: 11400000, guid: 9581ac79a4624264db679af230761002, type: 2}
+      SlotIndex: 0
+      Delay: 0
+      LevelOverride: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  - SubWaveIndex: 6
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns:
+    - Monster: {fileID: 11400000, guid: ac58aeef041f0894681b5796b66c6269, type: 2}
+      SlotIndex: 0
+      Delay: 0
+      LevelOverride: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  - SubWaveIndex: 7
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns:
+    - Monster: {fileID: 11400000, guid: e7075bb221e2e9b46a8467f4eeb92f92, type: 2}
+      SlotIndex: 0
+      Delay: 0
+      LevelOverride: 0
+    - Monster: {fileID: 11400000, guid: a457f7bd68fe382498b6af91d7081736, type: 2}
+      SlotIndex: 3
+      Delay: 0
+      LevelOverride: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  - SubWaveIndex: 8
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns:
+    - Monster: {fileID: 11400000, guid: 9581ac79a4624264db679af230761002, type: 2}
+      SlotIndex: 0
+      Delay: 0
+      LevelOverride: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  - SubWaveIndex: 9
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns:
+    - Monster: {fileID: 11400000, guid: e7075bb221e2e9b46a8467f4eeb92f92, type: 2}
+      SlotIndex: 0
+      Delay: 0
+      LevelOverride: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  - SubWaveIndex: 10
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns:
+    - Monster: {fileID: 11400000, guid: 9581ac79a4624264db679af230761002, type: 2}
+      SlotIndex: 0
+      Delay: 0
+      LevelOverride: 0
+    - Monster: {fileID: 11400000, guid: b9485eb543fd95c46ae523bf02c7161c, type: 2}
+      SlotIndex: 2
+      Delay: 0
+      LevelOverride: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  normalTrickle:
+    Enabled: 0
+    TotalNormalQuota: 0
+    MaxSimultaneousOnBoard: 10
+    SpawnIntervalSec: 1.25
+    NormalCandidates: []
+  equipmentPool: []
+  initialSpawns:
+  - Monster: {fileID: 11400000, guid: b9485eb543fd95c46ae523bf02c7161c, type: 2}
+    SlotIndex: 0
+    Delay: 0
+    LevelOverride: 0
+  reinforcementSpawns: []
+  reinforcementDelay: 4

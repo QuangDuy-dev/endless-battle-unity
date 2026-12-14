@@ -1,0 +1,211 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1b1b82565deca543ba67e8c40f98b3e, type: 3}
+  m_Name: BG_LavaCavern
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.BackgroundThemeSO
+  themeId: bg_lava_cavern
+  themeName: "Hang \u0110\u1ED9ng Dung Nham"
+  description: "N\u1EC1n hang \u0111\u1ED9ng n\xFAi l\u1EEDa 8 l\u1EDBp 464x396 @ PPU=16 chu\u1EA9n pixelcore WebGL2 v\u1EDBi s\u01B0\u01A1ng kh\xF3i t\xEDm \u0111\u1ECF \u1EA5m, v\xE1ch \u0111\xE1 cliffFace, tr\u1EE5 bazan n\u1EE9t dung nham, c\u1EA7u v\xF2m \u0111\xE1, l\u1ED3ng s\u1EAFt treo \u0111ung \u0111\u01B0a, c\u1ED9t dung nham phun tr\xE0o \u0111\u1ECBnh k\u1EF3 v\xE0 t\xE0n l\u1EEDa bay l\xEAn."
+  previewThumbnail: {fileID: 21300000, guid: e7f63fef94a006444b18a49d4deac874, type: 3}
+  isVerified: 1
+  isDefaultTheme: 0
+  createdWithPixelcore: 1
+  cameraBackgroundColor: {r: 0.14901961, g: 0.09411765, b: 0.14901961, a: 1}
+  floorFillColor: {r: 0.12941177, g: 0.09411765, b: 0.14117648, a: 1}
+  floorFillSortingOrder: 0
+  layers:
+  - LayerName: Layer_00_CavernAir
+    Sprite: {fileID: 21300000, guid: 5a4c5a052fd479a40919f8af6ab5cc63, type: 3}
+    SortingOrder: -120
+    SpeedFactor: 0.02
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_01_MagmaFissures
+    Sprite: {fileID: 21300000, guid: bc856780af3eef947a62c6971da12d72, type: 3}
+    SortingOrder: -110
+    SpeedFactor: 0.06
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_02_FarCliffs
+    Sprite: {fileID: 21300000, guid: f480d5a542ae6c84f81c83ac2d61c12b, type: 3}
+    SortingOrder: -100
+    SpeedFactor: 0.14
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_03_FarCeiling
+    Sprite: {fileID: 21300000, guid: 7ff4e707a6fde6f4da07e3684b4e3571, type: 3}
+    SortingOrder: -90
+    SpeedFactor: 0.22
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_04_BasaltPillars
+    Sprite: {fileID: 21300000, guid: e7f63fef94a006444b18a49d4deac874, type: 3}
+    SortingOrder: -70
+    SpeedFactor: 0.42
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_05_ArchBridge
+    Sprite: {fileID: 21300000, guid: abaa1980067de2d4886b545f75475575, type: 3}
+    SortingOrder: -55
+    SpeedFactor: 0.54
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_06_LavaRiver
+    Sprite: {fileID: 21300000, guid: 1ced19b090dfb724cb7e70ed90337f77, type: 3}
+    SortingOrder: -35
+    SpeedFactor: 0.74
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0.18
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_07_VolcanicFloor
+    Sprite: {fileID: 21300000, guid: faa358acc555ff14cb51d22fb8065422, type: 3}
+    SortingOrder: -10
+    SpeedFactor: 0.96
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  livingProps:
+  - PropName: HangingCage_Left
+    MotionType: 3
+    Frames:
+    - {fileID: 21300000, guid: 1d53963c83434c14086c7037ff66d4b4, type: 3}
+    SortingOrder: -62
+    LocalPosition: {x: -5.2, y: 4.4}
+    Scale: 1
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: 0
+    BobAmplitude: 0.12
+    BobFrequency: 1.05
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.42
+    WrapHalfWidth: 13.34
+    FlipXWithDirection: 1
+    SwingAngle: 8
+    SwingPivotOffset: {x: 0, y: 2.5}
+    MinAlpha: 0.45
+  - PropName: HangingCage_Right
+    MotionType: 3
+    Frames:
+    - {fileID: 21300000, guid: 1d53963c83434c14086c7037ff66d4b4, type: 3}
+    SortingOrder: -62
+    LocalPosition: {x: 5.8, y: 4.8}
+    Scale: 1
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: 0
+    BobAmplitude: 0.12
+    BobFrequency: 0.95
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.42
+    WrapHalfWidth: 13.34
+    FlipXWithDirection: 1
+    SwingAngle: -7.5
+    SwingPivotOffset: {x: 0, y: 2.5}
+    MinAlpha: 0.45
+  - PropName: LavaGeyser_Left
+    MotionType: 2
+    Frames:
+    - {fileID: 21300000, guid: fc1ba5cab9766d54e958575689dbab3c, type: 3}
+    SortingOrder: -32
+    LocalPosition: {x: -4.5, y: -7.2}
+    Scale: 1
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: 0
+    BobAmplitude: 1.1
+    BobFrequency: 1.1
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.74
+    WrapHalfWidth: 13.34
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0
+  - PropName: LavaGeyser_Right
+    MotionType: 2
+    Frames:
+    - {fileID: 21300000, guid: fc1ba5cab9766d54e958575689dbab3c, type: 3}
+    SortingOrder: -32
+    LocalPosition: {x: 4.8, y: -7.2}
+    Scale: 1
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: 0
+    BobAmplitude: 1
+    BobFrequency: 0.85
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.74
+    WrapHalfWidth: 13.34
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0
+  - PropName: Ember_01
+    MotionType: 5
+    Frames:
+    - {fileID: 21300000, guid: 949f3fc68556ecc4687841c5bc3203c3, type: 3}
+    SortingOrder: -20
+    LocalPosition: {x: -3.2, y: -5}
+    Scale: 1
+    MoveSpeed: {x: 0.15, y: 1.1}
+    SpinSpeed: 0
+    BobAmplitude: 0.12
+    BobFrequency: 1.8
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.74
+    WrapHalfWidth: 10
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.15
+  - PropName: Ember_02
+    MotionType: 5
+    Frames:
+    - {fileID: 21300000, guid: 949f3fc68556ecc4687841c5bc3203c3, type: 3}
+    SortingOrder: -20
+    LocalPosition: {x: 2.8, y: -4}
+    Scale: 1
+    MoveSpeed: {x: -0.12, y: 1.3}
+    SpinSpeed: 0
+    BobAmplitude: 0.12
+    BobFrequency: 2.2
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.74
+    WrapHalfWidth: 10
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.15
+  customBehaviorType: 
+  bgmClip: {fileID: 8300000, guid: 5b32581d82e0e5e4eafd40bb6912d9ff, type: 3}
+  bgmVolume: 1
+  ambientClip: {fileID: 8300000, guid: 6580c9eb29c735b438e02f3d0249ee29, type: 3}
+  ambientVolume: 1

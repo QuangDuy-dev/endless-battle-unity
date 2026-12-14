@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_HunterArrow
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: HunterArrow
+  defaultPrefab: {fileID: 2462568654263020825, guid: 18b6e4c42eb8d3242ba104270bcc49bf, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 579202020985086497, guid: 28804ecf9dcc92f46910e9a6d10fdf51, type: 3}
+  - Element: 1
+    Prefab: {fileID: 4737699058291953912, guid: 201108e932ee43b4f9ff07c7fc7ba619, type: 3}
+  - Element: 4
+    Prefab: {fileID: 5359904003611485618, guid: 8e37898280c706d449c6b488518d7969, type: 3}
+  - Element: 5
+    Prefab: {fileID: 6533480986675542089, guid: 90460e7b4489598478f9f681467c4adf, type: 3}
+  - Element: 2
+    Prefab: {fileID: 6194878898139964746, guid: e3875a187fa7418418df976625bfdb57, type: 3}

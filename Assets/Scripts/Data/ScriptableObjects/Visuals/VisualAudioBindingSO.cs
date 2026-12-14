@@ -14,13 +14,29 @@ namespace EndlessBattle.Data.ScriptableObjects.Visuals
         AboveTarget,
         FirstTarget,
         TargetClusterCenter,
-        OppositeScreenEdgeAtTargetY
+        OppositeScreenEdgeAtTargetY,
+        FirstTargetFeet,
+        CasterCenter
+    }
+
+    [System.Serializable]
+    public struct AdditionalHitVfxPhase
+    {
+        public ElementalVfxSetSO vfxSet;
+        public VfxAnchor anchor;
+        [Range(0f, 1.5f)] public float delayNormalized;
+        public float scaleMultiplier;
     }
 
     [CreateAssetMenu(fileName = "VisualAudioBinding", menuName = "EndlessBattle/Visuals/VisualAudioBinding")]
     public class VisualAudioBindingSO : ScriptableObject
     {
-        [Header("Direct PixelFX Prefabs (Drag & Drop — Recommended)")]
+        [Header("Pre-Baked Elemental PixelFX Sets (Recommended — 100% Authentic PixelFX)")]
+        [SerializeField] private ElementalVfxSetSO deliveryVfxSet;
+        [SerializeField] private ElementalVfxSetSO impactVfxSet;
+        [SerializeField] private System.Collections.Generic.List<AdditionalHitVfxPhase> additionalHitPhases = new System.Collections.Generic.List<AdditionalHitVfxPhase>();
+
+        [Header("Direct Single PixelFX Prefabs (Fallback / Fixed-Element Weapons)")]
         [SerializeField] private VfxPlaybackInstance deliveryVfxPrefab;
         [SerializeField] private VfxPlaybackInstance impactVfxPrefab;
 
@@ -30,6 +46,7 @@ namespace EndlessBattle.Data.ScriptableObjects.Visuals
         [SerializeField] private Vector2 startOffset = Vector2.zero;
         [SerializeField] private Vector2 endOffset = Vector2.zero;
         [SerializeField] private float vfxScale = 1.55f;
+        [SerializeField] private bool orientAlongTrajectory = false;
         [Tooltip("Keep 1 persistent PixelFX alive across castDuration and smoothly glide it when targets shift tiers (e.g., 5s Laser moving Ground -> High).")]
         [SerializeField] private bool isChanneledVfx = false;
         [SerializeField] private float vfxTrackingSpeed = 4.5f;
@@ -54,6 +71,9 @@ namespace EndlessBattle.Data.ScriptableObjects.Visuals
         [Header("Timing")]
         [SerializeField] private float hitStopDuration = 0.055f;
 
+        public ElementalVfxSetSO DeliveryVfxSet => deliveryVfxSet;
+        public ElementalVfxSetSO ImpactVfxSet => impactVfxSet;
+        public System.Collections.Generic.IReadOnlyList<AdditionalHitVfxPhase> AdditionalHitPhases => additionalHitPhases;
         public VfxPlaybackInstance DeliveryVfxPrefab => deliveryVfxPrefab;
         public VfxPlaybackInstance ImpactVfxPrefab => impactVfxPrefab;
         public VfxAnchor StartAnchor => startAnchor;
@@ -61,6 +81,7 @@ namespace EndlessBattle.Data.ScriptableObjects.Visuals
         public Vector2 StartOffset => startOffset;
         public Vector2 EndOffset => endOffset;
         public float VfxScale => vfxScale > 0.05f ? vfxScale : 1.55f;
+        public bool OrientAlongTrajectory => orientAlongTrajectory;
         public bool IsChanneledVfx => isChanneledVfx;
         public float VfxTrackingSpeed => Mathf.Max(0.5f, vfxTrackingSpeed);
         public string AnimationTrigger => animationTrigger;

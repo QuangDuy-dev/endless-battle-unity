@@ -1,0 +1,13 @@
+{
+  "setId": "BossOrcWarcry",
+  "element": "Earth",
+  "cellWidth": 208,
+  "cellHeight": 176,
+  "frameCount": 25,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.32,
+  "sortingOrder": 29,
+  "loop": false
+}

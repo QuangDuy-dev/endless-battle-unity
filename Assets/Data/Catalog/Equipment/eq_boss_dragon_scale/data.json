@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_BossDragonScale",
+  "equipmentId": "eq_boss_dragon_scale",
+  "equipmentName": "Vảy Lôi Giáp",
+  "description": "[Boss Độc Quyền] Mục tiêu: Bản thân. Tạo Giáp Ảo 10% MaxHP trong 5s (CD 7s) + Kháng Lôi.",
+  "category": "Defense",
+  "element": "Lightning",
+  "randomizeElementOnDrop": false,
+  "ownerScope": "EnemyOnly",
+  "weight": 2,
+  "requiredLevel": 1,
+  "primaryStatType": "MaxHP",
+  "primaryBase": 120,
+  "primaryPerLevel": 20,
+  "iconPath": "Assets/Sprites/UI/Items/shield.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_BossDragonScaleShield",
+      "kind": "ApplyState",
+      "stateAsset": "State_Shield",
+      "duration": 5,
+      "magnitude": 0.1,
+      "chance": 100,
+      "isPercentage": true
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_BossDragonScale",
+    "skillId": "sk_boss_dragon_scale",
+    "skillName": "Vảy Lôi Giáp",
+    "description": "Tạo giáp ảo 10% MaxHP trong 5s.",
+    "category": "Defense",
+    "weight": 2,
+    "castDuration": 0.5,
+    "cooldown": 7,
+    "hitCount": 1,
+    "filterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "impactAssets": [
+      "Impact_BossDragonScaleShield"
+    ],
+    "vabAsset": "VAB_BossDragonScale",
+    "iconPath": "Assets/Sprites/UI/Items/shield.png"
+  }
+}

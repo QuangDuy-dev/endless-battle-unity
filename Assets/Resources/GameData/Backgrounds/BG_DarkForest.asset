@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1b1b82565deca543ba67e8c40f98b3e, type: 3}
+  m_Name: BG_DarkForest
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.BackgroundThemeSO
+  themeId: bg_dark_forest
+  themeName: "R\u1EEBng S\u01B0\u01A1ng \u0110\xEAm"
+  description: "N\u1EC1n r\u1EEBng pixel 12 l\u1EDBp parallax chu\u1EA9n (\u0111\xE3 ki\u1EC3m duy\u1EC7t in-game)."
+  previewThumbnail: {fileID: 21300000, guid: dc7221dd70ece624cb8628fd427960e2, type: 3}
+  isVerified: 1
+  isDefaultTheme: 0
+  createdWithPixelcore: 0
+  cameraBackgroundColor: {r: 0.050980393, g: 0.05882353, b: 0.10980392, a: 1}
+  floorFillColor: {r: 0.050980393, g: 0.06666667, b: 0.07058824, a: 1}
+  floorFillSortingOrder: 0
+  layers:
+  - LayerName: Layer_0011_0
+    Sprite: {fileID: 21300000, guid: 4f3622c53441f68409701f446ed33b5f, type: 3}
+    SortingOrder: -120
+    SpeedFactor: 0.05
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_0010_1
+    Sprite: {fileID: 21300000, guid: 67e87faa6f6013940a8eb24f544410be, type: 3}
+    SortingOrder: -110
+    SpeedFactor: 0.1
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_0009_2
+    Sprite: {fileID: 21300000, guid: a000d91ad5eaf6f42a136c36a74ec31e, type: 3}
+    SortingOrder: -100
+    SpeedFactor: 0.18
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_0008_3
+    Sprite: {fileID: 21300000, guid: 878eac6a833b47b4abe0bda5cbc50774, type: 3}
+    SortingOrder: -90
+    SpeedFactor: 0.26
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_0007_Lights
+    Sprite: {fileID: 21300000, guid: 0b4d156fc6957f24c8c91fb9d4ea3574, type: 3}
+    SortingOrder: -80
+    SpeedFactor: 0.3
+    BaseAlpha: 0.35
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_0006_4
+    Sprite: {fileID: 21300000, guid: dc7221dd70ece624cb8628fd427960e2, type: 3}
+    SortingOrder: -70
+    SpeedFactor: 0.38
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_0005_5
+    Sprite: {fileID: 21300000, guid: ca3f53470708af14fbcededc07e22b11, type: 3}
+    SortingOrder: -60
+    SpeedFactor: 0.48
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_0004_Lights
+    Sprite: {fileID: 21300000, guid: d0cb61cdc5736ae4a8be5f02578ae671, type: 3}
+    SortingOrder: -50
+    SpeedFactor: 0.54
+    BaseAlpha: 0.35
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_0003_6
+    Sprite: {fileID: 21300000, guid: 197e2d029599a5b4988a557732332497, type: 3}
+    SortingOrder: -40
+    SpeedFactor: 0.66
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_0002_7
+    Sprite: {fileID: 21300000, guid: 83dd8b5418449244d8eb2a4fb9d60506, type: 3}
+    SortingOrder: -30
+    SpeedFactor: 0.78
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_0001_8
+    Sprite: {fileID: 21300000, guid: bc80cd0e86d806b47912beacb91bee73, type: 3}
+    SortingOrder: -20
+    SpeedFactor: 0.9
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_0000_9
+    Sprite: {fileID: 21300000, guid: 6a272b55741ee354a830478cdcdcc6ad, type: 3}
+    SortingOrder: -10
+    SpeedFactor: 1
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  livingProps: []
+  customBehaviorType: 
+  bgmClip: {fileID: 8300000, guid: 4ff41e48f2e876542984315bf574528e, type: 3}
+  bgmVolume: 1
+  ambientClip: {fileID: 8300000, guid: df5ad98678e760d48880e1f13a73fe8c, type: 3}
+  ambientVolume: 1

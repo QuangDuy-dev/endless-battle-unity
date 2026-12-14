@@ -1,0 +1,36 @@
+{
+  "assetName": "Eq_WoodenBuckler",
+  "equipmentId": "eq_wooden_buckler",
+  "equipmentName": "Khiên Tròn Gỗ",
+  "description": "Mục tiêu: Bản thân.\nHiệu ứng: Tạo 1 lớp giáp ảo bằng 10% Máu Tối Đa (MaxHP) trong 5s (Hồi chiêu 7s). Đồng thời cấp kháng nguyên tố theo hệ của khiên.",
+  "category": "Defense",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 1,
+  "requiredLevel": 1,
+  "primaryStatType": "MaxHP",
+  "primaryBase": 70,
+  "primaryPerLevel": 14,
+  "iconPath": "Assets/Sprites/UI/Items/shield.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    { "assetName": "Impact_WoodenBucklerShield", "kind": "ApplyState", "stateAsset": "State_Shield", "duration": 5.0, "magnitude": 0.10, "chance": 100, "isPercentage": true }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_WoodenBucklerGuard",
+    "skillId": "sk_wooden_buckler_guard",
+    "skillName": "Vòm Giáp Ảo",
+    "description": "Tạo lớp giáp ảo bằng 10% MaxHP trong 5s.",
+    "category": "Defense",
+    "weight": 1,
+    "castDuration": 0.4,
+    "cooldown": 7.0,
+    "hitCount": 1,
+    "filterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "impactAssets": ["Impact_WoodenBucklerShield"],
+    "vabAsset": "VAB_ShieldDomeFull",
+    "iconPath": "Assets/Sprites/UI/Items/shield.png"
+  }
+}

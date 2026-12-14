@@ -1,0 +1,886 @@
+{
+  "states": [
+    {
+      "assetName": "State_Stun",
+      "kind": "Stun",
+      "stateId": "state_stun",
+      "stateName": "Stunned",
+      "isDebuff": true,
+      "maxStacks": 1
+    },
+    {
+      "assetName": "State_Freeze",
+      "kind": "Freeze",
+      "stateId": "state_freeze",
+      "stateName": "Frozen",
+      "isDebuff": true,
+      "maxStacks": 1
+    },
+    {
+      "assetName": "State_BurnDoT",
+      "kind": "Dot",
+      "stateId": "state_burn",
+      "stateName": "Burning",
+      "isDebuff": true,
+      "maxStacks": 3,
+      "tickValue": 18,
+      "tickInterval": 1,
+      "damageType": "Magic",
+      "element": "Fire"
+    },
+    {
+      "assetName": "State_PoisonDoT",
+      "kind": "Dot",
+      "stateId": "state_poison",
+      "stateName": "Poisoned",
+      "isDebuff": true,
+      "maxStacks": 3,
+      "tickValue": 15,
+      "tickInterval": 1,
+      "damageType": "Magic",
+      "element": "Nature"
+    },
+    {
+      "assetName": "State_Shield",
+      "kind": "Shield",
+      "stateId": "state_shield",
+      "stateName": "Shielded",
+      "isDebuff": false,
+      "maxStacks": 1
+    },
+    {
+      "assetName": "State_MeteorTrueDamageCharge",
+      "kind": "MeteorTrueDamageCharge",
+      "stateId": "state_meteor_true_dmg",
+      "stateName": "Meteor True Damage",
+      "isDebuff": false,
+      "maxStacks": 1,
+      "thresholdHits": 5,
+      "bonusTrueDamage": 25
+    }
+  ],
+  "filters": [
+    {
+      "assetName": "Filter_FrontmostEnemy",
+      "kind": "FrontmostEnemy"
+    },
+    {
+      "assetName": "Filter_AllEnemies",
+      "kind": "AllEnemies"
+    },
+    {
+      "assetName": "Filter_Random1Enemy",
+      "kind": "RandomEnemies",
+      "targetCount": 1
+    },
+    {
+      "assetName": "Filter_Random2Enemies",
+      "kind": "RandomEnemies",
+      "targetCount": 2
+    },
+    {
+      "assetName": "Filter_Random3Enemies",
+      "kind": "RandomEnemies",
+      "targetCount": 3
+    },
+    {
+      "assetName": "Filter_Self",
+      "kind": "Self"
+    },
+    {
+      "assetName": "Filter_LowestHpAlly",
+      "kind": "LowestHpAlly"
+    },
+    {
+      "assetName": "Filter_GroundOnly",
+      "kind": "TierRestricted",
+      "allowGround": true,
+      "allowHigh": false,
+      "allowSuperHigh": false
+    },
+    {
+      "assetName": "Filter_GroundAndHigh",
+      "kind": "TierRestricted",
+      "allowGround": true,
+      "allowHigh": true,
+      "allowSuperHigh": false
+    },
+    {
+      "assetName": "Filter_FrontmostGround",
+      "kind": "PriorityTarget",
+      "priorityMode": "FrontmostGroundOnly"
+    },
+    {
+      "assetName": "Filter_HighestFarthest",
+      "kind": "PriorityTarget",
+      "priorityMode": "HighestThenFarthest"
+    },
+    {
+      "assetName": "Filter_GroundFrontAndBehind",
+      "kind": "SlotRule",
+      "slotSelectionMode": "FrontmostAndBehind"
+    },
+    {
+      "assetName": "Filter_GroundFrontAndAbove",
+      "kind": "SlotRule",
+      "slotSelectionMode": "FrontmostAndDirectlyAbove"
+    },
+    {
+      "assetName": "Filter_GroundHighSplash",
+      "kind": "SlotRule",
+      "slotSelectionMode": "FrontmostWithSplash"
+    }
+  ],
+  "deliveries": [
+    {
+      "assetName": "Delivery_ProjectileFlight",
+      "kind": "ProjectileFlight"
+    },
+    {
+      "assetName": "Delivery_RadialBlast",
+      "kind": "RadialBlast"
+    },
+    {
+      "assetName": "Delivery_SkyStrikeSequential",
+      "kind": "SkyStrikeSequential"
+    },
+    {
+      "assetName": "Delivery_SummonMinion",
+      "kind": "SummonMinion"
+    },
+    {
+      "assetName": "Delivery_InstantAura",
+      "kind": "InstantAura"
+    },
+    {
+      "assetName": "Delivery_MeleeDash",
+      "kind": "MeleeDash"
+    },
+    {
+      "assetName": "Delivery_Projectile",
+      "kind": "Projectile"
+    },
+    {
+      "assetName": "Delivery_OverheadDrop",
+      "kind": "OverheadDrop"
+    }
+  ],
+  "impacts": [
+    {
+      "assetName": "Impact_Slash",
+      "kind": "Damage",
+      "multiplier": 1.15,
+      "damageType": "Physical",
+      "element": "None"
+    },
+    {
+      "assetName": "Impact_OrcAxe",
+      "kind": "Damage",
+      "multiplier": 1,
+      "damageType": "Physical",
+      "element": "None"
+    },
+    {
+      "assetName": "Impact_OrcRage",
+      "kind": "Damage",
+      "multiplier": 1.25,
+      "damageType": "Physical",
+      "element": "Fire"
+    },
+    {
+      "assetName": "Impact_DemonFire",
+      "kind": "Damage",
+      "multiplier": 1.15,
+      "damageType": "Magic",
+      "element": "Fire"
+    },
+    {
+      "assetName": "Impact_DemonBolt",
+      "kind": "Damage",
+      "multiplier": 1.1,
+      "damageType": "Magic",
+      "element": "Lightning"
+    },
+    {
+      "assetName": "Impact_GargoyleDive",
+      "kind": "Damage",
+      "multiplier": 1.2,
+      "damageType": "Physical",
+      "element": "Earth"
+    },
+    {
+      "assetName": "Impact_BossNova",
+      "kind": "Damage",
+      "multiplier": 1.4,
+      "damageType": "Magic",
+      "element": "Fire"
+    },
+    {
+      "assetName": "Impact_ApplyBurn",
+      "kind": "ApplyState",
+      "stateAsset": "State_BurnDoT",
+      "duration": 4,
+      "magnitude": 18,
+      "chance": 80,
+      "isPercentage": false
+    },
+    {
+      "assetName": "Impact_ApplyStun",
+      "kind": "ApplyState",
+      "stateAsset": "State_Stun",
+      "duration": 1.5,
+      "magnitude": 1,
+      "chance": 50,
+      "isPercentage": false
+    }
+  ],
+  "vabs": [
+    {
+      "assetName": "VAB_PhysicalSlash",
+      "animTrigger": "Attack01",
+      "castVfxId": "slash_physical",
+      "projectileVfxId": "",
+      "impactVfxId": "hit_spark",
+      "element": "None",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.04,
+      "deliveryVfxSetId": "SwordSlash",
+      "startAnchor": "FirstTarget",
+      "endAnchor": "FirstTarget",
+      "vfxScale": 1.45
+    },
+    {
+      "assetName": "VAB_Fire",
+      "animTrigger": "Attack02",
+      "castVfxId": "fire_burst",
+      "projectileVfxId": "fire_burst",
+      "impactVfxId": "fire_burst",
+      "element": "Fire",
+      "tintHex": "#FF6126",
+      "hitStop": 0.06,
+      "deliveryVfxSetId": ""
+    },
+    {
+      "assetName": "VAB_Earth",
+      "animTrigger": "Attack02",
+      "castVfxId": "earth_slam",
+      "projectileVfxId": "",
+      "impactVfxId": "earth_slam",
+      "element": "Earth",
+      "tintHex": "#D99438",
+      "hitStop": 0.06,
+      "deliveryVfxSetId": ""
+    },
+    {
+      "assetName": "VAB_Electric",
+      "animTrigger": "Attack01",
+      "castVfxId": "electric_chain",
+      "projectileVfxId": "electric_chain",
+      "impactVfxId": "electric_chain",
+      "element": "Lightning",
+      "tintHex": "#FFEB40",
+      "hitStop": 0.05,
+      "deliveryVfxSetId": "ThunderSkyStrike"
+    },
+    {
+      "assetName": "VAB_BossBlood",
+      "animTrigger": "Attack02",
+      "castVfxId": "blood_nova",
+      "projectileVfxId": "",
+      "impactVfxId": "fire_burst",
+      "element": "Fire",
+      "tintHex": "#D91A33",
+      "hitStop": 0.08,
+      "deliveryVfxSetId": "ThunderSkyStrike"
+    },
+    {
+      "assetName": "VAB_ShieldDomeFull",
+      "animTrigger": "Attack02",
+      "castVfxId": "shield_aura",
+      "projectileVfxId": "",
+      "impactVfxId": "shield_aura",
+      "element": "None",
+      "tintHex": "#66D9FF",
+      "hitStop": 0.02,
+      "deliveryVfxSetId": "ShieldDomeFull",
+      "startAnchor": "CasterFeet",
+      "endAnchor": "CasterFeet",
+      "vfxScale": 1.75
+    },
+    {
+      "assetName": "VAB_HunterArrow",
+      "animTrigger": "Attack01",
+      "castVfxId": "arrow_shot",
+      "projectileVfxId": "arrow_shot",
+      "impactVfxId": "hit_spark",
+      "element": "None",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.03,
+      "deliveryVfxSetId": "HunterArrow",
+      "startAnchor": "DefaultByDelivery",
+      "endAnchor": "DefaultByDelivery",
+      "vfxScale": 1.35
+    },
+    {
+      "assetName": "VAB_GreatswordSweep",
+      "animTrigger": "Attack02",
+      "castVfxId": "slash_physical",
+      "projectileVfxId": "",
+      "impactVfxId": "hit_spark",
+      "element": "None",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.05,
+      "deliveryVfxSetId": "GreatswordSweep",
+      "startAnchor": "TargetClusterCenter",
+      "endAnchor": "TargetClusterCenter",
+      "vfxScale": 1.55,
+      "additionalPhases": [
+        {
+          "vfxSetId": "GreatswordCleave",
+          "anchor": "FirstTargetFeet",
+          "delayNormalized": 0.52,
+          "scaleMultiplier": 1
+        }
+      ]
+    },
+    {
+      "assetName": "VAB_GreatswordCleave",
+      "animTrigger": "Attack02",
+      "castVfxId": "slash_physical",
+      "projectileVfxId": "",
+      "impactVfxId": "hit_spark",
+      "element": "None",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.07,
+      "deliveryVfxSetId": "GreatswordCleave",
+      "startAnchor": "FirstTargetFeet",
+      "endAnchor": "FirstTargetFeet",
+      "vfxScale": 1.55
+    },
+    {
+      "assetName": "VAB_MagicPillar",
+      "animTrigger": "Attack02",
+      "castVfxId": "fire_burst",
+      "projectileVfxId": "",
+      "impactVfxId": "fire_burst",
+      "element": "None",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.06,
+      "deliveryVfxSetId": "MagicPillar",
+      "startAnchor": "FirstTargetFeet",
+      "endAnchor": "FirstTargetFeet",
+      "vfxScale": 1.75
+    },
+    {
+      "assetName": "VAB_DaggerFlurry",
+      "animTrigger": "Attack01",
+      "castVfxId": "slash_physical",
+      "projectileVfxId": "",
+      "impactVfxId": "hit_spark",
+      "element": "None",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.03,
+      "deliveryVfxSetId": "DaggerFlurry",
+      "startAnchor": "FirstTarget",
+      "endAnchor": "FirstTarget",
+      "vfxScale": 1.45
+    },
+    {
+      "assetName": "VAB_MagicBolt",
+      "animTrigger": "Attack01",
+      "castVfxId": "electric_chain",
+      "projectileVfxId": "electric_chain",
+      "impactVfxId": "hit_spark",
+      "element": "None",
+      "tintHex": "#C084FC",
+      "hitStop": 0.04,
+      "deliveryVfxSetId": "MagicBolt",
+      "startAnchor": "DefaultByDelivery",
+      "endAnchor": "DefaultByDelivery",
+      "vfxScale": 1.35
+    },
+    {
+      "assetName": "VAB_HealAura",
+      "animTrigger": "Attack02",
+      "castVfxId": "shield_aura",
+      "projectileVfxId": "",
+      "impactVfxId": "shield_aura",
+      "element": "None",
+      "tintHex": "#6EE7B7",
+      "hitStop": 0.02,
+      "deliveryVfxSetId": "HealAura",
+      "startAnchor": "CasterFeet",
+      "endAnchor": "CasterFeet",
+      "vfxScale": 1.85
+    },
+    {
+      "assetName": "VAB_PoisonSplash",
+      "animTrigger": "Attack01",
+      "castVfxId": "arrow_shot",
+      "projectileVfxId": "arrow_shot",
+      "impactVfxId": "hit_spark",
+      "element": "None",
+      "tintHex": "#84CC16",
+      "hitStop": 0.03,
+      "deliveryVfxSetId": "PoisonSplash",
+      "startAnchor": "FirstTargetFeet",
+      "endAnchor": "FirstTargetFeet",
+      "vfxScale": 1.45
+    },
+    {
+      "assetName": "VAB_SpearThrust",
+      "animTrigger": "Attack01",
+      "castVfxId": "slash_physical",
+      "projectileVfxId": "",
+      "impactVfxId": "hit_spark",
+      "element": "None",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.05,
+      "deliveryVfxSetId": "SpearThrust",
+      "startAnchor": "TargetClusterCenter",
+      "endAnchor": "TargetClusterCenter",
+      "vfxScale": 1.6
+    },
+    {
+      "assetName": "VAB_ScytheReap",
+      "animTrigger": "Attack02",
+      "castVfxId": "slash_physical",
+      "projectileVfxId": "",
+      "impactVfxId": "hit_spark",
+      "element": "None",
+      "tintHex": "#A855F7",
+      "hitStop": 0.06,
+      "deliveryVfxSetId": "ScytheReap",
+      "startAnchor": "TargetClusterCenter",
+      "endAnchor": "TargetClusterCenter",
+      "vfxScale": 1.55
+    },
+    {
+      "assetName": "VAB_ReflectShield",
+      "animTrigger": "Attack02",
+      "castVfxId": "shield_aura",
+      "projectileVfxId": "",
+      "impactVfxId": "shield_aura",
+      "element": "None",
+      "tintHex": "#FDE047",
+      "hitStop": 0.03,
+      "deliveryVfxSetId": "ReflectShield",
+      "startAnchor": "CasterCenter",
+      "endAnchor": "CasterCenter",
+      "vfxScale": 1.8
+    },
+    {
+      "assetName": "VAB_FrostBurst",
+      "animTrigger": "Attack02",
+      "castVfxId": "electric_chain",
+      "projectileVfxId": "electric_chain",
+      "impactVfxId": "hit_spark",
+      "element": "None",
+      "tintHex": "#67E8F9",
+      "hitStop": 0.05,
+      "deliveryVfxSetId": "FrostBurst",
+      "startAnchor": "FirstTarget",
+      "endAnchor": "FirstTarget",
+      "vfxScale": 1.55
+    },
+    {
+      "assetName": "VAB_BossDragonTalon",
+      "animTrigger": "Attack01",
+      "castVfxId": "electric_chain",
+      "projectileVfxId": "",
+      "impactVfxId": "hit_spark",
+      "element": "Lightning",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.05,
+      "deliveryVfxSetId": "BossDragonTalon",
+      "startAnchor": "FirstTarget",
+      "endAnchor": "FirstTarget",
+      "vfxScale": 1.65
+    },
+    {
+      "assetName": "VAB_BossDragonBreath",
+      "animTrigger": "Attack02",
+      "castVfxId": "electric_chain",
+      "projectileVfxId": "",
+      "impactVfxId": "hit_spark",
+      "element": "Lightning",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.06,
+      "deliveryVfxSetId": "BossDragonBreath",
+      "startAnchor": "TargetClusterCenter",
+      "endAnchor": "TargetClusterCenter",
+      "vfxScale": 1.85
+    },
+    {
+      "assetName": "VAB_BossDragonCataclysm",
+      "animTrigger": "Attack02",
+      "castVfxId": "electric_chain",
+      "projectileVfxId": "",
+      "impactVfxId": "hit_spark",
+      "element": "Lightning",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.08,
+      "deliveryVfxSetId": "BossDragonCataclysmP1",
+      "startAnchor": "FirstTargetFeet",
+      "endAnchor": "FirstTargetFeet",
+      "vfxScale": 2,
+      "additionalPhases": [
+        {
+          "vfxSetId": "BossDragonCataclysmP2",
+          "anchor": "FirstTargetFeet",
+          "delayNormalized": 0.55,
+          "scaleMultiplier": 1.05
+        }
+      ]
+    },
+    {
+      "assetName": "VAB_BossDragonScale",
+      "animTrigger": "Attack02",
+      "castVfxId": "shield_aura",
+      "projectileVfxId": "",
+      "impactVfxId": "shield_aura",
+      "element": "Lightning",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.03,
+      "deliveryVfxSetId": "BossDragonScale",
+      "startAnchor": "CasterCenter",
+      "endAnchor": "CasterCenter",
+      "vfxScale": 2.1
+    },
+    {
+      "assetName": "VAB_BossDragonAegis",
+      "animTrigger": "Attack02",
+      "castVfxId": "shield_aura",
+      "projectileVfxId": "",
+      "impactVfxId": "shield_aura",
+      "element": "Lightning",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.04,
+      "deliveryVfxSetId": "BossDragonAegis",
+      "startAnchor": "CasterFeet",
+      "endAnchor": "CasterFeet",
+      "vfxScale": 2.15
+    },
+    {
+      "assetName": "VAB_BossDragonCore",
+      "animTrigger": "Attack02",
+      "castVfxId": "electric_chain",
+      "projectileVfxId": "",
+      "impactVfxId": "hit_spark",
+      "element": "Lightning",
+      "tintHex": "#FFFFFF",
+      "hitStop": 0.03,
+      "deliveryVfxSetId": "BossDragonCore",
+      "startAnchor": "CasterCenter",
+      "endAnchor": "CasterCenter",
+      "vfxScale": 1.9
+    },
+    {
+      "assetName": "VAB_BossGolemFist",
+      "vfxSetId": "BossGolemFist",
+      "vfxAnchor": "TargetCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossGolemQuake",
+      "vfxSetId": "BossGolemQuake",
+      "vfxAnchor": "TargetFeet",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossGolemMeteor",
+      "vfxSetId": "BossGolemMeteorP1",
+      "vfxAnchor": "TargetCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.25,
+      "additionalHitPhases": [
+        {
+          "vfxSetId": "BossGolemMeteorP2",
+          "anchor": "TargetFeet",
+          "hitIndex": 1
+        }
+      ]
+    },
+    {
+      "assetName": "VAB_BossGolemBasalt",
+      "vfxSetId": "BossGolemBasalt",
+      "vfxAnchor": "CasterCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossGolemFurnace",
+      "vfxSetId": "BossGolemFurnace",
+      "vfxAnchor": "CasterCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossGolemCore",
+      "vfxSetId": "BossGolemCore",
+      "vfxAnchor": "CasterCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossHydraFang",
+      "vfxSetId": "BossHydraFang",
+      "vfxAnchor": "TargetCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossHydraSpout",
+      "vfxSetId": "BossHydraSpout",
+      "vfxAnchor": "TargetFeet",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossHydraDeluge",
+      "vfxSetId": "BossHydraDelugeP1",
+      "vfxAnchor": "TargetCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.25,
+      "additionalHitPhases": [
+        {
+          "vfxSetId": "BossHydraDelugeP2",
+          "anchor": "TargetFeet",
+          "hitIndex": 1
+        }
+      ]
+    },
+    {
+      "assetName": "VAB_BossHydraScale",
+      "vfxSetId": "BossHydraScale",
+      "vfxAnchor": "CasterCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossHydraRegen",
+      "vfxSetId": "BossHydraRegen",
+      "vfxAnchor": "CasterCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossHydraVenom",
+      "vfxSetId": "BossHydraVenom",
+      "vfxAnchor": "CasterCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossOrcAxe",
+      "vfxSetId": "BossOrcAxe",
+      "vfxAnchor": "TargetCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossOrcFrenzy",
+      "vfxSetId": "BossOrcFrenzy",
+      "vfxAnchor": "TargetCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossOrcSunder",
+      "vfxSetId": "BossOrcSunderP1",
+      "vfxAnchor": "TargetCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.25,
+      "additionalHitPhases": [
+        {
+          "vfxSetId": "BossOrcSunderP2",
+          "anchor": "TargetFeet",
+          "hitIndex": 1
+        }
+      ]
+    },
+    {
+      "assetName": "VAB_BossOrcShield",
+      "vfxSetId": "BossOrcShield",
+      "vfxAnchor": "CasterCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossOrcWarcry",
+      "vfxSetId": "BossOrcWarcry",
+      "vfxAnchor": "CasterCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossOrcBanner",
+      "vfxSetId": "BossOrcBanner",
+      "vfxAnchor": "CasterFeet",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossLichBolt",
+      "vfxSetId": "BossLichBolt",
+      "vfxAnchor": "TargetCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossLichGrasp",
+      "vfxSetId": "BossLichGrasp",
+      "vfxAnchor": "TargetFeet",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossLichDoom",
+      "vfxSetId": "BossLichDoomP1",
+      "vfxAnchor": "TargetCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.25,
+      "additionalHitPhases": [
+        {
+          "vfxSetId": "BossLichDoomP2",
+          "anchor": "TargetFeet",
+          "hitIndex": 1
+        }
+      ]
+    },
+    {
+      "assetName": "VAB_BossLichWard",
+      "vfxSetId": "BossLichWard",
+      "vfxAnchor": "CasterCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossLichPhylactery",
+      "vfxSetId": "BossLichPhylactery",
+      "vfxAnchor": "CasterCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_BossLichSeal",
+      "vfxSetId": "BossLichSeal",
+      "vfxAnchor": "TargetCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.1
+    },
+    {
+      "assetName": "VAB_TwinBeamGrimoire",
+      "vfxSetId": "TwinBeamHorizontal",
+      "vfxAnchor": "TargetCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.14,
+      "additionalHitPhases": [
+        {
+          "vfxSetId": "TwinBeamVertical",
+          "anchor": "TargetFeet",
+          "hitIndex": 1
+        }
+      ]
+    },
+    {
+      "assetName": "VAB_CataclysmStunSeal",
+      "vfxSetId": "CataclysmStunSeal",
+      "vfxAnchor": "TargetCenter",
+      "sfxName": "sfx_hit",
+      "screenShakeIntensity": 0.3
+    }
+  ],
+  "talents": [
+    {
+      "assetName": "Talent_GlobalCDR",
+      "id": "talent_cdr",
+      "name": "Swift Channelling",
+      "description": "Reduces global cooldown of all skills by 2% per level.",
+      "statType": "GlobalCDR",
+      "valPerLevel": 2,
+      "maxLevel": 15,
+      "cost": 1,
+      "iconPath": "Assets/Sprites/UI/SkillTree/feather.png"
+    },
+    {
+      "assetName": "Talent_Lifesteal",
+      "id": "talent_lifesteal",
+      "name": "Vampiric Touch",
+      "description": "Restores HP equal to 1.5% of Final Damage dealt per level.",
+      "statType": "Lifesteal",
+      "valPerLevel": 1.5,
+      "maxLevel": 10,
+      "cost": 1,
+      "iconPath": "Assets/Sprites/UI/SkillTree/ruby.png"
+    },
+    {
+      "assetName": "Talent_PhysicalPen",
+      "id": "talent_p_pen",
+      "name": "Sundering Strike",
+      "description": "Ignores 3% of enemy Physical Defense per level.",
+      "statType": "PhysicalPenetration",
+      "valPerLevel": 3,
+      "maxLevel": 10,
+      "cost": 1,
+      "iconPath": "Assets/Sprites/UI/SkillTree/sword.png"
+    },
+    {
+      "assetName": "Talent_MagicPen",
+      "id": "talent_m_pen",
+      "name": "Arcane Pierce",
+      "description": "Ignores 3% of enemy Magic Defense per level.",
+      "statType": "MagicPenetration",
+      "valPerLevel": 3,
+      "maxLevel": 10,
+      "cost": 1,
+      "iconPath": "Assets/Sprites/UI/SkillTree/crystal.png"
+    },
+    {
+      "assetName": "Talent_DamageAmp",
+      "id": "talent_dmg_amp",
+      "name": "Battle Mastery",
+      "description": "Increases all Final Damage dealt by 2.5% per level.",
+      "statType": "DamageAmpPercent",
+      "valPerLevel": 2.5,
+      "maxLevel": 10,
+      "cost": 1,
+      "iconPath": "Assets/Sprites/UI/SkillTree/diamond.png"
+    },
+    {
+      "assetName": "Talent_DamageRed",
+      "id": "talent_dmg_red",
+      "name": "Iron Resolve",
+      "description": "Reduces all incoming damage by 2% per level.",
+      "statType": "DamageReductionPercent",
+      "valPerLevel": 2,
+      "maxLevel": 10,
+      "cost": 1,
+      "iconPath": "Assets/Sprites/UI/SkillTree/shield.png"
+    },
+    {
+      "assetName": "Talent_MaxWeight",
+      "id": "talent_weight",
+      "name": "Titan's Belt",
+      "description": "Expands Equipment Weight Capacity by +2W per level.",
+      "statType": "MaxWeightCapacity",
+      "valPerLevel": 2,
+      "maxLevel": 10,
+      "cost": 1,
+      "iconPath": "Assets/Sprites/UI/SkillTree/gold_chest.png"
+    },
+    {
+      "assetName": "Talent_EquipSlot",
+      "id": "talent_equip_slot",
+      "name": "Chain Expansion",
+      "description": "Unlocks +1 Equipment Chain Slot (3 up to 24 max).",
+      "statType": "MaxEquipmentSlots",
+      "valPerLevel": 1,
+      "maxLevel": 21,
+      "cost": 1,
+      "iconPath": "Assets/Sprites/UI/SkillTree/scroll.png"
+    }
+  ]
+}

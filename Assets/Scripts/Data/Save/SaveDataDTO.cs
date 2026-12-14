@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using Newtonsoft.Json;
 
 namespace EndlessBattle.Data.Save
 {
@@ -26,9 +27,17 @@ namespace EndlessBattle.Data.Save
         public int Level;
         public int Category;
         public int ElementalType;
+        [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
+        public List<int> AdditionalElementalTypes;
         public int Weight;
         public float PrimaryStatValue;
         public List<SubStatDTO> SubStats = new List<SubStatDTO>();
+        [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
+        public int? ItemKind { get; set; }
+        [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
+        public string ItemAssetId;
+        [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
+        public int? Quantity { get; set; }
     }
 
     [Serializable]
@@ -55,6 +64,8 @@ namespace EndlessBattle.Data.Save
         public int CurrentWave = 1;
         public int HighestRoundReached = 1;
         public int HighestWaveReached = 1;
+        [JsonProperty(NullValueHandling = NullValueHandling.Ignore)]
+        public List<string> ClearedDungeonIds;
     }
 
     [Serializable]

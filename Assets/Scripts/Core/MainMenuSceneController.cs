@@ -45,6 +45,7 @@ namespace EndlessBattle.Core
             if (settingsPanel != null) settingsPanel.SetActive(false);
             RefreshSlots();
             SelectSlot(0);
+            EndlessBattle.Visuals.ProceduralAudioService.Instance?.PlayMainMenuBgm();
         }
 
         private void BindUI()
@@ -118,14 +119,14 @@ namespace EndlessBattle.Core
         {
             SaveSlotSelection.SelectedSlotIndex = selectedSlot;
             SaveSlotSelection.IsNewGame = false;
-            SceneManager.LoadScene(gameplaySceneName);
+            SceneTransitionManager.LoadScene(gameplaySceneName);
         }
 
         public void OnClickNewGame()
         {
             SaveSlotSelection.SelectedSlotIndex = selectedSlot;
             SaveSlotSelection.IsNewGame = true;
-            SceneManager.LoadScene(gameplaySceneName);
+            SceneTransitionManager.LoadScene(gameplaySceneName);
         }
 
         public void OnClickOpenSettings()

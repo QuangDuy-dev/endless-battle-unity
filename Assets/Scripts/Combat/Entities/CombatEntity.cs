@@ -26,6 +26,8 @@ namespace EndlessBattle.Combat.Entities
         [SerializeField] private int slotIndex = 1;
         [SerializeField] private BodySize bodySize = BodySize.Size1x1;
         [SerializeField] private ElementalType elementalType = ElementalType.None;
+        private readonly System.Collections.Generic.List<int> occupiedSlotIndices = new System.Collections.Generic.List<int>(4);
+        private readonly System.Collections.Generic.List<SlotTier> occupiedTiers = new System.Collections.Generic.List<SlotTier>(3);
 
         [Header("Stats")]
         [SerializeField] private CharacterStats baseStats = new CharacterStats();
@@ -35,6 +37,11 @@ namespace EndlessBattle.Combat.Entities
         [SerializeField] private CharacterStats totalStats = new CharacterStats();
 
         public MonsterDataSO MonsterData { get; private set; }
+        public int ScaledExpReward { get; private set; }
+        public int ScaledGoldReward { get; private set; }
+        public int BonusEnemyWeight { get; private set; }
+        public int BonusEnemySlots { get; private set; }
+        private int customMaxWeightOverride;
 
         public string EntityId => entityId;
         public string EntityName => entityName;
@@ -45,10 +52,71 @@ namespace EndlessBattle.Combat.Entities
         public SlotTier CurrentTier { get => currentTier; set => currentTier = value; }
         public int SlotIndex { get => slotIndex; set => slotIndex = value; }
         public BodySize BodySize { get => bodySize; set => bodySize = value; }
+        public System.Collections.Generic.IReadOnlyList<int> OccupiedSlotIndices => occupiedSlotIndices;
+        public System.Collections.Generic.IReadOnlyList<SlotTier> OccupiedTiers => occupiedTiers;
         public ElementalType ElementalType { get => elementalType; set => elementalType = value; }
+
+        public void SetOccupiedFootprint(System.Collections.Generic.IReadOnlyList<int> slots, System.Collections.Generic.IReadOnlyList<SlotTier> tiers)
+        {
+            occupiedSlotIndices.Clear();
+            if (slots != null)
+            {
+                for (int i = 0; i < slots.Count; i++) occupiedSlotIndices.Add(slots[i]);
+            }
+
+            occupiedTiers.Clear();
+            if (tiers != null)
+            {
+                for (int i = 0; i < tiers.Count; i++)
+                {
+                    if (!occupiedTiers.Contains(tiers[i])) occupiedTiers.Add(tiers[i]);
+                }
+            }
+            if (occupiedTiers.Count > 0 && !occupiedTiers.Contains(currentTier))
+            {
+                currentTier = occupiedTiers[0];
+            }
+        }
+
+        public bool OccupiesTier(SlotTier tier)
+        {
+            if (currentTier == tier) return true;
+            for (int i = 0; i < occupiedTiers.Count; i++)
+            {
+                if (occupiedTiers[i] == tier) return true;
+            }
+            return false;
+        }
+
+        public void SmoothGlideTo(Vector3 targetWorldPos, float duration = 0.25f)
+        {
+            if (!Application.isPlaying || !gameObject.activeInHierarchy || duration <= 0.01f)
+            {
+                transform.position = targetWorldPos;
+                return;
+            }
+            StopCoroutine(nameof(GlideSlotRoutine));
+            StartCoroutine(GlideSlotRoutine(targetWorldPos, duration));
+        }
+
+        private System.Collections.IEnumerator GlideSlotRoutine(Vector3 targetWorldPos, float duration)
+        {
+            Vector3 start = transform.position;
+            float elapsed = 0f;
+            while (elapsed < duration)
+            {
+                elapsed += Time.deltaTime;
+                float t = Mathf.Clamp01(elapsed / duration);
+                float ease = 1f - (1f - t) * (1f - t);
+                transform.position = Vector3.Lerp(start, targetWorldPos, ease);
+                yield return null;
+            }
+            transform.position = targetWorldPos;
+        }
 
         public CharacterStats BaseStats => baseStats;
         public CharacterStats TalentStats => talentStats;
+        public int MonsterLevel { get; private set; } = 1;
         public CharacterStats EquipmentStats => equipmentStats;
         public CharacterStats StatusStats => statusStats;
         public CharacterStats TotalStats => totalStats;
@@ -57,12 +125,19 @@ namespace EndlessBattle.Combat.Entities
         private EquipmentLoadout loadout;
         private SkillQueueController skillQueue;
         private StatusEffectManager statusEffects;
+        private EntityVisualAnchors visualAnchors;
 
         public HealthComponent Health { get { if (health == null) EnsureComponents(); return health; } }
         public EquipmentLoadout Loadout { get { if (loadout == null) EnsureComponents(); return loadout; } }
         public SkillQueueController SkillQueue { get { if (skillQueue == null) EnsureComponents(); return skillQueue; } }
         public StatusEffectManager StatusEffects { get { if (statusEffects == null) EnsureComponents(); return statusEffects; } }
+        public EntityVisualAnchors VisualAnchors { get { if (visualAnchors == null) visualAnchors = GetComponent<EntityVisualAnchors>(); return visualAnchors; } }
         public BattleFieldManager BattleField { get; set; }
+
+        public Vector3 GetFeetPosition() => VisualAnchors != null ? VisualAnchors.GetFeetPosition() : transform.position;
+        public Vector3 GetCenterPosition() => VisualAnchors != null ? VisualAnchors.GetCenterPosition() : transform.position + Vector3.up * 0.75f;
+        public Vector3 GetHeadPosition() => VisualAnchors != null ? VisualAnchors.GetHeadPosition() : transform.position + Vector3.up * 1.5f;
+        public float GetVisualHeight() => VisualAnchors != null ? VisualAnchors.GetVisualHeight() : 1.5f;
 
         public event Action OnStatsChanged;
         public event Action<CombatEntity> OnEntityDied;
@@ -154,7 +229,20 @@ namespace EndlessBattle.Combat.Entities
             });
         }
 
-        public void InitializeAsEnemy(MonsterDataSO monsterData, BattleFieldManager field, int slotIdx)
+        public void InitializeAsEnemy(
+            MonsterDataSO monsterData,
+            BattleFieldManager field,
+            int slotIdx,
+            int roundIndex = 1,
+            int waveIndex = 1,
+            MonsterStatCurveSO statCurve = null,
+            float customHpMult = 1f,
+            float customAtkMult = 1f,
+            float customDefMult = 1f,
+            float customExpMult = 1f,
+            float customGoldMult = 1f,
+            int monsterLevel = 0,
+            int maxWeightOverride = 0)
         {
             EnsureComponents();
             MonsterData = monsterData;
@@ -167,18 +255,34 @@ namespace EndlessBattle.Combat.Entities
             bodySize = monsterData.BodySize;
             elementalType = monsterData.ElementalType;
             BattleField = field;
+            customMaxWeightOverride = Mathf.Max(0, maxWeightOverride);
 
-            baseStats.MaxHP = monsterData.BaseHP;
-            baseStats.PhysicalAttack = monsterData.BasePAtk;
-            baseStats.MagicAttack = monsterData.BaseMAtk;
-            baseStats.PhysicalDefense = monsterData.BasePDef;
-            baseStats.MagicDefense = monsterData.BaseMDef;
+            MonsterLevel = Mathf.Max(1, monsterLevel);
+            bool useLevelCurve = statCurve != null && monsterLevel > 0;
+            float hpMult = (useLevelCurve ? statCurve.GetHpMultiplierForLevel(monsterLevel) : (statCurve != null ? statCurve.GetHpMultiplier(roundIndex, waveIndex) : 1f)) * Mathf.Max(0.1f, customHpMult);
+            float atkMult = (useLevelCurve ? statCurve.GetAtkMultiplierForLevel(monsterLevel) : (statCurve != null ? statCurve.GetAtkMultiplier(roundIndex, waveIndex) : 1f)) * Mathf.Max(0.1f, customAtkMult);
+            float defMult = (useLevelCurve ? statCurve.GetDefMultiplierForLevel(monsterLevel) : (statCurve != null ? statCurve.GetDefMultiplier(roundIndex, waveIndex) : 1f)) * Mathf.Max(0.1f, customDefMult);
+            float expMult = (useLevelCurve ? statCurve.GetExpMultiplierForLevel(monsterLevel) : (statCurve != null ? statCurve.GetExpMultiplier(roundIndex, waveIndex) : 1f)) * Mathf.Max(0.1f, customExpMult);
+            float goldMult = (useLevelCurve ? statCurve.GetGoldMultiplierForLevel(monsterLevel) : (statCurve != null ? statCurve.GetGoldMultiplier(roundIndex, waveIndex) : 1f)) * Mathf.Max(0.1f, customGoldMult);
+            float cdScale = useLevelCurve ? statCurve.GetEnemyCooldownScaleForLevel(monsterLevel) : (statCurve != null ? statCurve.GetEnemyCooldownScale(roundIndex) : 1f);
+
+            BonusEnemyWeight = useLevelCurve ? statCurve.GetBonusEnemyWeightForLevel(monsterLevel) : (statCurve != null ? statCurve.GetBonusEnemyWeight(roundIndex) : 0);
+            BonusEnemySlots = useLevelCurve ? statCurve.GetBonusEnemySlotsForLevel(monsterLevel) : (statCurve != null ? statCurve.GetBonusEnemySlots(roundIndex) : 0);
+            ScaledExpReward = Mathf.Max(1, Mathf.RoundToInt(monsterData.ExpReward * expMult));
+            ScaledGoldReward = Mathf.Max(1, Mathf.RoundToInt(monsterData.GoldReward * goldMult));
+
+            baseStats.MaxHP = Mathf.Round(monsterData.BaseHP * hpMult);
+            baseStats.PhysicalAttack = monsterData.BasePAtk * atkMult;
+            baseStats.MagicAttack = monsterData.BaseMAtk * atkMult;
+            baseStats.PhysicalDefense = monsterData.BasePDef * defMult;
+            baseStats.MagicDefense = monsterData.BaseMDef * defMult;
 
             RecalculateStats();
             Health.Initialize(totalStats.MaxHP);
 
-            // Populate skills
+            // Populate default skills (overridden if Normal enemy drafts from Shared Equipment Pool)
             SkillQueue.Clear();
+            SkillQueue.CooldownMultiplier = monsterData.EnemyCooldownMultiplier * cdScale;
             for (int i = 0; i < monsterData.Skills.Count; i++)
             {
                 SkillQueue.RegisterSkill(monsterData.Skills[i]);
@@ -192,6 +296,64 @@ namespace EndlessBattle.Combat.Entities
             });
         }
 
+        public bool ApplySharedEquipmentPool(System.Collections.Generic.IReadOnlyList<EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO> pool)
+        {
+            if (isPlayerSide || MonsterData == null || MonsterData.EffectiveRole != MonsterRole.Normal)
+            {
+                return false;
+            }
+            if (pool == null || pool.Count == 0 || Loadout == null)
+            {
+                return false;
+            }
+
+            int totalWeightCap = customMaxWeightOverride > 0
+                ? customMaxWeightOverride
+                : MonsterData.MaxWeightCapacity + BonusEnemyWeight;
+            int effectiveWeightBonus = totalWeightCap - MonsterData.MaxWeightCapacity;
+            var drafted = EndlessBattle.Progression.Waves.EnemyLoadoutDrafter.DraftLoadout(
+                MonsterData,
+                pool,
+                currentTier,
+                null,
+                null,
+                effectiveWeightBonus,
+                BonusEnemySlots);
+            if (drafted.Count == 0)
+            {
+                return false;
+            }
+
+            int totalSlotCap = MonsterData.MaxEquipmentSlots + BonusEnemySlots;
+            Loadout.MaxWeightCapacity = totalWeightCap;
+            Loadout.MaxEquipmentSlots = Mathf.Max(totalSlotCap, drafted.Count);
+            Loadout.Clear();
+
+            for (int i = 0; i < drafted.Count; i++)
+            {
+                var d = drafted[i];
+                Loadout.Equip(
+                    d.Data,
+                    d.EffectiveElement,
+                    System.Guid.NewGuid().ToString("N"),
+                    1,
+                    d.EffectiveElements);
+            }
+
+            if (SkillQueue != null)
+            {
+                if (SkillQueue.AllRegisteredSkills.Count == 0)
+                {
+                    for (int i = 0; i < MonsterData.Skills.Count; i++)
+                    {
+                        SkillQueue.RegisterSkill(MonsterData.Skills[i]);
+                    }
+                }
+            }
+
+            return true;
+        }
+
         public void RecalculateStats()
         {
             totalStats.CopyFrom(baseStats);
@@ -199,11 +361,19 @@ namespace EndlessBattle.Combat.Entities
             totalStats.Add(equipmentStats);
             totalStats.Add(statusStats);
 
-            // Sync weight & equipment slot capacity from stats
+            // Sync weight & equipment slot capacity from stats (preserve monster caps + round bonus for drafted enemies)
             if (Loadout != null)
             {
-                Loadout.MaxWeightCapacity = totalStats.MaxWeightCapacity;
-                Loadout.MaxEquipmentSlots = Mathf.Clamp(totalStats.MaxEquipmentSlots, CharacterStats.MinMaxEquipmentSlots, CharacterStats.MaxMaxEquipmentSlots);
+                if (!isPlayerSide && MonsterData != null && MonsterData.EffectiveRole == MonsterRole.Normal)
+                {
+                    Loadout.MaxWeightCapacity = MonsterData.MaxWeightCapacity + BonusEnemyWeight;
+                    Loadout.MaxEquipmentSlots = MonsterData.MaxEquipmentSlots + BonusEnemySlots;
+                }
+                else
+                {
+                    Loadout.MaxWeightCapacity = totalStats.MaxWeightCapacity;
+                    Loadout.MaxEquipmentSlots = Mathf.Clamp(totalStats.MaxEquipmentSlots, CharacterStats.MinMaxEquipmentSlots, CharacterStats.MaxMaxEquipmentSlots);
+                }
             }
 
             OnStatsChanged?.Invoke();
@@ -214,17 +384,10 @@ namespace EndlessBattle.Combat.Entities
             if (element == ElementalType.None) return false;
             if (elementalType == element) return true;
 
-            // Defensive equipment with matching element grants resistance
-            if (Loadout != null)
+            // Defensive equipment with matching rolled/effective element grants resistance
+            if (Loadout != null && Loadout.HasDefensiveElement(element))
             {
-                var equipped = Loadout.EquippedItems;
-                for (int i = 0; i < equipped.Count; i++)
-                {
-                    if (equipped[i] != null && equipped[i].Category == EquipmentCategory.Defense && equipped[i].ElementalType == element)
-                    {
-                        return true;
-                    }
-                }
+                return true;
             }
 
             return false;
@@ -234,7 +397,7 @@ namespace EndlessBattle.Combat.Entities
         {
             if (SkillQueue != null && Loadout != null)
             {
-                SkillQueue.SyncWithLoadout(Loadout.GetGrantedSkills());
+                SkillQueue.SyncWithLoadout(Loadout.GetGrantedSkillEntries());
             }
         }
 

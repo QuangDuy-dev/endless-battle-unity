@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_BossGolemMeteor
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_boss_golem_meteor
+  equipmentName: "Thi\xEAn Th\u1EA1ch Di\u1EC7t L\u1EE5c \u0110\u1ECBa"
+  description: "[\u0110\u1ED9c quy\u1EC1n Boss Magma Golem - Tuy\u1EC7t K\u1EF9] 2 pha: Pha 1 r\u01A1i thi\xEAn th\u1EA1ch (130% MAtk), Pha 2 n\u1ED5 dung nham (160% PAtk) + g\xE2y Thi\xEAu \u0110\u1ED1t c\u1ED9ng d\u1ED3n \u0111\u1ED9c l\u1EADp."
+  icon: {fileID: 21300000, guid: ad9a8c57bcc258d4e84277d1b72568cc, type: 3}
+  ownerScope: 0
+  category: 2
+  elementalType: 1
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 4
+  requiredLevel: 1
+  primaryStat:
+    statType: 1
+    baseValue: 15
+    growthPerLevel: 3
+  grantedSkill: {fileID: 11400000, guid: 7c3499f02d3e41647817f2cae6975a3e, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

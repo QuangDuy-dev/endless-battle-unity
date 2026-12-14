@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50915796a43a3e9459f1030c791a9c27, type: 3}
+  m_Name: Monster_Hellhound
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
+  monsterId: mon_hellhound
+  monsterName: Hellhound
+  sprite: {fileID: 2188618249830053466, guid: 820c64ec4397c1d49a0ca2147b368aec, type: 3}
+  visualPrefab: {fileID: 4572128222982175919, guid: 15fd2e1355722ba4ba0f275abc552c4f, type: 3}
+  visualScaleMultiplier: 1
+  role: 0
+  coexistPolicy: 0
+  isBoss: 0
+  maxWeightCapacity: 6
+  maxEquipmentSlots: 4
+  enemyCooldownMultiplier: 1
+  equipmentDropChance: 0.06
+  bodySize: 0
+  customFootprint: {x: 0, y: 0}
+  preferredTier: 0
+  baseHP: 230
+  basePAtk: 34
+  baseMAtk: 16
+  basePDef: 16
+  baseMDef: 14
+  elementalType: 1
+  weaknessElementalType: 2
+  skills: []
+  expReward: 25
+  goldReward: 12
+  customBehaviorType: 

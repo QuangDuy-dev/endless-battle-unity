@@ -2,6 +2,9 @@ using System;
 using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.UI;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using EndlessBattle.Combat.Entities;
@@ -27,9 +30,14 @@ namespace EndlessBattle.UI.Windows
         [SerializeField] private Button bagTabButton;
         [SerializeField] private Button talentTabButton;
         [SerializeField] private Button settingsTabButton;
+        [SerializeField] private Button heroTabButton;
         [SerializeField] private GameObject bagTabPanel;
         [SerializeField] private GameObject talentTabPanel;
         [SerializeField] private GameObject settingsTabPanel;
+        [SerializeField] private GameObject heroTabPanel;
+
+        [Header("Hero Stats Tab")]
+        [SerializeField] private HeroStatsTabUI heroStatsTabUI;
 
         [Header("Bag & Boss Chest")]
         [SerializeField] private InventoryGridUI inventoryGridUI;
@@ -74,6 +82,7 @@ namespace EndlessBattle.UI.Windows
             if (bagTabButton != null) bagTabButton.onClick.AddListener(() => SelectTab(0));
             if (talentTabButton != null) talentTabButton.onClick.AddListener(() => SelectTab(1));
             if (settingsTabButton != null) settingsTabButton.onClick.AddListener(() => SelectTab(2));
+            if (heroTabButton != null) heroTabButton.onClick.AddListener(() => SelectTab(3));
             if (openBossChestButton != null) openBossChestButton.onClick.AddListener(OnClickOpenBossChest);
             if (manualSaveButton != null) manualSaveButton.onClick.AddListener(OnClickManualSave);
             if (pauseButton != null) pauseButton.onClick.AddListener(OnClickPause);
@@ -95,12 +104,12 @@ namespace EndlessBattle.UI.Windows
 
             CacheBaseTabPositions();
             SelectTab(0, playEffects: false);
-            UpdateLanguageLabel();
+            ApplyLocalization();
         }
 
         private void CacheBaseTabPositions()
         {
-            var tabs = new[] { bagTabButton, talentTabButton, settingsTabButton };
+            var tabs = new[] { bagTabButton, talentTabButton, settingsTabButton, heroTabButton };
             baseTabPositions = new Vector2[tabs.Length];
             for (int i = 0; i < tabs.Length; i++)
             {
@@ -127,6 +136,11 @@ namespace EndlessBattle.UI.Windows
             if (talentTreeUI != null && talents != null && progression != null)
             {
                 talentTreeUI.Bind(talents, progression);
+            }
+
+            if (heroStatsTabUI != null)
+            {
+                heroStatsTabUI.Refresh(boundHero, boundProgression, boundInventory);
             }
 
             if (boundProgression != null)
@@ -157,6 +171,7 @@ namespace EndlessBattle.UI.Windows
             RefreshSummaries();
             UpdateTabVisuals(activeTabIndex);
             ProceduralAudioService.Instance.PlayBookOpen();
+            ProceduralAudioService.Instance.SetModalDuck(true);
 
             if (modalAnimRoutine != null) StopCoroutine(modalAnimRoutine);
             modalAnimRoutine = StartCoroutine(AnimateBookOpen(true));
@@ -167,8 +182,18 @@ namespace EndlessBattle.UI.Windows
             if (bookModalRoot == null || !bookModalRoot.activeSelf) return;
 
             ProceduralAudioService.Instance.PlayPageFlip();
+            ProceduralAudioService.Instance.SetModalDuck(false);
             if (modalAnimRoutine != null) StopCoroutine(modalAnimRoutine);
             modalAnimRoutine = StartCoroutine(AnimateBookOpen(false));
+        }
+
+        private void OnDisable()
+        {
+            LocalizationManager.OnLanguageChanged -= ApplyLocalization;
+            if (Application.isPlaying && ProceduralAudioService.HasInstance)
+            {
+                ProceduralAudioService.Instance.SetModalDuck(false);
+            }
         }
 
         public void SelectTab(int tabIndex)
@@ -178,10 +203,11 @@ namespace EndlessBattle.UI.Windows
 
         private void SelectTab(int tabIndex, bool playEffects)
         {
-            activeTabIndex = Mathf.Clamp(tabIndex, 0, 2);
+            activeTabIndex = Mathf.Clamp(tabIndex, 0, 3);
             if (bagTabPanel != null) bagTabPanel.SetActive(activeTabIndex == 0);
             if (talentTabPanel != null) talentTabPanel.SetActive(activeTabIndex == 1);
             if (settingsTabPanel != null) settingsTabPanel.SetActive(activeTabIndex == 2);
+            if (heroTabPanel != null) heroTabPanel.SetActive(activeTabIndex == 3);
 
             UpdateTabVisuals(activeTabIndex);
             RefreshSummaries();
@@ -189,7 +215,13 @@ namespace EndlessBattle.UI.Windows
             if (playEffects && bookModalRoot != null && bookModalRoot.activeInHierarchy)
             {
                 ProceduralAudioService.Instance.PlayPageFlip();
-                GameObject activePanel = activeTabIndex == 0 ? bagTabPanel : (activeTabIndex == 1 ? talentTabPanel : settingsTabPanel);
+                GameObject activePanel = activeTabIndex switch
+                {
+                    0 => bagTabPanel,
+                    1 => talentTabPanel,
+                    2 => settingsTabPanel,
+                    _ => heroTabPanel
+                };
                 if (activePanel != null)
                 {
                     if (tabAnimRoutine != null) StopCoroutine(tabAnimRoutine);
@@ -202,10 +234,16 @@ namespace EndlessBattle.UI.Windows
         {
             if (bookTitleText != null)
             {
-                bookTitleText.text = selected == 0 ? "TRANG BỊ" : (selected == 1 ? "THIÊN PHÚ" : "CÀI ĐẶT");
+                bookTitleText.text = selected switch
+                {
+                    0 => LocalizationManager.Get("travelbook.tab_bag", "TRANG BỊ"),
+                    1 => LocalizationManager.Get("travelbook.tab_talent", "THIÊN PHÚ"),
+                    2 => LocalizationManager.Get("travelbook.tab_settings", "CÀI ĐẶT"),
+                    _ => LocalizationManager.Get("travelbook.tab_hero", "THÔNG TIN HERO")
+                };
             }
 
-            var tabs = new[] { bagTabButton, talentTabButton, settingsTabButton };
+            var tabs = new[] { bagTabButton, talentTabButton, settingsTabButton, heroTabButton };
             Color activeCol = new Color(1f, 0.96f, 0.82f, 1f);
             Color inactiveCol = new Color(0.76f, 0.65f, 0.52f, 1f);
 
@@ -294,21 +332,38 @@ namespace EndlessBattle.UI.Windows
             if (chainCapacityText != null && boundHero != null && boundHero.Loadout != null)
             {
                 int equipped = boundInventory != null ? boundInventory.EquippedItems.Count : boundHero.Loadout.EquippedItems.Count;
-                chainCapacityText.text = $"Chuỗi Trang Bị: {equipped}/{boundHero.Loadout.MaxEquipmentSlots} (Max 24)";
+                chainCapacityText.text = LocalizationManager.Format(
+                    "travelbook.chain_capacity",
+                    "Chuỗi Trang Bị: {0}/{1} (Max 24)",
+                    equipped,
+                    boundHero.Loadout.MaxEquipmentSlots);
             }
 
             if (heroStatsSummaryText != null && boundHero != null)
             {
                 var s = boundHero.TotalStats;
                 int maxSlots = boundHero.Loadout != null ? boundHero.Loadout.MaxEquipmentSlots : s.MaxEquipmentSlots;
-                heroStatsSummaryText.text =
-                    $"Máu Tối Đa: {s.MaxHP:F0}\n" +
-                    $"Công VL: {s.PhysicalAttack:F0} | Công Phép: {s.MagicAttack:F0}\n" +
-                    $"Thủ VL: {s.PhysicalDefense:F0} | Thủ Phép: {s.MagicDefense:F0}\n" +
-                    $"Chí Mạng: {s.CritRate:F1}% (STCM +{s.CritDamage:F0}%)\n" +
-                    $"Giảm Hồi Chiêu: {s.GlobalCDR:F1}% | Hút Máu: {s.Lifesteal:F1}%\n" +
-                    $"Xuyên VL/Phép: {s.PhysicalPenetrationPercent:F1}% / {s.MagicPenetrationPercent:F1}%\n" +
-                    $"Ô Trang Bị: {maxSlots}/24 | Tải Trọng: {s.MaxWeightCapacity}W";
+                heroStatsSummaryText.text = LocalizationManager.Format(
+                    "travelbook.stats_summary",
+                    "Máu Tối Đa: {0}\nCông VL: {1} | Công Phép: {2}\nThủ VL: {3} | Thủ Phép: {4}\nChí Mạng: {5}% (STCM +{6}%)\nGiảm Hồi Chiêu: {7}% | Hút Máu: {8}%\nXuyên VL/Phép: {9}% / {10}%\nÔ Trang Bị: {11}/24 | Tải Trọng: {12}W",
+                    s.MaxHP.ToString("F0"),
+                    s.PhysicalAttack.ToString("F0"),
+                    s.MagicAttack.ToString("F0"),
+                    s.PhysicalDefense.ToString("F0"),
+                    s.MagicDefense.ToString("F0"),
+                    s.CritRate.ToString("F1"),
+                    s.CritDamage.ToString("F0"),
+                    s.GlobalCDR.ToString("F1"),
+                    s.Lifesteal.ToString("F1"),
+                    s.PhysicalPenetrationPercent.ToString("F1"),
+                    s.MagicPenetrationPercent.ToString("F1"),
+                    maxSlots,
+                    s.MaxWeightCapacity);
+            }
+
+            if (heroStatsTabUI != null)
+            {
+                heroStatsTabUI.Refresh(boundHero, boundProgression, boundInventory);
             }
 
             if (boundProgression != null)
@@ -321,7 +376,7 @@ namespace EndlessBattle.UI.Windows
         {
             if (bossChestButtonText != null)
             {
-                bossChestButtonText.text = $"Mở Rương Boss ({count})";
+                bossChestButtonText.text = LocalizationManager.Format("travelbook.open_boss_chest", "Mở Rương Boss ({0})", count);
             }
             if (openBossChestButton != null)
             {
@@ -337,8 +392,8 @@ namespace EndlessBattle.UI.Windows
             if (bossChestResultText != null)
             {
                 bossChestResultText.text = reward.WishStarsAwarded > 0
-                    ? $"+{reward.GoldAwarded} Vàng & +{reward.WishStarsAwarded} Sao Ước Nguyện!"
-                    : $"+{reward.GoldAwarded} Vàng!";
+                    ? LocalizationManager.Format("travelbook.boss_chest_reward_both", "+{0} Vàng & +{1} Sao Ước Nguyện!", reward.GoldAwarded, reward.WishStarsAwarded)
+                    : LocalizationManager.Format("travelbook.boss_chest_reward_gold", "+{0} Vàng!", reward.GoldAwarded);
             }
             RefreshSummaries();
         }
@@ -348,7 +403,7 @@ namespace EndlessBattle.UI.Windows
             OnManualSaveRequested?.Invoke();
             if (saveFeedbackText != null)
             {
-                saveFeedbackText.text = "Đã lưu tiến trình!";
+                saveFeedbackText.text = LocalizationManager.Get("settings.save_success", "Đã lưu tiến trình!");
             }
         }
 
@@ -358,35 +413,176 @@ namespace EndlessBattle.UI.Windows
             Time.timeScale = isPaused ? 0f : 1f;
             if (pauseButtonText != null)
             {
-                pauseButtonText.text = isPaused ? "Tiếp Tục" : "Tạm Dừng";
+                pauseButtonText.text = isPaused
+                    ? LocalizationManager.Get("settings.resume", "Tiếp Tục")
+                    : LocalizationManager.Get("settings.pause", "Tạm Dừng");
             }
         }
 
         private void OnClickToggleLanguage()
         {
-            SaveSlotSelection.Language = SaveSlotSelection.Language == "vi" ? "en" : "vi";
+            LocalizationManager.ToggleLanguage();
+            ProceduralAudioService.Instance?.PlayClick();
+        }
+
+        public void ApplyLocalization()
+        {
             UpdateLanguageLabel();
+            UpdateTabVisuals(activeTabIndex);
+
+            SetButtonLabel(openMenuButton, LocalizationManager.Get("travelbook.hud_button", "SỔ TAY"));
+            if (openMenuButton != null && openMenuButton.transform.parent != null)
+            {
+                var dgBtn = openMenuButton.transform.parent.Find("DungeonMenuButton");
+                if (dgBtn != null)
+                {
+                    SetButtonLabel(dgBtn.GetComponent<Button>(), LocalizationManager.Get("travelbook.dungeon_button", "PHỤ BẢN"));
+                }
+            }
+
+            SetButtonLabel(manualSaveButton, LocalizationManager.Get("settings.save_progress", "Lưu Tiến Trình"));
+            SetButtonLabel(mainMenuButton, LocalizationManager.Get("settings.back_to_menu", "Về Menu Chính"));
+            if (pauseButtonText != null)
+            {
+                pauseButtonText.text = isPaused
+                    ? LocalizationManager.Get("settings.resume", "Tiếp Tục")
+                    : LocalizationManager.Get("settings.pause", "Tạm Dừng");
+            }
+
+            TuneSettingsButtonLabel(languageLabel, 30f, 20f, 32f);
+            TuneSettingsButtonLabel(manualSaveButton != null ? manualSaveButton.GetComponentInChildren<TextMeshProUGUI>(true) : null, 30f, 20f, 32f);
+            TuneSettingsButtonLabel(pauseButtonText, 30f, 20f, 32f);
+            TuneSettingsButtonLabel(mainMenuButton != null ? mainMenuButton.GetComponentInChildren<TextMeshProUGUI>(true) : null, 30f, 20f, 32f);
+
+            if (saveFeedbackText != null && !string.IsNullOrEmpty(saveFeedbackText.text))
+            {
+                saveFeedbackText.text = LocalizationManager.Get("settings.save_success", "Đã lưu tiến trình!");
+            }
+
+            if (settingsTabPanel != null)
+            {
+                SetChildTmpText(settingsTabPanel.transform, "SettingsLeftHeader", LocalizationManager.Get("settings.options_header", "Tùy Chọn"));
+                SetChildTmpText(settingsTabPanel.transform, "SettingsRightHeader", LocalizationManager.Get("settings.audio_header", "Âm Thanh"));
+                SetChildTmpText(settingsTabPanel.transform, "VolumeLabel", LocalizationManager.Get("settings.master_volume", "Âm lượng tổng:"));
+            }
+
+            if (bagTabPanel != null)
+            {
+                SetChildTmpText(bagTabPanel.transform, "WeaponsHeader", LocalizationManager.Get("travelbook.weapons_header", "Vũ Khí & Túi Đồ"));
+                SetChildTmpText(bagTabPanel.transform, "DetailsHeader", LocalizationManager.Get("travelbook.details_header", "Chi Tiết & Rương"));
+            }
+
+            if (talentTabPanel != null)
+            {
+                SetChildTmpText(talentTabPanel.transform, "StatsHeader", LocalizationManager.Get("travelbook.stats_header", "CHỈ SỐ HERO"));
+            }
+
+            if (heroTabPanel != null)
+            {
+                SetChildTmpText(heroTabPanel.transform, "HeroOverviewHeader", LocalizationManager.Get("travelbook.hero_overview_header", "THÔNG TIN HERO"));
+                SetChildTmpText(heroTabPanel.transform, "HeroCombatHeader", LocalizationManager.Get("travelbook.hero_combat_header", "CHỈ SỐ CHIẾN ĐẤU"));
+                SetChildTmpText(heroTabPanel.transform, "ResistanceHeader", LocalizationManager.Get("travelbook.resistance_header", "Kháng Nguyên Tố (từ Đồ Thủ):"));
+            }
+
+            RefreshSummaries();
         }
 
         private void UpdateLanguageLabel()
         {
             if (languageLabel != null)
             {
-                languageLabel.text = SaveSlotSelection.Language == "vi" ? "Ngôn ngữ: Tiếng Việt" : "Language: English";
+                languageLabel.text = LocalizationManager.Get("lang.toggle_label", "Ngôn ngữ: Tiếng Việt");
             }
+        }
+
+        private static void SetButtonLabel(Button btn, string text)
+        {
+            if (btn == null) return;
+            var tmp = btn.GetComponentInChildren<TextMeshProUGUI>(true);
+            if (tmp != null) tmp.text = text;
+        }
+
+        private static void SetChildTmpText(Transform root, string childName, string text)
+        {
+            var t = root.Find(childName);
+            if (t == null) return;
+            var tmp = t.GetComponent<TextMeshProUGUI>() ?? t.GetComponentInChildren<TextMeshProUGUI>(true);
+            if (tmp != null) tmp.text = text;
+        }
+
+        private static void TuneSettingsButtonLabel(TextMeshProUGUI tmp, float preferred, float min, float max)
+        {
+            if (tmp == null) return;
+            tmp.enableAutoSizing = true;
+            tmp.fontSizeMin = min;
+            tmp.fontSizeMax = max;
+            tmp.fontSize = preferred;
+            tmp.textWrappingMode = TextWrappingModes.NoWrap;
+            tmp.margin = new Vector4(10f, 4f, 10f, 4f);
         }
 
         private void OnClickMainMenu()
         {
             Time.timeScale = 1f;
-            SceneManager.LoadScene("MainMenu");
+            SceneTransitionManager.LoadScene("MainMenu");
         }
 
         private void UnbindEvents()
         {
+            if (heroStatsTabUI != null)
+            {
+                heroStatsTabUI.Refresh(boundHero, boundProgression, boundInventory);
+            }
+
             if (boundProgression != null) boundProgression.OnBossChestCountChanged -= UpdateBossChestCount;
             if (boundInventory != null) boundInventory.OnInventoryChanged -= RefreshSummaries;
             if (boundTalents != null) boundTalents.OnTalentLevelUp -= OnTalentLevelUp;
+        }
+
+        private void OnEnable()
+        {
+            LocalizationManager.OnLanguageChanged += ApplyLocalization;
+            ApplyLocalization();
+            EnsureInputModuleActive();
+        }
+
+        private static void EnsureInputModuleActive()
+        {
+            var es = EventSystem.current ?? FindAnyObjectByType<EventSystem>();
+            if (es == null)
+            {
+                var esGo = new GameObject("EventSystem");
+                es = esGo.AddComponent<EventSystem>();
+                var mod = esGo.AddComponent<InputSystemUIInputModule>();
+                mod.AssignDefaultActions();
+            }
+            else
+            {
+                var mod = es.GetComponent<InputSystemUIInputModule>();
+                if (mod != null)
+                {
+                    if (mod.actionsAsset == null) mod.AssignDefaultActions();
+                    if (mod.actionsAsset != null && !mod.actionsAsset.enabled) mod.actionsAsset.Enable();
+                }
+            }
+        }
+
+        private void Update()
+        {
+            // Reliable keyboard toggle (Tab / M / Escape) alongside clicking the SỔ TAY button
+            var kb = Keyboard.current;
+            if (kb != null)
+            {
+                if (kb.tabKey.wasPressedThisFrame || kb.mKey.wasPressedThisFrame)
+                {
+                    if (IsOpen) CloseBook();
+                    else OpenBook();
+                }
+                else if (kb.escapeKey.wasPressedThisFrame && IsOpen)
+                {
+                    CloseBook();
+                }
+            }
         }
 
         private void OnDestroy()

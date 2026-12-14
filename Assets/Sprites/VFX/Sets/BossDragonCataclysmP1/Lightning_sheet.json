@@ -1,0 +1,13 @@
+{
+  "setId": "BossDragonCataclysmP1",
+  "element": "Lightning",
+  "cellWidth": 240,
+  "cellHeight": 240,
+  "frameCount": 25,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.16,
+  "sortingOrder": 30,
+  "loop": false
+}

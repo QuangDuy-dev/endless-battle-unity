@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using EndlessBattle.Combat.Entities;
 using EndlessBattle.Core.Enums;
 using EndlessBattle.Core.Events;
 using EndlessBattle.Visuals;
@@ -58,8 +59,10 @@ namespace EndlessBattle.UI.Floating
         {
             if (context.Target is not Component targetComp) return;
 
-            // Spawn cleanly above painted character heads (root + 2.75) with overlap stacker
-            Vector3 spawnPos = ResolveNonOverlappingPos(targetComp.transform.position + Vector3.up * 2.75f);
+            Vector3 anchorPos = targetComp is CombatEntity ce
+                ? ce.GetHeadPosition() + Vector3.up * 0.35f
+                : targetComp.transform.position + Vector3.up * 1.4f;
+            Vector3 spawnPos = ResolveNonOverlappingPos(anchorPos);
             Color textColor;
             string displayStr;
             int dmgInt = Mathf.RoundToInt(context.FinalDamage);

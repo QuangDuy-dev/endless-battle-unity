@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_ShortSwordSlash
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_short_sword_slash
+  skillName: "Ch\xE9m Nhanh"
+  description: "Ch\xE9m 1 nh\xE1t v\xE0o k\u1EBB \u0111\u1ECBch g\u1EA7n nh\u1EA5t d\u01B0\u1EDBi \u0111\u1EA5t, g\xE2y 100% C\xF4ng V\u1EADt L\xFD."
+  icon: {fileID: 21300000, guid: cd6db487914502443bf3aaa39db79881, type: 3}
+  category: 0
+  weight: 1
+  castDuration: 0.45
+  cooldownDuration: 3
+  hitCount: 1
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: ad3371d8cf1bf0746a324c0e718a1f1c, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: e671f0e971bad914fbc992e8b32299bc, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: 2b3ac14444c653147a5f79cc34d4a123, type: 2}
+  visualAudio: {fileID: 11400000, guid: 48c4503ab2219434194b4f1a8afdef6f, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

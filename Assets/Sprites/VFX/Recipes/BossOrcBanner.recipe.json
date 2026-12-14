@@ -1,0 +1,50 @@
+{
+  "setId": "BossOrcBanner",
+  "size": [
+    176,
+    176
+  ],
+  "origin": [
+    88,
+    128
+  ],
+  "duration": 1.05,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.28
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Earth"
+  ],
+  "layers": [
+    {
+      "effect": "fire/flame-pillar",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 413,
+      "light": 1,
+      "palettes": {
+        "Earth": "fire"
+      }
+    },
+    {
+      "effect": "holy/heal-aoe",
+      "startTime": 0.05,
+      "offset": [
+        0,
+        -16
+      ],
+      "seed": 414,
+      "light": 1,
+      "palettes": {
+        "Earth": "volt"
+      }
+    }
+  ]
+}

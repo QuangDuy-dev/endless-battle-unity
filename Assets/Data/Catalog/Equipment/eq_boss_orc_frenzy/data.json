@@ -1,0 +1,44 @@
+{
+  "assetName": "Eq_BossOrcFrenzy",
+  "equipmentId": "eq_boss_orc_frenzy",
+  "equipmentName": "Liên Hoàn Loạn Vũ",
+  "category": "Melee",
+  "rarity": "Legendary",
+  "weight": 3,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Earth",
+  "elements": [
+    "Earth"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/sword15.png",
+  "description": "[Độc quyền Boss Orc Warlord] Chuỗi chém cuồng nộ (3 hit, 65% PAtk/hit).",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossOrcFrenzy",
+    "skillId": "eq_boss_orc_frenzy_skill",
+    "skillName": "Liên Hoàn Loạn Vũ",
+    "element": "Earth",
+    "castDuration": 0.75,
+    "cooldownDuration": 15,
+    "hitCount": 3,
+    "targetFilterAsset": "Filter_FrontmostEnemy",
+    "deliveryAsset": "Delivery_MeleeDash",
+    "visualAudioAsset": "VAB_BossOrcFrenzy",
+    "impacts": [
+      {
+        "assetName": "Imp_BossOrcFrenzy_Dmg",
+        "kind": "Damage",
+        "multiplier": 0.65,
+        "damageType": "Physical",
+        "element": "Earth"
+      }
+    ]
+  }
+}

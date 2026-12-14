@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: 15b56d59d23b10043b86dd01570ac6ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1475635039314109356
+    second: Layer_03_SteamHaze_0
+  - first:
+      213: -524924035232187234
+    second: Layer_03_SteamHaze_1
+  - first:
+      213: 2859713354612637517
+    second: Layer_03_SteamHaze_2
+  - first:
+      213: 7597921091725637376
+    second: Layer_03_SteamHaze_3
+  - first:
+      213: 8714978373900922556
+    second: Layer_03_SteamHaze_4
+  - first:
+      213: -1383549604439480498
+    second: Layer_03_SteamHaze_5
+  - first:
+      213: 8995857258078969488
+    second: Layer_03_SteamHaze_6
+  - first:
+      213: -3401017611611793096
+    second: Layer_03_SteamHaze_7
+  - first:
+      213: -2069125211633972759
+    second: Layer_03_SteamHaze_8
+  - first:
+      213: 8205019145661903678
+    second: Layer_03_SteamHaze_9
+  - first:
+      213: 1973273967273592656
+    second: Layer_03_SteamHaze_10
+  - first:
+      213: -358689379903799580
+    second: Layer_03_SteamHaze_11
+  - first:
+      213: -8920716232216970756
+    second: Layer_03_SteamHaze_12
+  - first:
+      213: 4603083429630065833
+    second: Layer_03_SteamHaze_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_0
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 321
+        width: 176
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3ef6000428a7410800000000000000
+      internalID: 1475635039314109356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_1
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 293
+        width: 230
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cbbe10f5817b8f0800000000000000
+      internalID: -524924035232187234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 79
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f7025052ebfa720800000000000000
+      internalID: 2859713354612637517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_3
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 261
+        width: 128
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00731c73afc317960800000000000000
+      internalID: 7597921091725637376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_4
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 293
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe639938a2d1f870800000000000000
+      internalID: 8714978373900922556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 241
+        width: 49
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47a04217f4accce0800000000000000
+      internalID: -1383549604439480498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_6
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 251
+        width: 196
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e9aed9384b7dc70800000000000000
+      internalID: 8995857258078969488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_7
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 239
+        width: 83
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839180960882dc0d0800000000000000
+      internalID: -3401017611611793096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_8
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 173
+        width: 148
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e980cc259df843e0800000000000000
+      internalID: -2069125211633972759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_9
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 193
+        width: 186
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33f470e0751ed170800000000000000
+      internalID: 8205019145661903678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_10
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 173
+        width: 100
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0574ed7e73a726b10800000000000000
+      internalID: 1973273967273592656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_11
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 193
+        width: 160
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eef02ec8eda50bf0800000000000000
+      internalID: -358689379903799580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_12
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 85
+        width: 172
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf975acc9df333480800000000000000
+      internalID: -8920716232216970756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_03_SteamHaze_13
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 93
+        width: 104
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac3696bdff61ef30800000000000000
+      internalID: 4603083429630065833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Layer_03_SteamHaze_0: 1475635039314109356
+      Layer_03_SteamHaze_1: -524924035232187234
+      Layer_03_SteamHaze_10: 1973273967273592656
+      Layer_03_SteamHaze_11: -358689379903799580
+      Layer_03_SteamHaze_12: -8920716232216970756
+      Layer_03_SteamHaze_13: 4603083429630065833
+      Layer_03_SteamHaze_2: 2859713354612637517
+      Layer_03_SteamHaze_3: 7597921091725637376
+      Layer_03_SteamHaze_4: 8714978373900922556
+      Layer_03_SteamHaze_5: -1383549604439480498
+      Layer_03_SteamHaze_6: 8995857258078969488
+      Layer_03_SteamHaze_7: -3401017611611793096
+      Layer_03_SteamHaze_8: -2069125211633972759
+      Layer_03_SteamHaze_9: 8205019145661903678
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

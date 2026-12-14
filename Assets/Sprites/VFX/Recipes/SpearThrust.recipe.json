@@ -1,0 +1,47 @@
+{
+  "setId": "SpearThrust",
+  "size": [
+    224,
+    96
+  ],
+  "origin": [
+    96,
+    56
+  ],
+  "duration": 0.75,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.42,
+    0.42
+  ],
+  "sortingOrder": 28,
+  "elements": [
+    "Fire",
+    "Water",
+    "Earth",
+    "Lightning",
+    "Nature",
+    "Neutral"
+  ],
+  "layers": [
+    {
+      "effect": "melee/thrust",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 19,
+      "light": 0.95,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "water",
+        "Earth": "earth",
+        "Lightning": "volt",
+        "Nature": "leaf",
+        "Neutral": "metal"
+      }
+    }
+  ]
+}

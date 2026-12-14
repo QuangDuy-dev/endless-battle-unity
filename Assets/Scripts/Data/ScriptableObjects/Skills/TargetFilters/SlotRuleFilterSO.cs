@@ -11,7 +11,9 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.TargetFilters
         AllInTier,
         Frontmost,
         FrontmostWithSplash,
-        Random
+        Random,
+        FrontmostAndBehind,
+        FrontmostAndDirectlyAbove
     }
 
     public enum EmptyTierBehavior
@@ -76,9 +78,16 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.TargetFilters
                 for (int i = 0; i < allCandidates.Count; i++)
                 {
                     var e = allCandidates[i];
-                    if (e != null && e.IsAlive && tierPriorityOrder.Contains(e.CurrentTier))
+                    if (e != null && e.IsAlive)
                     {
-                        tierPool.Add(e);
+                        for (int tIdx = 0; tIdx < tierPriorityOrder.Count; tIdx++)
+                        {
+                            if (e.OccupiesTier(tierPriorityOrder[tIdx]))
+                            {
+                                tierPool.Add(e);
+                                break;
+                            }
+                        }
                     }
                 }
             }
@@ -91,7 +100,7 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.TargetFilters
                     for (int i = 0; i < allCandidates.Count; i++)
                     {
                         var e = allCandidates[i];
-                        if (e != null && e.IsAlive && e.CurrentTier == targetTier)
+                        if (e != null && e.IsAlive && e.OccupiesTier(targetTier))
                         {
                             tierPool.Add(e);
                         }
@@ -137,6 +146,40 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.TargetFilters
                             {
                                 result.Add(other);
                             }
+                        }
+                    }
+                    break;
+                }
+
+                case SlotSelectionMode.FrontmostAndBehind:
+                {
+                    var primary = tierPool[0];
+                    result.Add(primary);
+                    int behindSlot = primary.SlotIndex + 1;
+                    for (int i = 1; i < tierPool.Count; i++)
+                    {
+                        var other = tierPool[i];
+                        if (other != null && other.IsAlive && other.SlotIndex == behindSlot && !result.Contains(other))
+                        {
+                            result.Add(other);
+                            break;
+                        }
+                    }
+                    break;
+                }
+
+                case SlotSelectionMode.FrontmostAndDirectlyAbove:
+                {
+                    var primary = tierPool[0];
+                    result.Add(primary);
+                    int aboveSlot = primary.SlotIndex + 4;
+                    for (int i = 0; i < allCandidates.Count; i++)
+                    {
+                        var other = allCandidates[i];
+                        if (other != null && other.IsAlive && other != primary && other.OccupiesTier(SlotTier.High) && other.SlotIndex == aboveSlot && !result.Contains(other))
+                        {
+                            result.Add(other);
+                            break;
                         }
                     }
                     break;

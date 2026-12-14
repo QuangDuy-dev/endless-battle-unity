@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_PiercingSpear
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_piercing_spear
+  skillName: "\u0110\xE2m Xuy\xEAn H\xE0ng"
+  description: "\u0110\xE2m xuy\xEAn to\xE0n b\u1ED9 h\xE0ng Ground (60% C\xF4ng VL m\u1ED7i m\u1EE5c ti\xEAu)."
+  icon: {fileID: 21300000, guid: 8f92558f584736a408b551740f73ddb0, type: 3}
+  category: 0
+  weight: 2
+  castDuration: 0.6
+  cooldownDuration: 4.5
+  hitCount: 1
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: debd16833027d54498691e3243d74ba5, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 61a17a574e7ac0548ad14f70e041695c, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: 4685d9781e652d14f9d9e2912a6f948f, type: 2}
+  visualAudio: {fileID: 11400000, guid: 04e4a4c7e290a5847b95c983896a0f5a, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

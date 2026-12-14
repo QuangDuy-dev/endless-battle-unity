@@ -1,0 +1,50 @@
+{
+  "setId": "BossLichDoomP1",
+  "size": [
+    240,
+    224
+  ],
+  "origin": [
+    120,
+    176
+  ],
+  "duration": 1.1,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.22
+  ],
+  "sortingOrder": 30,
+  "elements": [
+    "Nature"
+  ],
+  "layers": [
+    {
+      "effect": "scifi/emp-blast",
+      "startTime": 0,
+      "offset": [
+        0,
+        -12
+      ],
+      "seed": 505,
+      "light": 1,
+      "palettes": {
+        "Nature": "arcane"
+      }
+    },
+    {
+      "effect": "lightning/storm-cloud",
+      "startTime": 0.04,
+      "offset": [
+        0,
+        -64
+      ],
+      "seed": 506,
+      "light": 0.9,
+      "palettes": {
+        "Nature": "shadow"
+      }
+    }
+  ]
+}

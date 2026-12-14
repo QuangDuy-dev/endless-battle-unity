@@ -1,0 +1,62 @@
+{
+  "setId": "TwinBeamHorizontal",
+  "size": [
+    288,
+    96
+  ],
+  "origin": [
+    48,
+    48
+  ],
+  "duration": 1,
+  "fps": 22,
+  "pixelsPerUnit": 32,
+  "pivot": [
+    0.16,
+    0.5
+  ],
+  "sortingOrder": 32,
+  "elements": [
+    "Fire",
+    "Water",
+    "Earth",
+    "Lightning",
+    "Nature"
+  ],
+  "layers": [
+    {
+      "effect": "arcane/arcane-beam",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 701,
+      "light": 1,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "ice",
+        "Earth": "earth",
+        "Lightning": "volt",
+        "Nature": "poison"
+      }
+    },
+    {
+      "effect": "impacts/hit-spark",
+      "startTime": 0.05,
+      "offset": [
+        140,
+        0
+      ],
+      "seed": 702,
+      "light": 1,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "ice",
+        "Earth": "earth",
+        "Lightning": "volt",
+        "Nature": "poison"
+      }
+    }
+  ]
+}

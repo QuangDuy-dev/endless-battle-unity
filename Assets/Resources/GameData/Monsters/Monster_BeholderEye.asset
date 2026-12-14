@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50915796a43a3e9459f1030c791a9c27, type: 3}
+  m_Name: Monster_BeholderEye
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
+  monsterId: mon_beholder_eye
+  monsterName: Beholder Eye
+  sprite: {fileID: -3057979393866350317, guid: 270994fe73b81ef4cb7e20d7d47aefa6, type: 3}
+  visualPrefab: {fileID: 8131989917854971666, guid: 3fef2874586cb294782e80d683330bc8, type: 3}
+  visualScaleMultiplier: 1
+  role: 0
+  coexistPolicy: 0
+  isBoss: 0
+  maxWeightCapacity: 4
+  maxEquipmentSlots: 2
+  enemyCooldownMultiplier: 1
+  equipmentDropChance: 0.06
+  bodySize: 0
+  customFootprint: {x: 0, y: 0}
+  preferredTier: 2
+  baseHP: 115
+  basePAtk: 10
+  baseMAtk: 22
+  basePDef: 5
+  baseMDef: 11
+  elementalType: 2
+  weaknessElementalType: 4
+  skills: []
+  expReward: 25
+  goldReward: 12
+  customBehaviorType: 

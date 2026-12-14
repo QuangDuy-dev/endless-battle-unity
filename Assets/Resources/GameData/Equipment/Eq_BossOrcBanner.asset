@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_BossOrcBanner
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_boss_orc_banner
+  equipmentName: "Chi\u1EBFn K\u1EF3 Tri\u1EC7u H\u1ED3i"
+  description: "[\u0110\u1ED9c quy\u1EC1n Boss Orc Warlord] CD 24s: Tri\u1EC7u h\u1ED3i 1 qu\xE1i th\u01B0\u1EDDng ch\u1EE7ng t\u1ED9c Orc (Lv = Lv Boss) n\u1EBFu s\xE2n c\xF2n \xF4 tr\u1ED1ng; t\u1EF1 b\u1ED1c v\u0169 kh\xED t\u1EEB kho Shared n\u1EBFu Round kh\xF4ng ch\u1EC9 \u0111\u1ECBnh."
+  icon: {fileID: 21300000, guid: 8f92558f584736a408b551740f73ddb0, type: 3}
+  ownerScope: 0
+  category: 4
+  elementalType: 3
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 3
+  requiredLevel: 1
+  primaryStat:
+    statType: 1
+    baseValue: 15
+    growthPerLevel: 3
+  grantedSkill: {fileID: 11400000, guid: fc35dc45dd1b8554d822e784401a5779, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

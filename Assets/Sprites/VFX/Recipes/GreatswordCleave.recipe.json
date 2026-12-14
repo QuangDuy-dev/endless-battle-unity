@@ -1,0 +1,28 @@
+{
+  "setId": "GreatswordCleave",
+  "size": [208, 120],
+  "origin": [104, 82],
+  "duration": 1.05,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [0.5, 0.32],
+  "sortingOrder": 29,
+  "elements": ["Fire", "Water", "Earth", "Lightning", "Nature", "Neutral"],
+  "layers": [
+    {
+      "effect": "melee/heavy-cleave",
+      "startTime": 0.0,
+      "offset": [0, 0],
+      "seed": 53,
+      "light": 1.0,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "ice",
+        "Earth": "lava",
+        "Lightning": "volt",
+        "Nature": "leaf",
+        "Neutral": "metal"
+      }
+    }
+  ]
+}

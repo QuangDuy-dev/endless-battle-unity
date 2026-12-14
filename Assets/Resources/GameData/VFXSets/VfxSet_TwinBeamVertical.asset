@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_TwinBeamVertical
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: TwinBeamVertical
+  defaultPrefab: {fileID: 7001249115914540174, guid: 56a3566f73c3d4b4d8e3271d67ce4a17, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 7001249115914540174, guid: 56a3566f73c3d4b4d8e3271d67ce4a17, type: 3}
+  - Element: 1
+    Prefab: {fileID: 3986252270222306762, guid: 9377fb7f59e58f44883d8af3fed9fab2, type: 3}
+  - Element: 4
+    Prefab: {fileID: 6873768546799287090, guid: 2b2c7272d69181840bd0a6b6eecdeb8f, type: 3}
+  - Element: 5
+    Prefab: {fileID: 6520429430758089978, guid: 67caed2459e1f7b4087a8401662cb514, type: 3}
+  - Element: 2
+    Prefab: {fileID: 186170115189420892, guid: 8fa956460dc4e4a429f9d07c25204258, type: 3}

@@ -1,0 +1,44 @@
+{
+  "assetName": "Eq_BossDragonBreath",
+  "equipmentId": "eq_boss_dragon_breath",
+  "equipmentName": "Hơi Thở Bão Sét",
+  "description": "[Boss Độc Quyền] Mục tiêu: Toàn bộ phe Hero. Đòn đánh: 3 hit (55% Công Phép mỗi hit).",
+  "category": "Ranged",
+  "element": "Lightning",
+  "randomizeElementOnDrop": false,
+  "ownerScope": "EnemyOnly",
+  "weight": 3,
+  "requiredLevel": 1,
+  "primaryStatType": "MagicAttack",
+  "primaryBase": 45,
+  "primaryPerLevel": 7,
+  "iconPath": "Assets/Sprites/UI/Items/orb5.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_BossDragonBreathDmg",
+      "kind": "Damage",
+      "multiplier": 0.55,
+      "damageType": "Magic",
+      "element": "Lightning"
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_BossDragonBreath",
+    "skillId": "sk_boss_dragon_breath",
+    "skillName": "Hơi Thở Bão Sét",
+    "description": "Phun bão sét 3 hit (55% Công Phép/hit) toàn sân.",
+    "category": "Ranged",
+    "weight": 3,
+    "castDuration": 1.1,
+    "cooldown": 15,
+    "hitCount": 3,
+    "filterAsset": "Filter_AllEnemies",
+    "deliveryAsset": "Delivery_RadialBlast",
+    "impactAssets": [
+      "Impact_BossDragonBreathDmg"
+    ],
+    "vabAsset": "VAB_BossDragonBreath",
+    "iconPath": "Assets/Sprites/UI/Items/orb5.png"
+  }
+}

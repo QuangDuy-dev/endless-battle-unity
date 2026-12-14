@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_SoulScytheReap
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_soul_scythe
+  skillName: "G\u1EB7t H\u1ED3n"
+  description: "Qu\xE9t l\u01B0\u1EE1i h\xE1i 85% C\xF4ng Ph\xE9p l\xEAn 2 m\u1EE5c ti\xEAu h\xE0ng tr\u01B0\u1EDBc."
+  icon: {fileID: 21300000, guid: b36530b4d29986b4e971cdb0ade31306, type: 3}
+  category: 0
+  weight: 2
+  castDuration: 0.65
+  cooldownDuration: 5
+  hitCount: 1
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 0ca98e5393757f54f8a1950f4c551c08, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 61a17a574e7ac0548ad14f70e041695c, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: 1b6f1eaa81dc629458e4cc4780185839, type: 2}
+  visualAudio: {fileID: 11400000, guid: f275eca9397b4664293d278ff6fce2f2, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

@@ -17,6 +17,7 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills
         public float Scale;
         public float Duration;
         public bool FlipX;
+        public bool OrientAlongTrajectory;
     }
 
     public abstract class DeliveryMethodSO : ScriptableObject
@@ -70,8 +71,8 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills
 
             sweep = new DeliveryVfxSweep
             {
-                StartPos = new Vector3(leadX, avgY + 1.85f, 0f),
-                EndPos = new Vector3(exitX, avgY + 1.85f, 0f),
+                StartPos = new Vector3(leadX, avgY, 0f),
+                EndPos = new Vector3(exitX, avgY, 0f),
                 Scale = 1.55f,
                 Duration = Mathf.Clamp(castDur * 0.45f, 0.18f, 0.34f),
                 FlipX = !fromLeft
@@ -93,7 +94,7 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills
                     var t = targets[i];
                     if (t != null && t.IsAlive)
                     {
-                        Vector3 p = t.transform.position;
+                        Vector3 p = t.GetCenterPosition();
                         if (p.x < minX) minX = p.x;
                         if (p.x > maxX) maxX = p.x;
                         avgY += p.y;

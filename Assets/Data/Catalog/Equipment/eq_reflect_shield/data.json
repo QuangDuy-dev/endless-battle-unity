@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_ReflectShield",
+  "equipmentId": "eq_reflect_shield",
+  "equipmentName": "Khiên Phản Chấn",
+  "description": "Mục tiêu: Bản thân.\nHiệu ứng: Tạo lớp giáp ảo 15% MaxHP trong 5s (CD 7s) và cấp kháng nguyên tố theo hệ của khiên.",
+  "category": "Defense",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 2,
+  "requiredLevel": 1,
+  "primaryStatType": "PhysicalDefense",
+  "primaryBase": 16,
+  "primaryPerLevel": 3.2,
+  "iconPath": "Assets/Sprites/UI/Items/steel_chest.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_ReflectShieldGuard",
+      "kind": "ApplyState",
+      "stateAsset": "State_Shield",
+      "duration": 5,
+      "magnitude": 0.15,
+      "chance": 100,
+      "isPercentage": true
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_ReflectShield",
+    "skillId": "sk_reflect_shield",
+    "skillName": "Hộ Thể Phản Chấn",
+    "description": "Tạo giáp ảo 15% MaxHP trong 5s.",
+    "category": "Defense",
+    "weight": 2,
+    "castDuration": 0.45,
+    "cooldown": 7,
+    "hitCount": 1,
+    "filterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "impactAssets": [
+      "Impact_ReflectShieldGuard"
+    ],
+    "vabAsset": "VAB_ReflectShield",
+    "iconPath": "Assets/Sprites/UI/Items/steel_chest.png"
+  }
+}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_ScytheReap
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: ScytheReap
+  defaultPrefab: {fileID: 9209454698387692119, guid: da136fc37c0676d4e9974beec04308b5, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 1822921373365329006, guid: eed022c48feecce4b88a551d8412e37c, type: 3}
+  - Element: 1
+    Prefab: {fileID: 1717654446635838470, guid: 00ae46861a2c687488cf55c93ab4e4d1, type: 3}
+  - Element: 4
+    Prefab: {fileID: 8282160884794872907, guid: 2fd7af1b3726125439c1b525bb684367, type: 3}
+  - Element: 5
+    Prefab: {fileID: 6147375650583961423, guid: 8c75f795af83b074fbc7891d47b9d158, type: 3}
+  - Element: 2
+    Prefab: {fileID: 1509914424125134123, guid: 55fb033848de9564085ca6fd082d2f60, type: 3}

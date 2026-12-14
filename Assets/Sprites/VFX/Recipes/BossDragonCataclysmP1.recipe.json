@@ -1,0 +1,50 @@
+{
+  "setId": "BossDragonCataclysmP1",
+  "size": [
+    240,
+    240
+  ],
+  "origin": [
+    120,
+    200
+  ],
+  "duration": 1.15,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.16
+  ],
+  "sortingOrder": 30,
+  "elements": [
+    "Lightning"
+  ],
+  "layers": [
+    {
+      "effect": "lightning/storm-cloud",
+      "startTime": 0,
+      "offset": [
+        0,
+        -72
+      ],
+      "seed": 61,
+      "light": 0.9,
+      "palettes": {
+        "Lightning": "arcane"
+      }
+    },
+    {
+      "effect": "lightning/lightning-strike",
+      "startTime": 0.05,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 71,
+      "light": 1,
+      "palettes": {
+        "Lightning": "volt"
+      }
+    }
+  ]
+}

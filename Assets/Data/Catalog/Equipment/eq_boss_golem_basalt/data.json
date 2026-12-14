@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_BossGolemBasalt",
+  "equipmentId": "eq_boss_golem_basalt",
+  "equipmentName": "Giáp Đá Bazan",
+  "category": "Defense",
+  "rarity": "Legendary",
+  "weight": 2,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Fire",
+  "elements": [
+    "Fire"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/iron_chest.png",
+  "description": "[Độc quyền Boss Magma Golem] Tạo giáp ảo 10% MaxHP (5s) + Buff Phản Sát Thương 20% (5s).",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossGolemBasalt",
+    "skillId": "eq_boss_golem_basalt_skill",
+    "skillName": "Giáp Đá Bazan",
+    "element": "Fire",
+    "castDuration": 0.5,
+    "cooldownDuration": 7,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "visualAudioAsset": "VAB_BossGolemBasalt",
+    "impacts": [
+      {
+        "assetName": "Imp_BossGolemBasalt_Sh",
+        "kind": "ApplyState",
+        "stateAsset": "State_Shield",
+        "duration": 5,
+        "magnitude": 0.1,
+        "chance": 1,
+        "isPercentage": true
+      }
+    ]
+  }
+}

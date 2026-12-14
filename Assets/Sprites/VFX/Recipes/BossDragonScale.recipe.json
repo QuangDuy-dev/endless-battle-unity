@@ -1,0 +1,50 @@
+{
+  "setId": "BossDragonScale",
+  "size": [
+    176,
+    144
+  ],
+  "origin": [
+    88,
+    84
+  ],
+  "duration": 1,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.42
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Lightning"
+  ],
+  "layers": [
+    {
+      "effect": "scifi/emp-blast",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 101,
+      "light": 0.95,
+      "palettes": {
+        "Lightning": "arcane"
+      }
+    },
+    {
+      "effect": "lightning/zap-hit",
+      "startTime": 0.05,
+      "offset": [
+        0,
+        -8
+      ],
+      "seed": 111,
+      "light": 1,
+      "palettes": {
+        "Lightning": "volt"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_BossMagmaSlam
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: skill_boss_magma_slam
+  skillName: "Nham Th\u1EA1ch Ch\u1EA5n \u0110\u1ECBa"
+  description: "\u0110\u1EADp n\u1EAFm \u0111\u1EA5m dung nham xu\u1ED1ng to\xE0n \u0111\u1ED9i h\xECnh, g\xE2y s\xE1t th\u01B0\u01A1ng l\u1EDBn v\xE0 Thi\xEAu \u0110\u1ED1t."
+  icon: {fileID: 21300000, guid: b36530b4d29986b4e971cdb0ade31306, type: 3}
+  category: 0
+  weight: 3
+  castDuration: 1.1
+  cooldownDuration: 4.2
+  hitCount: 1
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 2b9ceca4cd825ea40836b837bd3fea1b, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 61a17a574e7ac0548ad14f70e041695c, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: 7e607fbc3de2cbc44a9a21ac2d760729, type: 2}
+  - {fileID: 11400000, guid: a919651844832434ea1b30b6f85ce0fb, type: 2}
+  visualAudio: {fileID: 11400000, guid: d884525d3682ed442a254db0d5281cdf, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

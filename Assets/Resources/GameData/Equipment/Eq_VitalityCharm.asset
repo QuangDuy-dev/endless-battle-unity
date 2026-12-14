@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_VitalityCharm
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_vitality_charm
+  equipmentName: "B\xF9a H\u1ED3i Sinh M\u1EA1ch M\xE1u"
+  description: "M\u1EE5c ti\xEAu: \u0110\u1ED3ng minh th\u1EA5p m\xE1u nh\u1EA5t.\nHi\u1EC7u \u1EE9ng: T\u1EA1o l\u1EDBp b\u1EA3o h\u1ED9 sinh l\u1EF1c b\u1EB1ng 8% MaxHP trong 5s (CD 6.5s)."
+  icon: {fileID: 21300000, guid: a88f12d244e969a4ba75167a783ef33e, type: 3}
+  ownerScope: 0
+  category: 4
+  elementalType: 0
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 1
+  requiredLevel: 1
+  primaryStat:
+    statType: 0
+    baseValue: 65
+    growthPerLevel: 12
+  grantedSkill: {fileID: 11400000, guid: 2e30afdeadc608e45b4c3209890a5697, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

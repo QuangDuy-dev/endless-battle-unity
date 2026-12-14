@@ -1,0 +1,47 @@
+{
+  "setId": "FrostBurst",
+  "size": [
+    144,
+    120
+  ],
+  "origin": [
+    72,
+    68
+  ],
+  "duration": 1,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.42
+  ],
+  "sortingOrder": 28,
+  "elements": [
+    "Fire",
+    "Water",
+    "Earth",
+    "Lightning",
+    "Nature",
+    "Neutral"
+  ],
+  "layers": [
+    {
+      "effect": "ice/snowflake-burst",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 19,
+      "light": 0.95,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "ice",
+        "Earth": "earth",
+        "Lightning": "arcane",
+        "Nature": "heal",
+        "Neutral": "holy"
+      }
+    }
+  ]
+}

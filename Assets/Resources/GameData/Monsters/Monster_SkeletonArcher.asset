@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50915796a43a3e9459f1030c791a9c27, type: 3}
+  m_Name: Monster_SkeletonArcher
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
+  monsterId: mon_skeleton_archer
+  monsterName: Skeleton Archer
+  sprite: {fileID: 3564287984924999499, guid: 5010f92c293da7b4ba063d99f39ddb71, type: 3}
+  visualPrefab: {fileID: 3561281112586539367, guid: 004777c1277888443b731e9ce0f380d1, type: 3}
+  visualScaleMultiplier: 1
+  role: 0
+  coexistPolicy: 0
+  isBoss: 0
+  maxWeightCapacity: 4
+  maxEquipmentSlots: 3
+  enemyCooldownMultiplier: 1
+  equipmentDropChance: 0.06
+  bodySize: 0
+  customFootprint: {x: 0, y: 0}
+  preferredTier: 1
+  baseHP: 125
+  basePAtk: 22
+  baseMAtk: 14
+  basePDef: 7
+  baseMDef: 9
+  elementalType: 5
+  weaknessElementalType: 1
+  skills: []
+  expReward: 25
+  goldReward: 12
+  customBehaviorType: 

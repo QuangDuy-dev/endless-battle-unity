@@ -6,6 +6,7 @@ using EndlessBattle.Core.Enums;
 using EndlessBattle.Core.Events;
 using EndlessBattle.Data.ScriptableObjects.Skills;
 using EndlessBattle.Data.ScriptableObjects.Skills.Deliveries;
+using EndlessBattle.Data.ScriptableObjects.Skills.Impacts;
 using EndlessBattle.Data.ScriptableObjects.Visuals;
 
 namespace EndlessBattle.Visuals
@@ -23,6 +24,7 @@ namespace EndlessBattle.Visuals
         {
             public CombatEntity Caster;
             public SkillDefinitionSO Skill;
+            public ElementalType EffectiveElement;
             public VfxPlaybackInstance Instance;
             public uint PlaybackId;
             public Vector3 DesiredPos;
@@ -84,7 +86,7 @@ namespace EndlessBattle.Visuals
                 // Re-spawn seamlessly if the PixelFX clip loop finished before castDuration ended
                 if (ch.Instance == null || !ch.Instance.IsPlaying || ch.Instance.PlaybackId != ch.PlaybackId)
                 {
-                    ch.Instance = vfxPool.SpawnSkillDeliveryVfx(ch.Skill, ch.DesiredPos, ch.Tint, ch.Scale, ch.FlipX, 28);
+                    ch.Instance = vfxPool.SpawnSkillDeliveryVfx(ch.Skill, ch.DesiredPos, ch.Tint, ch.Scale, ch.FlipX, 28, ch.EffectiveElement);
                     ch.PlaybackId = ch.Instance != null ? ch.Instance.PlaybackId : 0;
                 }
 
@@ -103,16 +105,19 @@ namespace EndlessBattle.Visuals
             }
         }
 
-        private void HandleSkyStrikeSpawned(CombatEntity target, float skyStartY, float dropDuration, SkillDefinitionSO skill)
+        private void HandleSkyStrikeSpawned(CombatEntity caster, CombatEntity target, float skyStartY, float dropDuration, SkillDefinitionSO skill, ElementalType effectiveElement)
         {
             if (target == null || vfxPool == null) return;
 
-            Color tint = GetSkillTint(skill);
+            ElementalType elem = effectiveElement != ElementalType.None
+                ? effectiveElement
+                : (skill != null ? skill.ElementalType : ElementalType.None);
+            Color tint = GetSkillTint(skill, elem);
             float scale = skill != null && skill.VisualAudio != null ? skill.VisualAudio.VfxScale : 1.55f;
-            Vector3 endPos = target.transform.position + Vector3.up * 1.85f;
+            Vector3 endPos = target.GetCenterPosition();
             Vector3 startPos = new Vector3(endPos.x, Mathf.Max(skyStartY, endPos.y + 5.5f), endPos.z);
 
-            StartCoroutine(SweepVfxRoutine(skill, startPos, endPos, tint, scale, false, Mathf.Max(0.16f, dropDuration + 0.08f)));
+            StartCoroutine(SweepVfxRoutine(skill, startPos, endPos, tint, scale, false, Mathf.Max(0.16f, dropDuration + 0.08f), elem));
         }
 
         private void HandleSkillCastingStarted(SkillCastContext ctx)
@@ -122,26 +127,36 @@ namespace EndlessBattle.Visuals
             if (ctx.Caster is not CombatEntity caster || ctx.Skill is not SkillDefinitionSO skill) return;
 
             var vab = skill.VisualAudio;
+            ElementalType elem = ctx.EffectiveElement != ElementalType.None ? ctx.EffectiveElement : skill.ElementalType;
             if (vab != null && vab.CastSound != null)
             {
                 ProceduralAudioService.Instance.PlayCustomClip(vab.CastSound, 0.75f);
+            }
+            else if (IsShieldOrAuraSkill(skill))
+            {
+                ProceduralAudioService.Instance.PlayShield();
+            }
+            else if (elem != ElementalType.None)
+            {
+                ProceduralAudioService.Instance.PlayElementalCast(elem);
             }
 
             CollectValidTargets(ctx.Targets);
             if (targetBuffer.Count == 0) return;
 
-            Color tint = GetSkillTint(skill);
+            Color tint = GetSkillTint(skill, elem);
             bool flipX = !caster.IsPlayerSide;
 
             // 1. Channeled / Tracking persistent VFX (e.g., 5s Laser that glides smoothly Ground -> High!)
             if (vab != null && vab.IsChanneledVfx)
             {
                 Vector3 initialPos = ComputeChanneledAnchorPos(caster, targetBuffer, vab);
-                var inst = vfxPool.SpawnSkillDeliveryVfx(skill, initialPos, tint, vab.VfxScale, flipX, 28);
+                var inst = vfxPool.SpawnSkillDeliveryVfx(skill, initialPos, tint, vab.VfxScale, flipX, 28, elem);
                 activeChannels[caster] = new ActiveChannelState
                 {
                     Caster = caster,
                     Skill = skill,
+                    EffectiveElement = elem,
                     Instance = inst,
                     PlaybackId = inst != null ? inst.PlaybackId : 0,
                     DesiredPos = initialPos,
@@ -155,20 +170,33 @@ namespace EndlessBattle.Visuals
             }
 
             // 2. Data-Driven Anchor Trajectory on VisualAudioBindingSO (0 C# code per new weapon!)
+            bool orient = vab != null && vab.OrientAlongTrajectory;
             if (vab != null && vab.StartAnchor != VfxAnchor.DefaultByDelivery)
             {
                 Vector3 startPos = ResolveAnchor(vab.StartAnchor, vab.StartOffset, caster, targetBuffer);
                 VfxAnchor endAnchor = vab.EndAnchor != VfxAnchor.DefaultByDelivery ? vab.EndAnchor : VfxAnchor.TargetClusterCenter;
                 Vector3 endPos = ResolveAnchor(endAnchor, vab.EndOffset, caster, targetBuffer);
                 float dur = Mathf.Clamp(ctx.CastDuration * 0.50f, 0.18f, 0.45f);
-                StartCoroutine(SweepVfxRoutine(skill, startPos, endPos, tint, vab.VfxScale, flipX, dur));
+                StartCoroutine(SweepVfxRoutine(skill, startPos, endPos, tint, vab.VfxScale, flipX, dur, elem, orient));
+                if (vab.AdditionalHitPhases != null && vab.AdditionalHitPhases.Count > 0)
+                {
+                    for (int pIdx = 0; pIdx < vab.AdditionalHitPhases.Count; pIdx++)
+                    {
+                        var phase = vab.AdditionalHitPhases[pIdx];
+                        if (phase.vfxSet == null) continue;
+                        Vector3 phasePos = ResolveAnchor(phase.anchor, Vector2.zero, caster, targetBuffer);
+                        float phaseScale = vab.VfxScale * (phase.scaleMultiplier > 0.05f ? phase.scaleMultiplier : 1f);
+                        float phaseDelay = Mathf.Max(0.15f, ctx.CastDuration * Mathf.Clamp(phase.delayNormalized, 0.05f, 1.5f));
+                        StartCoroutine(DelayedSecondaryVfxRoutine(phase.vfxSet, phasePos, tint, phaseScale, flipX, elem, phaseDelay));
+                    }
+                }
                 return;
             }
 
             // 3. Polymorphic DeliveryMethodSO fallback (zero if/else type checks!)
             if (skill.DeliveryMethod != null && skill.DeliveryMethod.TryBuildCastSweep(caster, targetBuffer, skill, out DeliveryVfxSweep sweep))
             {
-                StartCoroutine(SweepVfxRoutine(skill, sweep.StartPos, sweep.EndPos, tint, sweep.Scale, sweep.FlipX, sweep.Duration));
+                StartCoroutine(SweepVfxRoutine(skill, sweep.StartPos, sweep.EndPos, tint, sweep.Scale, sweep.FlipX, sweep.Duration, elem, orient || sweep.OrientAlongTrajectory));
             }
         }
 
@@ -221,38 +249,81 @@ namespace EndlessBattle.Visuals
             float dirSign = fromLeft ? 1f : -1f;
             Vector3 mirroredOffset = new Vector3(offset.x * dirSign, offset.y, 0f);
 
-            Vector3 firstPos = targets.Count > 0 ? targets[0].transform.position : Vector3.zero;
+            Vector3 firstCenter = targets.Count > 0 ? targets[0].GetCenterPosition() : Vector3.zero;
             Vector3 clusterCenter = Vector3.zero;
-            for (int i = 0; i < targets.Count; i++) clusterCenter += targets[i].transform.position;
+            for (int i = 0; i < targets.Count; i++) clusterCenter += targets[i].GetCenterPosition();
             if (targets.Count > 0) clusterCenter /= targets.Count;
 
-            Vector3 casterPos = caster != null ? caster.transform.position : Vector3.zero;
+            Vector3 casterHead = caster != null ? caster.GetHeadPosition() : Vector3.zero;
+            Vector3 casterFeet = caster != null ? caster.GetFeetPosition() : Vector3.zero;
 
             switch (anchor)
             {
                 case VfxAnchor.CasterOverhead:
-                    return casterPos + new Vector3(0f, 3.25f, 0f) + mirroredOffset;
+                    return casterHead + new Vector3(0f, 0.65f, 0f) + mirroredOffset;
                 case VfxAnchor.CasterFeet:
-                    return casterPos + new Vector3(0f, 1.35f, 0f) + mirroredOffset;
+                    return casterFeet + mirroredOffset;
+                case VfxAnchor.CasterCenter:
+                    return (caster != null ? caster.GetCenterPosition() : Vector3.zero) + mirroredOffset;
                 case VfxAnchor.ScreenEdgeAtTargetY:
-                    return new Vector3(fromLeft ? -3.8f : 3.8f, clusterCenter.y + 1.85f, 0f) + mirroredOffset;
+                    return new Vector3(fromLeft ? -3.8f : 3.8f, clusterCenter.y, 0f) + mirroredOffset;
                 case VfxAnchor.OppositeScreenEdgeAtTargetY:
-                    return new Vector3(fromLeft ? 3.8f : -3.8f, clusterCenter.y + 1.85f, 0f) + mirroredOffset;
+                    return new Vector3(fromLeft ? 3.8f : -3.8f, clusterCenter.y, 0f) + mirroredOffset;
                 case VfxAnchor.ScreenTopCorner:
                     return new Vector3(fromLeft ? -3.6f : 3.6f, 6.2f, 0f) + mirroredOffset;
                 case VfxAnchor.AboveTarget:
-                    return new Vector3(clusterCenter.x, clusterCenter.y + 7.2f, 0f) + mirroredOffset;
+                    return new Vector3(clusterCenter.x, clusterCenter.y + 5.8f, 0f) + mirroredOffset;
                 case VfxAnchor.FirstTarget:
-                    return firstPos + new Vector3(0f, 1.85f, 0f) + mirroredOffset;
+                    return firstCenter + mirroredOffset;
+                case VfxAnchor.FirstTargetFeet:
+                    return (targets.Count > 0 ? targets[0].GetFeetPosition() : casterFeet) + mirroredOffset;
                 default: // TargetClusterCenter
-                    return clusterCenter + new Vector3(0f, 1.85f, 0f) + mirroredOffset;
+                    return clusterCenter + mirroredOffset;
             }
         }
 
-        private IEnumerator SweepVfxRoutine(SkillDefinitionSO skill, Vector3 startPos, Vector3 endPos, Color tint, float scale, bool flipX, float duration)
+        private IEnumerator DelayedSecondaryVfxRoutine(ElementalVfxSetSO vfxSet, Vector3 pos, Color tint, float scale, bool flipX, ElementalType elem, float delay)
         {
-            var inst = vfxPool.SpawnSkillDeliveryVfx(skill, startPos, tint, scale, flipX, 28);
+            if (delay > 0f) yield return new WaitForSeconds(delay);
+            if (vfxPool != null && vfxSet != null)
+            {
+                var prefab = vfxSet.ResolvePrefab(elem);
+                if (prefab != null)
+                {
+                    vfxPool.SpawnPrefabDirect(prefab, pos, tint, scale, flipX, 29, elem);
+                }
+            }
+        }
+
+        private IEnumerator SweepVfxRoutine(SkillDefinitionSO skill, Vector3 startPos, Vector3 endPos, Color tint, float scale, bool flipX, float duration, ElementalType effectiveElement, bool orientAlongTrajectory = false)
+        {
+            var inst = vfxPool.SpawnSkillDeliveryVfx(skill, startPos, tint, scale, flipX, 28, effectiveElement);
             if (inst == null) yield break;
+
+            bool shouldAlignCenter = skill != null &&
+                (skill.DeliveryMethod is InstantAuraDeliverySO ||
+                 (skill.VisualAudio != null && skill.VisualAudio.StartAnchor == VfxAnchor.CasterCenter));
+            if (shouldAlignCenter)
+            {
+                inst.AlignVisualCenterTo(startPos);
+            }
+
+            if ((endPos - startPos).sqrMagnitude < 0.0001f)
+            {
+                yield break;
+            }
+
+            if (orientAlongTrajectory)
+            {
+                Vector3 delta = endPos - startPos;
+                if (delta.sqrMagnitude > 0.001f)
+                {
+                    float angle = flipX
+                        ? Mathf.Atan2(-delta.y, Mathf.Max(0.0001f, -delta.x)) * Mathf.Rad2Deg
+                        : Mathf.Atan2(delta.y, Mathf.Max(0.0001f, delta.x)) * Mathf.Rad2Deg;
+                    inst.transform.rotation = Quaternion.Euler(0f, 0f, angle);
+                }
+            }
 
             uint id = inst.PlaybackId;
             float elapsed = 0f;
@@ -266,14 +337,37 @@ namespace EndlessBattle.Visuals
             }
         }
 
-        private static Color GetSkillTint(SkillDefinitionSO skill)
+        private static Color GetSkillTint(SkillDefinitionSO skill, ElementalType effectiveElement)
         {
+            // Pre-baked ElementalVfxSetSO variants already carry exact PixelFX multi-palette colors — never double-tint!
+            if (skill != null && skill.VisualAudio != null && skill.VisualAudio.DeliveryVfxSet != null)
+            {
+                return Color.white;
+            }
+            if (effectiveElement != ElementalType.None)
+            {
+                return PixelFxPaletteMapper.GetElementColor(effectiveElement);
+            }
             if (skill == null) return Color.white;
             if (skill.VisualAudio != null && skill.VisualAudio.TintColor != Color.white)
                 return skill.VisualAudio.TintColor;
             if (skill.ElementalType != ElementalType.None)
                 return PixelFxPaletteMapper.GetElementColor(skill.ElementalType);
             return Color.white;
+        }
+
+        private static bool IsShieldOrAuraSkill(SkillDefinitionSO skill)
+        {
+            if (skill == null) return false;
+            if (skill.DeliveryMethod is InstantAuraDeliverySO) return true;
+            if (skill.ImpactActions != null)
+            {
+                for (int i = 0; i < skill.ImpactActions.Count; i++)
+                {
+                    if (skill.ImpactActions[i] is ShieldImpactSO) return true;
+                }
+            }
+            return false;
         }
     }
 }

@@ -14,18 +14,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
   monsterId: mon_orc_warrior
   monsterName: Orc Warrior
-  sprite: {fileID: -7193780634215836745, guid: 3016a621d3f04da4d899ecfa4032ce14, type: 3}
+  sprite: {fileID: -4306626193936783741, guid: 030c0677f6bc1414098cc6b2fffad33b, type: 3}
+  visualPrefab: {fileID: 4688573478919277853, guid: 8eb254a08bd3bee47b2a2c28366bd29b, type: 3}
+  visualScaleMultiplier: 1
+  role: 0
+  coexistPolicy: 0
   isBoss: 0
+  maxWeightCapacity: 3
+  maxEquipmentSlots: 2
+  enemyCooldownMultiplier: 1
+  equipmentDropChance: 0.06
   bodySize: 0
+  customFootprint: {x: 0, y: 0}
   preferredTier: 0
-  baseHP: 140
-  basePAtk: 18
-  baseMAtk: 4
-  basePDef: 10
-  baseMDef: 6
+  baseHP: 115
+  basePAtk: 14
+  baseMAtk: 6
+  basePDef: 6
+  baseMDef: 4
   elementalType: 3
-  weaknessElementalType: 1
+  weaknessElementalType: 5
   skills:
   - {fileID: 11400000, guid: d16876d851d5be84c8ab5928e6b4d2af, type: 2}
-  expReward: 30
+  expReward: 25
   goldReward: 12
+  customBehaviorType: 

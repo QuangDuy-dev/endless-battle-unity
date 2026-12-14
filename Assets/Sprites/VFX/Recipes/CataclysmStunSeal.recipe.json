@@ -1,0 +1,62 @@
+{
+  "setId": "CataclysmStunSeal",
+  "size": [
+    256,
+    256
+  ],
+  "origin": [
+    128,
+    128
+  ],
+  "duration": 1.05,
+  "fps": 22,
+  "pixelsPerUnit": 32,
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "sortingOrder": 35,
+  "elements": [
+    "Fire",
+    "Water",
+    "Earth",
+    "Lightning",
+    "Nature"
+  ],
+  "layers": [
+    {
+      "effect": "impacts/impact-frame",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 705,
+      "light": 1,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "ice",
+        "Earth": "earth",
+        "Lightning": "volt",
+        "Nature": "poison"
+      }
+    },
+    {
+      "effect": "scifi/emp-blast",
+      "startTime": 0.05,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 706,
+      "light": 0.95,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "ice",
+        "Earth": "earth",
+        "Lightning": "volt",
+        "Nature": "poison"
+      }
+    }
+  ]
+}

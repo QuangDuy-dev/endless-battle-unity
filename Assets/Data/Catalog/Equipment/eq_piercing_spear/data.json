@@ -1,0 +1,44 @@
+{
+  "assetName": "Eq_PiercingSpear",
+  "equipmentId": "eq_piercing_spear",
+  "equipmentName": "Thương Xuyên Phá",
+  "description": "Mục tiêu: Toàn bộ kẻ địch trên hàng Mặt Đất (4 ô dưới).\nĐòn đánh: 1 hit, gây 60% Công Vật Lý lên mỗi mục tiêu.",
+  "category": "Melee",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 2,
+  "requiredLevel": 1,
+  "primaryStatType": "PhysicalAttack",
+  "primaryBase": 28,
+  "primaryPerLevel": 5,
+  "iconPath": "Assets/Sprites/UI/Items/spear.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_PiercingSpearDmg",
+      "kind": "Damage",
+      "multiplier": 0.6,
+      "damageType": "Physical",
+      "element": "None"
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_PiercingSpear",
+    "skillId": "sk_piercing_spear",
+    "skillName": "Đâm Xuyên Hàng",
+    "description": "Đâm xuyên toàn bộ hàng Ground (60% Công VL mỗi mục tiêu).",
+    "category": "Melee",
+    "weight": 2,
+    "castDuration": 0.6,
+    "cooldown": 4.5,
+    "hitCount": 1,
+    "filterAsset": "Filter_GroundOnly",
+    "deliveryAsset": "Delivery_RadialBlast",
+    "impactAssets": [
+      "Impact_PiercingSpearDmg"
+    ],
+    "vabAsset": "VAB_SpearThrust",
+    "iconPath": "Assets/Sprites/UI/Items/spear.png"
+  }
+}

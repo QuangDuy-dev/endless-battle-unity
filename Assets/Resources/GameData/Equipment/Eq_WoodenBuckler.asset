@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_WoodenBuckler
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_wooden_buckler
+  equipmentName: "Khi\xEAn Tr\xF2n G\u1ED7"
+  description: "M\u1EE5c ti\xEAu: B\u1EA3n th\xE2n.\nHi\u1EC7u \u1EE9ng: T\u1EA1o 1 l\u1EDBp gi\xE1p \u1EA3o b\u1EB1ng 10% M\xE1u T\u1ED1i \u0110a (MaxHP) trong 5s (H\u1ED3i chi\xEAu 7s). \u0110\u1ED3ng th\u1EDDi c\u1EA5p kh\xE1ng nguy\xEAn t\u1ED1 theo h\u1EC7 c\u1EE7a khi\xEAn."
+  icon: {fileID: 21300000, guid: b5e193645c1746a4d8888547a4cd704a, type: 3}
+  ownerScope: 0
+  category: 3
+  elementalType: 0
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 1
+  requiredLevel: 1
+  primaryStat:
+    statType: 0
+    baseValue: 70
+    growthPerLevel: 14
+  grantedSkill: {fileID: 11400000, guid: 210221c24815cad49b9222c0cbf19d32, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

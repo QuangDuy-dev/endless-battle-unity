@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_BossDragonCataclysm
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_boss_dragon_cataclysm
+  skillName: "Thi\xEAn L\xF4i Di\u1EC7t Th\u1EBF"
+  description: "2 pha thi\xEAn l\xF4i h\u1EE7y di\u1EC7t to\xE0n s\xE2n (120% + 140% C\xF4ng Ph\xE9p)."
+  icon: {fileID: 21300000, guid: 4543cad1fc2a68844b2a3fd601afe3e6, type: 3}
+  category: 2
+  weight: 4
+  castDuration: 1.6
+  cooldownDuration: 30
+  hitCount: 2
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 2b9ceca4cd825ea40836b837bd3fea1b, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 61a17a574e7ac0548ad14f70e041695c, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: 7923a0db7e8dbca40a7e7877b397864d, type: 2}
+  - {fileID: 11400000, guid: c0233f8565aafc24da58561b5d970b59, type: 2}
+  - {fileID: 11400000, guid: 460ce7a0857e00e45b585d902b3200fe, type: 2}
+  visualAudio: {fileID: 11400000, guid: 23efb3a04df4b544cb71be8cd662c1e0, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

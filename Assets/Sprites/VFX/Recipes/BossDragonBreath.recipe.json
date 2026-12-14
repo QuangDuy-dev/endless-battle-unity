@@ -1,0 +1,63 @@
+{
+  "setId": "BossDragonBreath",
+  "size": [
+    224,
+    192
+  ],
+  "origin": [
+    112,
+    112
+  ],
+  "duration": 1.15,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.42
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Lightning"
+  ],
+  "layers": [
+    {
+      "effect": "explosions/plasma-explosion",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 31,
+      "light": 1,
+      "palettes": {
+        "Lightning": "arcane"
+      }
+    },
+    {
+      "effect": "lightning/zap-hit",
+      "startTime": 0.08,
+      "offset": [
+        0,
+        -10
+      ],
+      "seed": 41,
+      "light": 0.95,
+      "palettes": {
+        "Lightning": "volt"
+      }
+    },
+    {
+      "effect": "lightning/ball-lightning",
+      "startTime": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "seed": 51,
+      "light": 0.9,
+      "palettes": {
+        "Lightning": "ice"
+      }
+    }
+  ]
+}

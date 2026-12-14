@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 6593d2e27300bbc42b425f6e65c0a5c5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -699029609370958009
+    second: Layer_09_LightMotes_0
+  - first:
+      213: -7253990753385470226
+    second: Layer_09_LightMotes_1
+  - first:
+      213: 2517833099410027649
+    second: Layer_09_LightMotes_2
+  - first:
+      213: -6159865344969577381
+    second: Layer_09_LightMotes_3
+  - first:
+      213: -2718726978063559534
+    second: Layer_09_LightMotes_4
+  - first:
+      213: -727324198513086144
+    second: Layer_09_LightMotes_5
+  - first:
+      213: 7900019053560673703
+    second: Layer_09_LightMotes_6
+  - first:
+      213: -1698030535398462549
+    second: Layer_09_LightMotes_7
+  - first:
+      213: -1644940734436202635
+    second: Layer_09_LightMotes_8
+  - first:
+      213: -4570420938144454742
+    second: Layer_09_LightMotes_9
+  - first:
+      213: -1992575228097948240
+    second: Layer_09_LightMotes_10
+  - first:
+      213: 8793011433745430580
+    second: Layer_09_LightMotes_11
+  - first:
+      213: -5439664069135797191
+    second: Layer_09_LightMotes_12
+  - first:
+      213: -5937237512004096649
+    second: Layer_09_LightMotes_13
+  - first:
+      213: -3229235069326619350
+    second: Layer_09_LightMotes_14
+  - first:
+      213: -8908187458143518837
+    second: Layer_09_LightMotes_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 263
+        width: 141
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747c6fd164c8c46f0800000000000000
+      internalID: -699029609370958009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_1
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 309
+        width: 58
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6ad74d7d5a45b90800000000000000
+      internalID: -7253990753385470226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_2
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 277
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1843e062dd321f220800000000000000
+      internalID: 2517833099410027649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_3
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 335
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c69d8ea13c38aa0800000000000000
+      internalID: -6159865344969577381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_4
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 337
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2941047c734254ad0800000000000000
+      internalID: -2718726978063559534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_5
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 303
+        width: 54
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041f417be7608e5f0800000000000000
+      internalID: -727324198513086144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_6
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 303
+        width: 90
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a53d4e197182ad60800000000000000
+      internalID: 7900019053560673703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_7
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 275
+        width: 38
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: babeecf79326f68e0800000000000000
+      internalID: -1698030535398462549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_8
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 289
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5772c570e1ffb29e0800000000000000
+      internalID: -1644940734436202635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_9
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 293
+        width: 56
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa764e33f5a9290c0800000000000000
+      internalID: -4570420938144454742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_10
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 293
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b59afc1363f854e0800000000000000
+      internalID: -1992575228097948240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_11
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 293
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4383856cf4d070a70800000000000000
+      internalID: 8793011433745430580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_12
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 271
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93474b5895e6284b0800000000000000
+      internalID: -5439664069135797191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_13
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 289
+        width: 89
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d2fdd80f1ba9da0800000000000000
+      internalID: -5937237512004096649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_14
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 265
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d8d8c40d37f23d0800000000000000
+      internalID: -3229235069326619350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_LightMotes_15
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 265
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ff3c454b2cf5480800000000000000
+      internalID: -8908187458143518837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Layer_09_LightMotes_0: -699029609370958009
+      Layer_09_LightMotes_1: -7253990753385470226
+      Layer_09_LightMotes_10: -1992575228097948240
+      Layer_09_LightMotes_11: 8793011433745430580
+      Layer_09_LightMotes_12: -5439664069135797191
+      Layer_09_LightMotes_13: -5937237512004096649
+      Layer_09_LightMotes_14: -3229235069326619350
+      Layer_09_LightMotes_15: -8908187458143518837
+      Layer_09_LightMotes_2: 2517833099410027649
+      Layer_09_LightMotes_3: -6159865344969577381
+      Layer_09_LightMotes_4: -2718726978063559534
+      Layer_09_LightMotes_5: -727324198513086144
+      Layer_09_LightMotes_6: 7900019053560673703
+      Layer_09_LightMotes_7: -1698030535398462549
+      Layer_09_LightMotes_8: -1644940734436202635
+      Layer_09_LightMotes_9: -4570420938144454742
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

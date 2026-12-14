@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
   skillId: skill_demon_curse
   skillName: Warlock Bolt
-  description: Lightning curse from high altitude.
+  description: Lightning strike from high altitude.
   icon: {fileID: 21300000, guid: 89f4930b535fb09479ae9dd51914fc5d, type: 3}
   category: 1
   weight: 1
@@ -22,8 +22,10 @@ MonoBehaviour:
   cooldownDuration: 2.8
   hitCount: 1
   delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
   targetFilter: {fileID: 11400000, guid: 97a926cc6d4bbbd47880d7d10cb180b7, type: 2}
-  deliveryMethod: {fileID: 11400000, guid: 10c7c871678bbdd4cb714fcb9737fa94, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 61bf5b7f402901343b8c575db9368805, type: 2}
   impactActions:
   - {fileID: 11400000, guid: 0eac56c99f0c5cd40a07350f90804ccc, type: 2}
   - {fileID: 11400000, guid: 59c72af144e315f498080a126829aec0, type: 2}

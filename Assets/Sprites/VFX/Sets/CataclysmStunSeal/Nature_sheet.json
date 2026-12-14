@@ -1,0 +1,13 @@
+{
+  "setId": "CataclysmStunSeal",
+  "element": "Nature",
+  "cellWidth": 256,
+  "cellHeight": 256,
+  "frameCount": 23,
+  "fps": 22,
+  "pixelsPerUnit": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.5,
+  "sortingOrder": 35,
+  "loop": false
+}

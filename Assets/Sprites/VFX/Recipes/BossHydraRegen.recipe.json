@@ -1,0 +1,50 @@
+{
+  "setId": "BossHydraRegen",
+  "size": [
+    208,
+    176
+  ],
+  "origin": [
+    104,
+    128
+  ],
+  "duration": 1.15,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.28
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Water"
+  ],
+  "layers": [
+    {
+      "effect": "nature/tornado",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 311,
+      "light": 0.9,
+      "palettes": {
+        "Water": "water"
+      }
+    },
+    {
+      "effect": "holy/heal-aoe",
+      "startTime": 0.04,
+      "offset": [
+        0,
+        -20
+      ],
+      "seed": 312,
+      "light": 1,
+      "palettes": {
+        "Water": "poison"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "setId": "TwinBeamHorizontal",
+  "element": "Nature",
+  "cellWidth": 288,
+  "cellHeight": 96,
+  "frameCount": 22,
+  "fps": 22,
+  "pixelsPerUnit": 32,
+  "pivotX": 0.16,
+  "pivotY": 0.5,
+  "sortingOrder": 32,
+  "loop": false
+}

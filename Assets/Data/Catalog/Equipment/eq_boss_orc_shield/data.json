@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_BossOrcShield",
+  "equipmentId": "eq_boss_orc_shield",
+  "equipmentName": "Khiên Chiến Tướng",
+  "category": "Defense",
+  "rarity": "Legendary",
+  "weight": 2,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Earth",
+  "elements": [
+    "Earth"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/shield.png",
+  "description": "[Độc quyền Boss Orc Warlord] Giáp đất 10% MaxHP (5s) + Buff +25% PDef (5s).",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossOrcShield",
+    "skillId": "eq_boss_orc_shield_skill",
+    "skillName": "Khiên Chiến Tướng",
+    "element": "Earth",
+    "castDuration": 0.5,
+    "cooldownDuration": 7,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "visualAudioAsset": "VAB_BossOrcShield",
+    "impacts": [
+      {
+        "assetName": "Imp_BossOrcShield_Sh",
+        "kind": "ApplyState",
+        "stateAsset": "State_Shield",
+        "duration": 5,
+        "magnitude": 0.1,
+        "chance": 1,
+        "isPercentage": true
+      }
+    ]
+  }
+}

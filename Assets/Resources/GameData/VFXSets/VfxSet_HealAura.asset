@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_HealAura
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: HealAura
+  defaultPrefab: {fileID: 1226759098282071073, guid: c3b886cdef7cf644b9effff0aa0043bb, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 7317120286635130866, guid: e818c89b19a55fa4d84c78c3fb54cd61, type: 3}
+  - Element: 1
+    Prefab: {fileID: 7563817793732917571, guid: 9c525a10bd39afc49a1b8f81a6c189a2, type: 3}
+  - Element: 4
+    Prefab: {fileID: 3394120818253412156, guid: 77454e8097934374b82f38647efd71ba, type: 3}
+  - Element: 5
+    Prefab: {fileID: 614883409345842566, guid: 4b237abfd0a3c554e890638a4151a79e, type: 3}
+  - Element: 2
+    Prefab: {fileID: 9006976412807586648, guid: 34b776cd5e1569a44b36f5c1d58a46cd, type: 3}

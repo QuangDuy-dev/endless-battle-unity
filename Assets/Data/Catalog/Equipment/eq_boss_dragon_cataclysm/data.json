@@ -1,0 +1,66 @@
+{
+  "assetName": "Eq_BossDragonCataclysm",
+  "equipmentId": "eq_boss_dragon_cataclysm",
+  "equipmentName": "Thiên Lôi Diệt Thế",
+  "description": "[Boss Ultimate] Mục tiêu: Toàn bộ phe Hero. Hit 1: 120% Công Phép (Sét trời); Hit 2: 140% Công Phép (Nổ Plasma) + 50% Choáng 1.2s.",
+  "category": "Special",
+  "element": "Lightning",
+  "randomizeElementOnDrop": false,
+  "ownerScope": "EnemyOnly",
+  "weight": 4,
+  "requiredLevel": 1,
+  "primaryStatType": "MagicAttack",
+  "primaryBase": 60,
+  "primaryPerLevel": 10,
+  "iconPath": "Assets/Sprites/UI/Items/staff20.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_BossDragonCatP1",
+      "kind": "Damage",
+      "multiplier": 1.2,
+      "damageType": "Magic",
+      "element": "Lightning",
+      "onlyOnHitIndex": 0,
+      "primaryTargetOnly": false
+    },
+    {
+      "assetName": "Impact_BossDragonCatP2",
+      "kind": "Damage",
+      "multiplier": 1.4,
+      "damageType": "Magic",
+      "element": "Lightning",
+      "onlyOnHitIndex": 1,
+      "primaryTargetOnly": false
+    },
+    {
+      "assetName": "Impact_BossDragonCatStun",
+      "kind": "ApplyState",
+      "stateAsset": "State_Stun",
+      "duration": 1.2,
+      "magnitude": 1,
+      "chance": 50,
+      "isPercentage": false
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_BossDragonCataclysm",
+    "skillId": "sk_boss_dragon_cataclysm",
+    "skillName": "Thiên Lôi Diệt Thế",
+    "description": "2 pha thiên lôi hủy diệt toàn sân (120% + 140% Công Phép).",
+    "category": "Special",
+    "weight": 4,
+    "castDuration": 1.6,
+    "cooldown": 30,
+    "hitCount": 2,
+    "filterAsset": "Filter_AllEnemies",
+    "deliveryAsset": "Delivery_RadialBlast",
+    "impactAssets": [
+      "Impact_BossDragonCatP1",
+      "Impact_BossDragonCatP2",
+      "Impact_BossDragonCatStun"
+    ],
+    "vabAsset": "VAB_BossDragonCataclysm",
+    "iconPath": "Assets/Sprites/UI/Items/staff20.png"
+  }
+}

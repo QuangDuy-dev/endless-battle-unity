@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_BossOrcAxe
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_boss_orc_axe
+  equipmentName: "Chi\u1EBFn Ph\u1EE7 Ch\xE9m Ngang"
+  description: "[\u0110\u1ED9c quy\u1EC1n Boss Orc Warlord] Ch\xE9m r\xECu n\u1EB7ng v\xE0o Hero (1 hit, 125% PAtk)."
+  icon: {fileID: 21300000, guid: b36530b4d29986b4e971cdb0ade31306, type: 3}
+  ownerScope: 0
+  category: 0
+  elementalType: 3
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 2
+  requiredLevel: 1
+  primaryStat:
+    statType: 1
+    baseValue: 15
+    growthPerLevel: 3
+  grantedSkill: {fileID: 11400000, guid: 5833b5d6708e34c46bea6efd3188e403, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

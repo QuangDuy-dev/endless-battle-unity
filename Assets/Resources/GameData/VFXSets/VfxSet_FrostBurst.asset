@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_FrostBurst
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: FrostBurst
+  defaultPrefab: {fileID: 1826894455291235945, guid: 19b02e61d70c8314084f664117825966, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 2105324018110585870, guid: 9533bdf9d8f6f9c47b3351c7f97ee927, type: 3}
+  - Element: 1
+    Prefab: {fileID: 5558218698572227558, guid: fcf2214d198676f49aecea079229d5b4, type: 3}
+  - Element: 4
+    Prefab: {fileID: 4194381421738984116, guid: 4f0262088fba9124ead753e6884dfef1, type: 3}
+  - Element: 5
+    Prefab: {fileID: 3475793358001413639, guid: 48c4c8896983cbb4c9e8e4f0c3c867e8, type: 3}
+  - Element: 2
+    Prefab: {fileID: 8928429459977471130, guid: c729b4c2685ce0944baea5a7c01b0173, type: 3}

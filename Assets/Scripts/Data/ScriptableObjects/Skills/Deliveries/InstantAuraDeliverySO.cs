@@ -27,5 +27,34 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Deliveries
                 }
             }
         }
+
+        public override bool TryBuildCastSweep(
+            CombatEntity caster,
+            IReadOnlyList<CombatEntity> targets,
+            SkillDefinitionSO skill,
+            out DeliveryVfxSweep sweep)
+        {
+            CombatEntity anchor = (targets != null && targets.Count > 0 && targets[0] != null) ? targets[0] : caster;
+            if (anchor == null)
+            {
+                sweep = default;
+                return false;
+            }
+
+            Vector3 center = anchor.GetCenterPosition();
+            float scale = (skill != null && skill.VisualAudio != null && skill.VisualAudio.VfxScale > 0.05f)
+                ? skill.VisualAudio.VfxScale
+                : 1.65f;
+            sweep = new DeliveryVfxSweep
+            {
+                StartPos = center,
+                EndPos = center,
+                Scale = scale,
+                FlipX = false,
+                Duration = skill != null ? Mathf.Max(0.4f, skill.CastDuration) : 0.5f,
+                OrientAlongTrajectory = false
+            };
+            return true;
+        }
     }
 }

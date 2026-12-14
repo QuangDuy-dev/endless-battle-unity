@@ -1,0 +1,28 @@
+{
+  "setId": "GreatswordSweep",
+  "size": [224, 104],
+  "origin": [112, 68],
+  "duration": 0.75,
+  "fps": 24,
+  "pixelsPerUnit": 48,
+  "pivot": [0.5, 0.35],
+  "sortingOrder": 28,
+  "elements": ["Fire", "Water", "Earth", "Lightning", "Nature", "Neutral"],
+  "layers": [
+    {
+      "effect": "melee/spear-sweep",
+      "startTime": 0.0,
+      "offset": [0, 0],
+      "seed": 41,
+      "light": 1.0,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "water",
+        "Earth": "earth",
+        "Lightning": "volt",
+        "Nature": "leaf",
+        "Neutral": "metal"
+      }
+    }
+  ]
+}

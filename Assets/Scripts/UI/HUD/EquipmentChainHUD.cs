@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 using EndlessBattle.Combat.Entities;
 using EndlessBattle.Combat.Queue;
 using EndlessBattle.Data.ScriptableObjects.Skills;
@@ -14,6 +15,8 @@ namespace EndlessBattle.UI.HUD
 
         [SerializeField] private Transform slotsContainer;
         [SerializeField] private EquipmentChainSlotUI slotPrefab;
+        [SerializeField] private float slotHorizontalSpacing = 38f;
+        [SerializeField] private float slotVerticalSpacing = 12f;
 
         private readonly List<EquipmentChainSlotUI> spawnedSlots = new List<EquipmentChainSlotUI>();
         private readonly Dictionary<SkillInstance, int> queuePosByInstance = new Dictionary<SkillInstance, int>();
@@ -39,9 +42,39 @@ namespace EndlessBattle.UI.HUD
             Refresh();
         }
 
+        private void Awake()
+        {
+            HideBackdropBox();
+            ApplyDynamicSpacing();
+        }
+
+        private void HideBackdropBox()
+        {
+            var bg = GetComponent<Image>();
+            if (bg != null)
+            {
+                bg.color = new Color(0f, 0f, 0f, 0f);
+                bg.raycastTarget = false;
+                bg.enabled = false;
+            }
+        }
+
+        private void ApplyDynamicSpacing()
+        {
+            if (slotsContainer == null) return;
+            var grid = slotsContainer.GetComponent<GridLayoutGroup>();
+            if (grid != null)
+            {
+                grid.spacing = new Vector2(slotHorizontalSpacing, slotVerticalSpacing);
+            }
+        }
+
         private void EnsureSlotsPool()
         {
             if (slotsContainer == null || slotPrefab == null || spawnedSlots.Count > 0) return;
+
+            HideBackdropBox();
+            ApplyDynamicSpacing();
 
             for (int i = 0; i < MAX_SLOTS; i++)
             {
@@ -77,15 +110,31 @@ namespace EndlessBattle.UI.HUD
 
                 if (item != null && item.Data != null && item.Data.GrantedSkill != null && allRegistered != null)
                 {
-                    // Match each equipped slot 1-to-1 with its own distinct SkillInstance (supports duplicate weapons!)
+                    // Prefer exact 1-to-1 InstanceId match (supports duplicate weapons with distinct rolled elements!)
                     for (int k = 0; k < allRegistered.Count; k++)
                     {
                         var candidate = allRegistered[k];
-                        if (candidate != null && candidate.Definition == item.Data.GrantedSkill && !usedInstances.Contains(candidate))
+                        if (candidate != null && !usedInstances.Contains(candidate) &&
+                            !string.IsNullOrEmpty(item.InstanceId) && candidate.SourceItemInstanceId == item.InstanceId)
                         {
                             skillInst = candidate;
                             usedInstances.Add(candidate);
                             break;
+                        }
+                    }
+
+                    // Fallback match by SkillDefinitionSO for legacy/test setups
+                    if (skillInst == null)
+                    {
+                        for (int k = 0; k < allRegistered.Count; k++)
+                        {
+                            var candidate = allRegistered[k];
+                            if (candidate != null && candidate.Definition == item.Data.GrantedSkill && !usedInstances.Contains(candidate))
+                            {
+                                skillInst = candidate;
+                                usedInstances.Add(candidate);
+                                break;
+                            }
                         }
                     }
 
@@ -99,6 +148,7 @@ namespace EndlessBattle.UI.HUD
 
                 bool hasNextInSameRow = (i + 1 < unlockedCount) && ((i + 1) % SLOTS_PER_ROW != 0);
                 slot.SetConnectorVisible(hasNextInSameRow);
+                slot.transform.SetAsLastSibling();
             }
         }
 

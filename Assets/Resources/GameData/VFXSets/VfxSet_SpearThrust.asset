@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_SpearThrust
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: SpearThrust
+  defaultPrefab: {fileID: 3751228612642106959, guid: 1ea0d19dfc138134a8136100e708409f, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 5104503756031323983, guid: 01fcba81269c77c40ab2054d8a058d88, type: 3}
+  - Element: 1
+    Prefab: {fileID: 524391004367951487, guid: 0825726ab923c5646bea33f8f3582a78, type: 3}
+  - Element: 4
+    Prefab: {fileID: 1204532719377078079, guid: bf2436ef78c992749be2c4971c57a946, type: 3}
+  - Element: 5
+    Prefab: {fileID: 3043197839670358052, guid: acde91a3cd074a0429d18d2d46b5a46f, type: 3}
+  - Element: 2
+    Prefab: {fileID: 4156124299194816144, guid: 3acbd0b4c0eada2458bee400578ad57e, type: 3}

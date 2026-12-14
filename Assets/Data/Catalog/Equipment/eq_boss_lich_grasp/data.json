@@ -1,0 +1,51 @@
+{
+  "assetName": "Eq_BossLichGrasp",
+  "equipmentId": "eq_boss_lich_grasp",
+  "equipmentName": "Bàn Tay Vong Hồn",
+  "category": "Special",
+  "rarity": "Legendary",
+  "weight": 3,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Nature",
+  "elements": [
+    "Nature"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/staff2.png",
+  "description": "[Độc quyền Boss Lich Lord] Cột tử khí trỗi dậy (2 hit, 95% MAtk/hit) + gây Trúng Độc cộng dồn độc lập.",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossLichGrasp",
+    "skillId": "eq_boss_lich_grasp_skill",
+    "skillName": "Bàn Tay Vong Hồn",
+    "element": "Nature",
+    "castDuration": 0.7,
+    "cooldownDuration": 15,
+    "hitCount": 2,
+    "targetFilterAsset": "Filter_FrontmostEnemy",
+    "deliveryAsset": "Delivery_OverheadDrop",
+    "visualAudioAsset": "VAB_BossLichGrasp",
+    "impacts": [
+      {
+        "assetName": "Imp_BossLichGrasp_Dmg",
+        "kind": "Damage",
+        "multiplier": 0.95,
+        "damageType": "Magic",
+        "element": "Nature"
+      },
+      {
+        "assetName": "Imp_BossLichGrasp_Poi",
+        "kind": "IndependentDot",
+        "stateAsset": "Poison",
+        "duration": 0,
+        "magnitude": 0
+      }
+    ]
+  }
+}

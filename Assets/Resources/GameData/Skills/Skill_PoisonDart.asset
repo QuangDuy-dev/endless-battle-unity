@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_PoisonDart
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_poison_dart
+  skillName: "Phi Ti\xEAu \u0110\u1ED9c"
+  description: "Ph\xF3ng phi ti\xEAu 70% C\xF4ng VL + Tr\xFAng \u0110\u1ED9c 4s."
+  icon: {fileID: 21300000, guid: 8f92558f584736a408b551740f73ddb0, type: 3}
+  category: 1
+  weight: 1
+  castDuration: 0.45
+  cooldownDuration: 5
+  hitCount: 1
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: ded2765d076cf2c4b9f6264e10e7418e, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 10c7c871678bbdd4cb714fcb9737fa94, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: c0653098386ab934f9168fd005c20e14, type: 2}
+  - {fileID: 11400000, guid: cd45f58a8a4a5a4409d9b4bba8471539, type: 2}
+  visualAudio: {fileID: 11400000, guid: fccb1f19cd2aa7b498814d5c940dacfd, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

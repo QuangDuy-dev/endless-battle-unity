@@ -1,0 +1,32 @@
+{
+  "assetName": "BG_DarkForest",
+  "themeId": "bg_dark_forest",
+  "themeName": "Rừng Sương Đêm",
+  "description": "Nền rừng pixel 12 lớp parallax chuẩn (đã kiểm duyệt in-game).",
+  "spriteFolder": "Assets/Sprites/Background/Forest",
+  "spritePpu": 32,
+  "previewSprite": "Layer_0006_4.png",
+  "cameraColorHex": "#0D0F1C",
+  "floorColorHex": "#0D1112",
+  "bgmPath": "Assets/Audio/BGM/bgm_dark_forest.wav",
+  "bgmVolume": 1.0,
+  "ambientPath": "Assets/Audio/Ambient/amb_dark_forest.wav",
+  "ambientVolume": 1.0,
+  "isVerified": true,
+  "createdWithPixelcore": false,
+  "livingProps": [],
+  "layers": [
+    { "fileName": "Layer_0011_0.png", "sortingOrder": -120, "speedFactor": 0.05, "baseAlpha": 1.0 },
+    { "fileName": "Layer_0010_1.png", "sortingOrder": -110, "speedFactor": 0.10, "baseAlpha": 1.0 },
+    { "fileName": "Layer_0009_2.png", "sortingOrder": -100, "speedFactor": 0.18, "baseAlpha": 1.0 },
+    { "fileName": "Layer_0008_3.png", "sortingOrder": -90, "speedFactor": 0.26, "baseAlpha": 1.0 },
+    { "fileName": "Layer_0007_Lights.png", "sortingOrder": -80, "speedFactor": 0.30, "baseAlpha": 0.35 },
+    { "fileName": "Layer_0006_4.png", "sortingOrder": -70, "speedFactor": 0.38, "baseAlpha": 1.0 },
+    { "fileName": "Layer_0005_5.png", "sortingOrder": -60, "speedFactor": 0.48, "baseAlpha": 1.0 },
+    { "fileName": "Layer_0004_Lights.png", "sortingOrder": -50, "speedFactor": 0.54, "baseAlpha": 0.35 },
+    { "fileName": "Layer_0003_6.png", "sortingOrder": -40, "speedFactor": 0.66, "baseAlpha": 1.0 },
+    { "fileName": "Layer_0002_7.png", "sortingOrder": -30, "speedFactor": 0.78, "baseAlpha": 1.0 },
+    { "fileName": "Layer_0001_8.png", "sortingOrder": -20, "speedFactor": 0.90, "baseAlpha": 1.0 },
+    { "fileName": "Layer_0000_9.png", "sortingOrder": -10, "speedFactor": 1.00, "baseAlpha": 1.0 }
+  ]
+}

@@ -13,63 +13,91 @@ MonoBehaviour:
   m_Name: Wave_07
   m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Progression.WaveDataSO
   waveIndex: 7
+  levelOverride: 0
   subWaves:
   - SubWaveIndex: 1
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
     Spawns:
     - Monster: {fileID: 11400000, guid: a7c464a22805c8947ba41ed483125ef5, type: 2}
       SlotIndex: 0
       Delay: 0
+      LevelOverride: 0
     - Monster: {fileID: 11400000, guid: a7c464a22805c8947ba41ed483125ef5, type: 2}
       SlotIndex: 1
       Delay: 0
+      LevelOverride: 0
     ReinforcementSpawns: []
     ReinforcementDelay: 4
-    TransitionWalkDuration: 3.5
+    TransitionWalkDuration: 2
   - SubWaveIndex: 2
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
     Spawns:
     - Monster: {fileID: 11400000, guid: e1816b72b7b73d54faa367efc567ead8, type: 2}
       SlotIndex: 4
       Delay: 0
+      LevelOverride: 0
     - Monster: {fileID: 11400000, guid: d9381fdca81253b44b38c7bd7538af6e, type: 2}
       SlotIndex: 5
       Delay: 0
+      LevelOverride: 0
     ReinforcementSpawns: []
     ReinforcementDelay: 4
-    TransitionWalkDuration: 3.5
+    TransitionWalkDuration: 2
   - SubWaveIndex: 3
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
     Spawns:
     - Monster: {fileID: 11400000, guid: a7c464a22805c8947ba41ed483125ef5, type: 2}
       SlotIndex: 0
       Delay: 0
+      LevelOverride: 0
     - Monster: {fileID: 11400000, guid: d9381fdca81253b44b38c7bd7538af6e, type: 2}
       SlotIndex: 4
       Delay: 0
+      LevelOverride: 0
     - Monster: {fileID: 11400000, guid: c7ec207f7dd7be0478fa60b5c3722f8a, type: 2}
       SlotIndex: 8
       Delay: 0
+      LevelOverride: 0
     ReinforcementSpawns: []
     ReinforcementDelay: 4
-    TransitionWalkDuration: 3.5
+    TransitionWalkDuration: 2
   - SubWaveIndex: 4
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
     Spawns:
     - Monster: {fileID: 11400000, guid: a7c464a22805c8947ba41ed483125ef5, type: 2}
       SlotIndex: 1
       Delay: 0
+      LevelOverride: 0
     - Monster: {fileID: 11400000, guid: c7ec207f7dd7be0478fa60b5c3722f8a, type: 2}
       SlotIndex: 8
       Delay: 0
+      LevelOverride: 0
     - Monster: {fileID: 11400000, guid: c7ec207f7dd7be0478fa60b5c3722f8a, type: 2}
       SlotIndex: 9
       Delay: 0
+      LevelOverride: 0
     ReinforcementSpawns: []
     ReinforcementDelay: 4
-    TransitionWalkDuration: 3.5
+    TransitionWalkDuration: 2
+  normalTrickle:
+    Enabled: 0
+    TotalNormalQuota: 0
+    MaxSimultaneousOnBoard: 10
+    SpawnIntervalSec: 1.25
+    NormalCandidates: []
+  equipmentPool: []
   initialSpawns:
   - Monster: {fileID: 11400000, guid: a7c464a22805c8947ba41ed483125ef5, type: 2}
     SlotIndex: 0
     Delay: 0
+    LevelOverride: 0
   - Monster: {fileID: 11400000, guid: a7c464a22805c8947ba41ed483125ef5, type: 2}
     SlotIndex: 1
     Delay: 0
+    LevelOverride: 0
   reinforcementSpawns: []
   reinforcementDelay: 4

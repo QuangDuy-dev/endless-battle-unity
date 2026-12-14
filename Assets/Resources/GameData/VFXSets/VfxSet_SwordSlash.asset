@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_SwordSlash
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: SwordSlash
+  defaultPrefab: {fileID: 2967646773484721766, guid: 763d454b82ed1374abec9cc01e6ccdf4, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 2671776711570829673, guid: 60f0164766163354e8212ef442dbd2eb, type: 3}
+  - Element: 1
+    Prefab: {fileID: 5205662770017098139, guid: 993b2b737c5aef148aefd9b9382cd53b, type: 3}
+  - Element: 4
+    Prefab: {fileID: 3978215998535933366, guid: fe2719741e75be94ea69d954cdd4c63a, type: 3}
+  - Element: 5
+    Prefab: {fileID: 5880391719700185069, guid: 1e914e0b2cff1b74d85fd2b16c1e5fed, type: 3}
+  - Element: 2
+    Prefab: {fileID: 2421816024790841036, guid: cb51913a391e56a4bb3286b3edc76266, type: 3}

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_BossGolemQuake
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_boss_golem_quake
+  equipmentName: "\u0110\u1ECBa Ch\u1EA5n Dung Nham"
+  description: "[\u0110\u1ED9c quy\u1EC1n Boss Magma Golem] C\u1ED9t l\u1EEDa dung nham phun tr\xE0o (2 hit: 95% PAtk + 80% MAtk) + g\xE2y Thi\xEAu \u0110\u1ED1t c\u1ED9ng d\u1ED3n \u0111\u1ED9c l\u1EADp."
+  icon: {fileID: 21300000, guid: b36530b4d29986b4e971cdb0ade31306, type: 3}
+  ownerScope: 0
+  category: 2
+  elementalType: 1
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 3
+  requiredLevel: 1
+  primaryStat:
+    statType: 1
+    baseValue: 15
+    growthPerLevel: 3
+  grantedSkill: {fileID: 11400000, guid: 635b90d5da261b64e94af45b537e0422, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

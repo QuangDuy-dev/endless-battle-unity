@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_RainBow
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_rain_bow
+  equipmentName: "Cung M\u01B0a T\xEAn"
+  description: "M\u1EE5c ti\xEAu: 2 k\u1EBB \u0111\u1ECBch ng\u1EABu nhi\xEAn \u1EDF m\u1ECDi t\u1EA7ng.\n\u0110\xF2n \u0111\xE1nh: 2 hit, g\xE2y 40% C\xF4ng V\u1EADt L\xFD m\u1ED7i hit tr\xEAn t\u1EEBng m\u1EE5c ti\xEAu (t\u1ED5ng 80%/m\u1EE5c ti\xEAu)."
+  icon: {fileID: 21300000, guid: 92d7d72748002844ebaf609beb919b5b, type: 3}
+  ownerScope: 0
+  category: 1
+  elementalType: 0
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 2
+  requiredLevel: 1
+  primaryStat:
+    statType: 1
+    baseValue: 27
+    growthPerLevel: 4.8
+  grantedSkill: {fileID: 11400000, guid: f8a86203032cb3645b5fb358927e2206, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

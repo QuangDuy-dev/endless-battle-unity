@@ -1,0 +1,36 @@
+{
+  "assetName": "Eq_HunterBow",
+  "equipmentId": "eq_hunter_bow",
+  "equipmentName": "Cung Săn Nhẹ",
+  "description": "Mục tiêu: Ưu tiên 1 kẻ địch ở tầng Cao nhất và Xa nhất.\nĐòn đánh: 1 hit, gây 100% Công Vật Lý của chủ sở hữu.",
+  "category": "Ranged",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 1,
+  "requiredLevel": 1,
+  "primaryStatType": "PhysicalAttack",
+  "primaryBase": 18,
+  "primaryPerLevel": 3.2,
+  "iconPath": "Assets/Sprites/UI/Items/bow.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    { "assetName": "Impact_HunterArrowShot", "kind": "Damage", "multiplier": 1.0, "damageType": "Physical", "element": "None" }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_HunterArrowShot",
+    "skillId": "sk_hunter_arrow_shot",
+    "skillName": "Bắn Tên Tỉa",
+    "description": "Bắn 1 mũi tên vào kẻ địch cao nhất và xa nhất, gây 100% Công Vật Lý.",
+    "category": "Ranged",
+    "weight": 1,
+    "castDuration": 0.5,
+    "cooldown": 4.0,
+    "hitCount": 1,
+    "filterAsset": "Filter_HighestFarthest",
+    "deliveryAsset": "Delivery_ProjectileFlight",
+    "impactAssets": ["Impact_HunterArrowShot"],
+    "vabAsset": "VAB_HunterArrow",
+    "iconPath": "Assets/Sprites/UI/Items/bow.png"
+  }
+}

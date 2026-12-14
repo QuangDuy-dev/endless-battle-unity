@@ -1,0 +1,10 @@
+{
+  "targetWorldHeight": 2.6,
+  "anchorOverride": {
+    "hasOverride": true,
+    "centerX": 0.01,
+    "feetY": 0.0625,
+    "centerY": 0.33,
+    "headY": 0.78125
+  }
+}

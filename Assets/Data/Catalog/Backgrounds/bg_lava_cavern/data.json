@@ -1,0 +1,36 @@
+{
+  "assetName": "BG_LavaCavern",
+  "themeId": "bg_lava_cavern",
+  "themeName": "Hang Động Dung Nham",
+  "description": "Nền hang động núi lửa 8 lớp 464x396 @ PPU=16 chuẩn pixelcore WebGL2 với sương khói tím đỏ ấm, vách đá cliffFace, trụ bazan nứt dung nham, cầu vòm đá, lồng sắt treo đung đưa, cột dung nham phun trào định kỳ và tàn lửa bay lên.",
+  "spriteFolder": "Assets/Sprites/Background/LavaCavern",
+  "spritePpu": 16,
+  "previewSprite": "Layer_04_BasaltPillars.png",
+  "cameraColorHex": "#261826",
+  "floorColorHex": "#211824",
+  "bgmPath": "Assets/Audio/BGM/bgm_lava_cavern.wav",
+  "bgmVolume": 1.0,
+  "ambientPath": "Assets/Audio/Ambient/amb_lava_cavern.wav",
+  "ambientVolume": 1.0,
+  "isVerified": true,
+  "createdWithPixelcore": true,
+  "customBehaviorType": "",
+  "layers": [
+    { "fileName": "Layer_00_CavernAir.png",     "sortingOrder": -120, "speedFactor": 0.02, "baseAlpha": 1.0 },
+    { "fileName": "Layer_01_MagmaFissures.png", "sortingOrder": -110, "speedFactor": 0.06, "baseAlpha": 1.0 },
+    { "fileName": "Layer_02_FarCliffs.png",     "sortingOrder": -100, "speedFactor": 0.14, "baseAlpha": 1.0 },
+    { "fileName": "Layer_03_FarCeiling.png",    "sortingOrder": -90,  "speedFactor": 0.22, "baseAlpha": 1.0 },
+    { "fileName": "Layer_04_BasaltPillars.png", "sortingOrder": -70,  "speedFactor": 0.42, "baseAlpha": 1.0 },
+    { "fileName": "Layer_05_ArchBridge.png",    "sortingOrder": -55,  "speedFactor": 0.54, "baseAlpha": 1.0 },
+    { "fileName": "Layer_06_LavaRiver.png",     "sortingOrder": -35,  "speedFactor": 0.74, "baseAlpha": 1.0, "ambientDriftSpeed": 0.18 },
+    { "fileName": "Layer_07_VolcanicFloor.png", "sortingOrder": -10,  "speedFactor": 0.96, "baseAlpha": 1.0 }
+  ],
+  "livingProps": [
+    { "propName": "HangingCage_Left",  "motionType": "Swing",        "frames": ["Prop_HangingCage.png"], "sortingOrder": -62, "localPos": [-5.2, 4.4],  "scale": 1.0, "swingAngle": 8.0,  "bobFrequency": 1.05, "swingPivotOffset": [0, 2.5], "parallaxSpeedFactor": 0.42, "wrapHalfWidth": 13.34 },
+    { "propName": "HangingCage_Right", "motionType": "Swing",        "frames": ["Prop_HangingCage.png"], "sortingOrder": -62, "localPos": [5.8, 4.8],   "scale": 1.0, "swingAngle": -7.5, "bobFrequency": 0.95, "swingPivotOffset": [0, 2.5], "parallaxSpeedFactor": 0.42, "wrapHalfWidth": 13.34 },
+    { "propName": "LavaGeyser_Left",   "motionType": "BobAndPulse",  "frames": ["Prop_LavaGeyser.png"],  "sortingOrder": -32, "localPos": [-4.5, -7.2], "scale": 1.0, "bobAmplitude": 1.1, "bobFrequency": 1.1, "minAlpha": 0.0, "parallaxSpeedFactor": 0.74, "wrapHalfWidth": 13.34 },
+    { "propName": "LavaGeyser_Right",  "motionType": "BobAndPulse",  "frames": ["Prop_LavaGeyser.png"],  "sortingOrder": -32, "localPos": [4.8, -7.2],  "scale": 1.0, "bobAmplitude": 1.0, "bobFrequency": 0.85, "minAlpha": 0.0, "parallaxSpeedFactor": 0.74, "wrapHalfWidth": 13.34 },
+    { "propName": "Ember_01",          "motionType": "DriftAndFade", "frames": ["Prop_Ember.png"],       "sortingOrder": -20, "localPos": [-3.2, -5.0], "scale": 1.0, "moveSpeed": [0.15, 1.1], "bobFrequency": 1.8, "minAlpha": 0.15, "parallaxSpeedFactor": 0.74, "wrapHalfWidth": 10.0 },
+    { "propName": "Ember_02",          "motionType": "DriftAndFade", "frames": ["Prop_Ember.png"],       "sortingOrder": -20, "localPos": [2.8, -4.0],  "scale": 1.0, "moveSpeed": [-0.12, 1.3], "bobFrequency": 2.2, "minAlpha": 0.15, "parallaxSpeedFactor": 0.74, "wrapHalfWidth": 10.0 }
+  ]
+}

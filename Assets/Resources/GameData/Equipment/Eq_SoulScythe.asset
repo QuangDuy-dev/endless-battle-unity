@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_SoulScythe
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_soul_scythe
+  equipmentName: "L\u01B0\u1EE1i H\xE1i H\xFAt H\u1ED3n"
+  description: "M\u1EE5c ti\xEAu: K\u1EBB \u0111\u1ECBch \u0111\u1EA7u ti\xEAn \u1EDF t\u1EA7ng M\u1EB7t \u0110\u1EA5t v\xE0 1 k\u1EBB \u0111\u1ECBch ngay sau n\xF3.\n\u0110\xF2n \u0111\xE1nh: 1 hit, g\xE2y 85% C\xF4ng Ph\xE9p m\u1ED7i m\u1EE5c ti\xEAu."
+  icon: {fileID: 21300000, guid: b36530b4d29986b4e971cdb0ade31306, type: 3}
+  ownerScope: 0
+  category: 0
+  elementalType: 0
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 2
+  requiredLevel: 1
+  primaryStat:
+    statType: 2
+    baseValue: 30
+    growthPerLevel: 5.4
+  grantedSkill: {fileID: 11400000, guid: 75719badb9d421f4b8b517099a6b0309, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

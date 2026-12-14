@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using EndlessBattle.Combat.Entities;
 using EndlessBattle.Combat.Formulas;
@@ -15,17 +16,35 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Impacts
         [SerializeField] private DamageType damageType = DamageType.Physical;
         [SerializeField] private ElementalType elementalType = ElementalType.None;
         [SerializeField] private bool allowCritical = true;
+        [SerializeField] private int onlyOnHitIndex = -1;
+        [SerializeField] private bool primaryTargetOnly = false;
 
         public float DamageMultiplier => damageMultiplier;
         public DamageType DamageType => damageType;
         public ElementalType ElementalType => elementalType;
 
-        public void Configure(float multiplier, DamageType dmgType, ElementalType elemType, bool canCrit = true)
+        public void Configure(float multiplier, DamageType dmgType, ElementalType elemType, bool canCrit = true, int hitIndexFilter = -1, bool primaryOnly = false)
         {
             damageMultiplier = multiplier;
             damageType = dmgType;
             elementalType = elemType;
             allowCritical = canCrit;
+            onlyOnHitIndex = hitIndexFilter;
+            primaryTargetOnly = primaryOnly;
+        }
+
+        public override void ExecuteImpact(SkillExecutionContext context)
+        {
+            if (context == null) return;
+            ExecuteInternal(
+                context.Caster,
+                context.Target,
+                context.Skill,
+                context.HitIndex,
+                context.TotalHits,
+                context.Report,
+                context.EffectiveElements,
+                context);
         }
 
         public override void ExecuteImpact(
@@ -36,13 +55,55 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Impacts
             int totalHits,
             SkillExecutionReport report)
         {
-            if (caster == null || target == null || !target.IsAlive) return;
+            ExecuteInternal(caster, target, skill, hitIndex, totalHits, report, null, null);
+        }
 
-            // Height tier check: ground melee cannot strike Super-High tier
+        private void ExecuteInternal(
+            CombatEntity caster,
+            CombatEntity target,
+            SkillDefinitionSO skill,
+            int hitIndex,
+            int totalHits,
+            SkillExecutionReport report,
+            IReadOnlyList<ElementalType> contextElements,
+            SkillExecutionContext context)
+        {
+            if (caster == null || target == null || !target.IsAlive) return;
+            if (onlyOnHitIndex >= 0 && hitIndex != onlyOnHitIndex) return;
+            if (primaryTargetOnly && report != null && report.PrimaryTarget != null && target != report.PrimaryTarget) return;
+
             var category = skill != null ? skill.Category : EquipmentCategory.Melee;
             if (!HeightDamageFilter.CanHitTarget(caster, target, category))
             {
                 return;
+            }
+
+            IReadOnlyList<ElementalType> effectiveElements = null;
+            ElementalType primaryElement = elementalType;
+            if (damageType != DamageType.TrueDamage)
+            {
+                if (contextElements != null && contextElements.Count > 0)
+                {
+                    effectiveElements = contextElements;
+                }
+                else if (report != null && report.EffectiveElements != null && report.EffectiveElements.Count > 0)
+                {
+                    effectiveElements = report.EffectiveElements;
+                }
+
+                if (report != null && report.EffectiveElement != ElementalType.None)
+                {
+                    primaryElement = report.EffectiveElement;
+                }
+                else if (effectiveElements != null && effectiveElements.Count > 0)
+                {
+                    primaryElement = effectiveElements[0];
+                }
+
+                if (effectiveElements == null && primaryElement != ElementalType.None)
+                {
+                    effectiveElements = new[] { primaryElement };
+                }
             }
 
             var result = DamageCalculator.CalculateDamage(
@@ -50,12 +111,11 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Impacts
                 target,
                 damageMultiplier,
                 damageType,
-                elementalType,
+                effectiveElements,
                 allowCritical);
 
-            var applied = target.Health.TakeDamage(result.FinalDamage, damageType, elementalType, result.IsCrit);
+            var applied = target.Health.TakeDamage(result.FinalDamage, damageType, primaryElement, result.IsCrit);
 
-            // Lifesteal calculation (heals caster based on final damage dealt)
             if (caster.TotalStats.Lifesteal > 0f && applied.FinalDamage > 0f && caster.Health != null && caster.IsAlive)
             {
                 float healAmount = applied.FinalDamage * (caster.TotalStats.Lifesteal / 100f);
@@ -75,6 +135,28 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Impacts
                     result.IsCrit);
             }
 
+            var dmgCtx = new DamageContext
+            {
+                Attacker = caster,
+                Target = target,
+                RawDamage = result.RawDamage,
+                DamageType = damageType,
+                ElementalType = primaryElement,
+                IsCrit = result.IsCrit,
+                DamageAfterDef = result.DamageAfterDef,
+                FinalDamage = applied.FinalDamage,
+                ShieldAbsorbed = applied.ShieldAbsorbed,
+                HpDamage = applied.HpDamage,
+                HitIndex = hitIndex,
+                TotalHits = totalHits
+            };
+
+            if (context != null)
+            {
+                context.LastDamage = dmgCtx;
+                if (result.IsCrit) context.HasCrit = true;
+            }
+
             var hitCtx = new SkillHitContext
             {
                 Caster = caster,
@@ -82,21 +164,7 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Impacts
                 Skill = skill,
                 HitIndex = hitIndex,
                 TotalHits = totalHits,
-                DamageResult = new DamageContext
-                {
-                    Attacker = caster,
-                    Target = target,
-                    RawDamage = result.RawDamage,
-                    DamageType = damageType,
-                    ElementalType = elementalType,
-                    IsCrit = result.IsCrit,
-                    DamageAfterDef = result.DamageAfterDef,
-                    FinalDamage = applied.FinalDamage,
-                    ShieldAbsorbed = applied.ShieldAbsorbed,
-                    HpDamage = applied.HpDamage,
-                    HitIndex = hitIndex,
-                    TotalHits = totalHits
-                }
+                DamageResult = dmgCtx
             };
 
             CombatEventBus.TriggerSkillHitLanded(hitCtx);

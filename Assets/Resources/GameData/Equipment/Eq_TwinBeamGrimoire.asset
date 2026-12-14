@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_TwinBeamGrimoire
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_twin_beam_grimoire
+  equipmentName: "Th\xE1nh Th\u01B0 Song Quang"
+  description: "[Trang b\u1ECB Hi\u1EBFm 3W - Song H\u1EC7] Qu\xE9t 2 tia ma ph\xE1p trong 5s (20 hit, 15% MAtk/hit m\u1ED7i tia): Tia 1 (H\u1EC7 1) qu\xE9t ngang t\u1EEB d\u01B0\u1EDBi l\xEAn tr\xEAn (Ground -> High -> SuperHigh); Tia 2 (H\u1EC7 2) qu\xE9t d\u1ECDc t\u1EEB c\u1ED9t 1 -> c\u1ED9t 4. \u0110\xE1nh tr\xFAng to\xE0n b\u1ED9 k\u1EBB \u0111\u1ECBch tr\xEAn \u0111\u01B0\u1EDDng tia."
+  icon: {fileID: 0}
+  ownerScope: 0
+  category: 2
+  elementalType: 1
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 3
+  requiredLevel: 1
+  primaryStat:
+    statType: 1
+    baseValue: 15
+    growthPerLevel: 3
+  grantedSkill: {fileID: 11400000, guid: 3b4471258de1089499113b1f8e577332, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

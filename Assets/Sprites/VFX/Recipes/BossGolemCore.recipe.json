@@ -1,0 +1,50 @@
+{
+  "setId": "BossGolemCore",
+  "size": [
+    160,
+    144
+  ],
+  "origin": [
+    80,
+    76
+  ],
+  "duration": 1,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.46
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Fire"
+  ],
+  "layers": [
+    {
+      "effect": "fire/fire-ring",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 213,
+      "light": 0.95,
+      "palettes": {
+        "Fire": "fire"
+      }
+    },
+    {
+      "effect": "impacts/hit-spark",
+      "startTime": 0.04,
+      "offset": [
+        0,
+        -4
+      ],
+      "seed": 214,
+      "light": 1,
+      "palettes": {
+        "Fire": "volt"
+      }
+    }
+  ]
+}

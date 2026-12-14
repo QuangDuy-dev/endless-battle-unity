@@ -12,8 +12,7 @@ namespace EndlessBattle.UI.HUD
         [SerializeField] private Image healthFillImage;
         [SerializeField] private TextMeshProUGUI hpText;
         [SerializeField] private TextMeshProUGUI nameText;
-        // Painted feet/contact shadow sit at +1.1 above root; place slim bar right underneath at +0.72
-        [SerializeField] private Vector3 worldOffset = new Vector3(0, 0.72f, 0);
+        [SerializeField] private Vector3 feetOffset = new Vector3(0f, -0.32f, 0f);
 
         private CombatEntity boundEntity;
 
@@ -50,7 +49,7 @@ namespace EndlessBattle.UI.HUD
                 gameObject.SetActive(false);
                 return;
             }
-            transform.position = boundEntity.transform.position + worldOffset;
+            transform.position = boundEntity.GetFeetPosition() + feetOffset;
         }
 
         private void UpdateHealth(float current, float max)

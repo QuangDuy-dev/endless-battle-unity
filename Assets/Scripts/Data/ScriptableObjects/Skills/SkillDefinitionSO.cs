@@ -26,7 +26,7 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills
         [Tooltip("When true, re-evaluates TargetFilterSO on every tick during castDuration (for channeled/tracking skills like a 5s Laser that moves from Ground to High when Ground clears).")]
         [SerializeField] private bool reevaluateTargetsPerTick = false;
         [Tooltip("When true, waits in queue instead of firing into empty air when TargetFilterSO returns 0 targets.")]
-        [SerializeField] private bool waitIfNoValidTargets = false;
+        [SerializeField] private bool waitIfNoValidTargets = true;
 
         [Header("Modular Components")]
         [SerializeField] private TargetFilterSO targetFilter;

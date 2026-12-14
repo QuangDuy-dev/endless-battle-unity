@@ -1,0 +1,47 @@
+{
+  "setId": "HealAura",
+  "size": [
+    112,
+    112
+  ],
+  "origin": [
+    56,
+    84
+  ],
+  "duration": 1,
+  "fps": 20,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.25
+  ],
+  "sortingOrder": 28,
+  "elements": [
+    "Fire",
+    "Water",
+    "Earth",
+    "Lightning",
+    "Nature",
+    "Neutral"
+  ],
+  "layers": [
+    {
+      "effect": "nature/healing-bloom",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 19,
+      "light": 0.95,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "ice",
+        "Earth": "earth",
+        "Lightning": "arcane",
+        "Nature": "heal",
+        "Neutral": "holy"
+      }
+    }
+  ]
+}

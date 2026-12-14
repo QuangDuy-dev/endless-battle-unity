@@ -1,0 +1,13 @@
+{
+  "setId": "GreatswordCleave",
+  "element": "Neutral",
+  "cellWidth": 208,
+  "cellHeight": 120,
+  "frameCount": 23,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.32,
+  "sortingOrder": 29,
+  "loop": false
+}

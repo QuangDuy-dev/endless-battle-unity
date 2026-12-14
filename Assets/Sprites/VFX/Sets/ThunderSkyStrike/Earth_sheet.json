@@ -1,0 +1,13 @@
+{
+  "setId": "ThunderSkyStrike",
+  "element": "Earth",
+  "cellWidth": 224,
+  "cellHeight": 240,
+  "frameCount": 25,
+  "fps": 24,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.16,
+  "sortingOrder": 28,
+  "loop": false
+}

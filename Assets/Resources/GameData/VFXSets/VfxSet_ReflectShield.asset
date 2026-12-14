@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_ReflectShield
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: ReflectShield
+  defaultPrefab: {fileID: 6834283233325887081, guid: ef177dbbb868a8b45900b49ff82923b9, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 1482616475958974823, guid: bc01c7cf7ffb38848b203cbe56cc5d58, type: 3}
+  - Element: 1
+    Prefab: {fileID: 4701471442131975249, guid: b01db2c92ff2712449972ba90b359183, type: 3}
+  - Element: 4
+    Prefab: {fileID: 1468938285663019955, guid: 6cd07dcb51534ca42b0b21cc77c82035, type: 3}
+  - Element: 5
+    Prefab: {fileID: 6051821210394147620, guid: a2db22a00f9a37a43a34299b132020e1, type: 3}
+  - Element: 2
+    Prefab: {fileID: 8984034226449734683, guid: 1c1d1b7dc059c5c44ac46341fb3d6b4d, type: 3}

@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_VitalityCharm",
+  "equipmentId": "eq_vitality_charm",
+  "equipmentName": "Bùa Hồi Sinh Mạch Máu",
+  "description": "Mục tiêu: Đồng minh thấp máu nhất.\nHiệu ứng: Tạo lớp bảo hộ sinh lực bằng 8% MaxHP trong 5s (CD 6.5s).",
+  "category": "Accessory",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 1,
+  "requiredLevel": 1,
+  "primaryStatType": "MaxHP",
+  "primaryBase": 65,
+  "primaryPerLevel": 12,
+  "iconPath": "Assets/Sprites/UI/Items/amulet.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_VitalityCharmGuard",
+      "kind": "ApplyState",
+      "stateAsset": "State_Shield",
+      "duration": 5,
+      "magnitude": 0.08,
+      "chance": 100,
+      "isPercentage": true
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_VitalityCharm",
+    "skillId": "sk_vitality_charm",
+    "skillName": "Hồi Sinh Mạch Máu",
+    "description": "Bảo hộ đồng minh thấp máu nhất (8% MaxHP trong 5s).",
+    "category": "Accessory",
+    "weight": 1,
+    "castDuration": 0.4,
+    "cooldown": 6.5,
+    "hitCount": 1,
+    "filterAsset": "Filter_LowestHpAlly",
+    "deliveryAsset": "Delivery_InstantAura",
+    "impactAssets": [
+      "Impact_VitalityCharmGuard"
+    ],
+    "vabAsset": "VAB_HealAura",
+    "iconPath": "Assets/Sprites/UI/Items/amulet.png"
+  }
+}

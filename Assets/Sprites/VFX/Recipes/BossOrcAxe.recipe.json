@@ -1,0 +1,50 @@
+{
+  "setId": "BossOrcAxe",
+  "size": [
+    176,
+    128
+  ],
+  "origin": [
+    88,
+    72
+  ],
+  "duration": 0.9,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.44
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Earth"
+  ],
+  "layers": [
+    {
+      "effect": "impacts/ground-slam",
+      "startTime": 0,
+      "offset": [
+        0,
+        8
+      ],
+      "seed": 401,
+      "light": 0.95,
+      "palettes": {
+        "Earth": "earth"
+      }
+    },
+    {
+      "effect": "impacts/hit-spark",
+      "startTime": 0.04,
+      "offset": [
+        0,
+        -6
+      ],
+      "seed": 402,
+      "light": 1,
+      "palettes": {
+        "Earth": "volt"
+      }
+    }
+  ]
+}

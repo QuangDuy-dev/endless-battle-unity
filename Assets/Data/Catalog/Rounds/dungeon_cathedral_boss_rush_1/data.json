@@ -1,0 +1,127 @@
+{
+  "assetName": "Dungeon_CathedralBossRush_01",
+  "roundIndex": 101,
+  "roundMode": "Dungeon",
+  "dungeonTitle": "Thánh Đường Boss Rush I (Lv 30)",
+  "recommendedHeroLevel": 30,
+  "dungeonBaseLevel": 30,
+  "dungeonDescription": "Cấp độ Sơ Cấp (Lv 30): 1 Wave × 10 SubWave Boss liên tục (3 đợt 2 Boss cùng lúc). Thưởng 300 Vàng + Rương Thánh Đường (Thánh Thư Song Quang & Ấn Chấn Khung Thời Gian).",
+  "bossAsset": "Monster_StormDragon",
+  "backgroundAsset": "BG_CathedralCorridor",
+  "completionBonusGold": 300,
+  "equipmentPoolAssets": [
+    "Eq_TwinBeamGrimoire",
+    "Eq_CataclysmStunSeal"
+  ],
+  "waves": [
+    {
+      "assetName": "Wave_Dungeon_CathedralBossRush_01_01",
+      "waveIndex": 1,
+      "isBossWave": true,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_OrcWarlord",
+              "slotIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_MagmaGolem",
+              "slotIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "entries": [
+            {
+              "monsterAsset": "Monster_LichLord",
+              "slotIndex": 2
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "entries": [
+            {
+              "monsterAsset": "Monster_OrcWarlord",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_LichLord",
+              "slotIndex": 3
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "entries": [
+            {
+              "monsterAsset": "Monster_StormDragon",
+              "slotIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "entries": [
+            {
+              "monsterAsset": "Monster_AncientHydra",
+              "slotIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "entries": [
+            {
+              "monsterAsset": "Monster_MagmaGolem",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_LichLord",
+              "slotIndex": 3
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "entries": [
+            {
+              "monsterAsset": "Monster_StormDragon",
+              "slotIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "entries": [
+            {
+              "monsterAsset": "Monster_MagmaGolem",
+              "slotIndex": 0
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "entries": [
+            {
+              "monsterAsset": "Monster_StormDragon",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_OrcWarlord",
+              "slotIndex": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

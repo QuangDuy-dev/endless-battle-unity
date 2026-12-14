@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50915796a43a3e9459f1030c791a9c27, type: 3}
+  m_Name: Monster_AncientHydra
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
+  monsterId: mon_ancient_hydra
+  monsterName: Ancient Hydra
+  sprite: {fileID: 5551569488562939108, guid: 1aad6c33cc4214a47a26175112197e2f, type: 3}
+  visualPrefab: {fileID: 8563888534272431019, guid: 3e5ab1bdd416b764a86a429d7d5f6a31, type: 3}
+  visualScaleMultiplier: 1.25
+  role: 2
+  coexistPolicy: 0
+  isBoss: 1
+  maxWeightCapacity: 20
+  maxEquipmentSlots: 6
+  enemyCooldownMultiplier: 1
+  equipmentDropChance: 0
+  bodySize: 0
+  customFootprint: {x: 0, y: 0}
+  preferredTier: 0
+  baseHP: 2100
+  basePAtk: 38
+  baseMAtk: 46
+  basePDef: 26
+  baseMDef: 32
+  elementalType: 2
+  weaknessElementalType: 4
+  skills:
+  - {fileID: 11400000, guid: 018370d5e3572434ca620d42de4b45ff, type: 2}
+  - {fileID: 11400000, guid: f956518d8013f1d488150294aef42ebd, type: 2}
+  - {fileID: 11400000, guid: e8c9446ef88e47e469c7fa71fa551e55, type: 2}
+  - {fileID: 11400000, guid: 9a5462cfa7e75d74aac3fcd031b977b4, type: 2}
+  - {fileID: 11400000, guid: f72b7305b9e037049bf9dcce2647c43a, type: 2}
+  - {fileID: 11400000, guid: c5f7daf60e1bbec4aac744aca073b007, type: 2}
+  expReward: 350
+  goldReward: 180
+  customBehaviorType: 

@@ -1,0 +1,1025 @@
+fileFormatVersion: 2
+guid: 42cad7eb79d55db45b0483aa4b7e6e2e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3622792381989719942
+    second: Neutral_0
+  - first:
+      213: 2383063441699928477
+    second: Neutral_1
+  - first:
+      213: 3701341560984894783
+    second: Neutral_2
+  - first:
+      213: -6715582451668183402
+    second: Neutral_3
+  - first:
+      213: 5133102469600751834
+    second: Neutral_4
+  - first:
+      213: -6039847083342579129
+    second: Neutral_5
+  - first:
+      213: 4212797036226320894
+    second: Neutral_6
+  - first:
+      213: 1854937442425966614
+    second: Neutral_7
+  - first:
+      213: -26873795061099336
+    second: Neutral_8
+  - first:
+      213: 2856470422165171704
+    second: Neutral_9
+  - first:
+      213: -2859895512755532619
+    second: Neutral_10
+  - first:
+      213: -2427433521787781897
+    second: Neutral_11
+  - first:
+      213: 7591584880520665515
+    second: Neutral_12
+  - first:
+      213: -1139781515147391593
+    second: Neutral_13
+  - first:
+      213: 6956274132854524085
+    second: Neutral_14
+  - first:
+      213: 1646272456706723043
+    second: Neutral_15
+  - first:
+      213: -1729793648643626516
+    second: Neutral_16
+  - first:
+      213: -6191742556908721948
+    second: Neutral_17
+  - first:
+      213: -1965597621475837384
+    second: Neutral_18
+  - first:
+      213: 2008177415635584198
+    second: Neutral_19
+  - first:
+      213: 3311873908908299144
+    second: Neutral_20
+  - first:
+      213: -6297406675920731545
+    second: Neutral_21
+  - first:
+      213: -2827912742186592276
+    second: Neutral_22
+  - first:
+      213: 7837713406719923494
+    second: Neutral_23
+  - first:
+      213: 9155908231412293533
+    second: Neutral_24
+  - first:
+      213: -7755929318940405132
+    second: Neutral_25
+  - first:
+      213: 4522891712843840541
+    second: Neutral_26
+  - first:
+      213: 8048809241650786510
+    second: Neutral_27
+  - first:
+      213: 6546037148182388351
+    second: Neutral_28
+  - first:
+      213: 2227550253343352976
+    second: Neutral_29
+  - first:
+      213: 4728915694701069579
+    second: Neutral_30
+  - first:
+      213: 8658514473382131075
+    second: Neutral_31
+  - first:
+      213: -4385567004475602816
+    second: Neutral_32
+  - first:
+      213: -4427339779745886243
+    second: Neutral_33
+  - first:
+      213: -3823431728529927842
+    second: Neutral_34
+  - first:
+      213: -4906309855639518035
+    second: Neutral_35
+  - first:
+      213: 6163929837545635882
+    second: Neutral_36
+  - first:
+      213: -5995576496615507837
+    second: Neutral_37
+  - first:
+      213: -3639713298704543851
+    second: Neutral_38
+  - first:
+      213: -5932618544387947578
+    second: Neutral_39
+  - first:
+      213: -1320955840936455290
+    second: Neutral_40
+  - first:
+      213: 6723617900183274750
+    second: Neutral_41
+  - first:
+      213: 2351841389736914134
+    second: Neutral_42
+  - first:
+      213: 6242683550489854454
+    second: Neutral_43
+  - first:
+      213: -9076993724349050638
+    second: Neutral_44
+  - first:
+      213: 8838388883580203922
+    second: Neutral_45
+  - first:
+      213: -6465215437972260231
+    second: Neutral_46
+  - first:
+      213: -911530519369906011
+    second: Neutral_47
+  - first:
+      213: -8608142311856834459
+    second: Neutral_48
+  - first:
+      213: 1304065820816568238
+    second: Neutral_49
+  - first:
+      213: 3136151595455372710
+    second: Neutral_50
+  - first:
+      213: 2154640801767653970
+    second: Neutral_51
+  - first:
+      213: 5038236273971561365
+    second: Neutral_52
+  - first:
+      213: -4028504324840515681
+    second: Neutral_53
+  - first:
+      213: -4410252287355789055
+    second: Neutral_54
+  - first:
+      213: 5299437206441955971
+    second: Neutral_55
+  - first:
+      213: -8556133341577677059
+    second: Neutral_56
+  - first:
+      213: -2380164391914985231
+    second: Neutral_57
+  - first:
+      213: -2877251514877700312
+    second: Neutral_58
+  - first:
+      213: -5043434334021253049
+    second: Neutral_59
+  - first:
+      213: -7006231114194686375
+    second: Neutral_60
+  - first:
+      213: 6283785558393644336
+    second: Neutral_61
+  - first:
+      213: -8232942322347338697
+    second: Neutral_62
+  - first:
+      213: 7814772352529721819
+    second: Neutral_63
+  - first:
+      213: -2946494994212021158
+    second: Neutral_64
+  - first:
+      213: -4229778561515323482
+    second: Neutral_65
+  - first:
+      213: 6103926477654458238
+    second: Neutral_66
+  - first:
+      213: -1403663825320749162
+    second: Neutral_67
+  - first:
+      213: 264767525875992405
+    second: Neutral_68
+  - first:
+      213: 8509765393958313173
+    second: Neutral_69
+  - first:
+      213: 8935259427230438745
+    second: Neutral_70
+  - first:
+      213: -3361391871675802305
+    second: Neutral_71
+  - first:
+      213: -7012520532013537626
+    second: Neutral_72
+  - first:
+      213: -3088767849260612132
+    second: Neutral_73
+  - first:
+      213: 3978930441593935771
+    second: Neutral_74
+  - first:
+      213: 4754090033599922004
+    second: Neutral_75
+  - first:
+      213: -7329042799745065827
+    second: Neutral_76
+  - first:
+      213: -7420914703746214561
+    second: Neutral_000
+  - first:
+      213: -338426705903680793
+    second: Neutral_001
+  - first:
+      213: -169322175518623855
+    second: Neutral_002
+  - first:
+      213: 6842963663507615471
+    second: Neutral_003
+  - first:
+      213: -7048751253748875404
+    second: Neutral_004
+  - first:
+      213: 7635033318008103120
+    second: Neutral_005
+  - first:
+      213: -8715940538077782392
+    second: Neutral_006
+  - first:
+      213: -1515587685374225087
+    second: Neutral_007
+  - first:
+      213: 8351379799876687014
+    second: Neutral_008
+  - first:
+      213: -2223383055361970319
+    second: Neutral_009
+  - first:
+      213: 8084937729253850546
+    second: Neutral_010
+  - first:
+      213: 3372826570171262433
+    second: Neutral_011
+  - first:
+      213: 2058358794166060863
+    second: Neutral_012
+  - first:
+      213: -2881177638026169675
+    second: Neutral_013
+  - first:
+      213: 2038676685060963132
+    second: Neutral_014
+  - first:
+      213: -6526672700436272322
+    second: Neutral_015
+  - first:
+      213: -4295630784887790884
+    second: Neutral_016
+  - first:
+      213: 7461463334477445164
+    second: Neutral_017
+  - first:
+      213: -3440183386006536283
+    second: Neutral_018
+  - first:
+      213: -6327673548313387966
+    second: Neutral_019
+  - first:
+      213: -5640367421895816768
+    second: Neutral_020
+  - first:
+      213: -3555325331713302875
+    second: Neutral_021
+  - first:
+      213: 6506447244135226185
+    second: Neutral_022
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neutral_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55dbb6056d930990800000000000000
+      internalID: -7420914703746214561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 600
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e20b1c34baad4bf0800000000000000
+      internalID: -338426705903680793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 600
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197bd93e06276adf0800000000000000
+      internalID: -169322175518623855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 600
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feee646423717fe50800000000000000
+      internalID: 6842963663507615471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f7532a41ecd2e90800000000000000
+      internalID: -7048751253748875404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_005
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 480
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d02520c95615f960800000000000000
+      internalID: 7635033318008103120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_006
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 480
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e52787242ca0780800000000000000
+      internalID: -8715940538077782392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_007
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 480
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1451053b70d87fae0800000000000000
+      internalID: -1515587685374225087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4d5043eaf06e370800000000000000
+      internalID: 8351379799876687014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_009
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 360
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fe68124e4f421e0800000000000000
+      internalID: -2223383055361970319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_010
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 360
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd34576708733070800000000000000
+      internalID: 8084937729253850546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_011
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 360
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5ae0445efaece20800000000000000
+      internalID: 3372826570171262433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37c19aea62c09c10800000000000000
+      internalID: 2058358794166060863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_013
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 240
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2b6ae04300408d0800000000000000
+      internalID: -2881177638026169675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_014
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 240
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bfde8c4a5da4c10800000000000000
+      internalID: 2038676685060963132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_015
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 240
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ba14d32c99c65a0800000000000000
+      internalID: -6526672700436272322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2e7847f8ad264c0800000000000000
+      internalID: -4295630784887790884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_017
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 120
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c283124ce517c8760800000000000000
+      internalID: 7461463334477445164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_018
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 120
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af31e2ff630240d0800000000000000
+      internalID: -3440183386006536283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_019
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 120
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c152aee669f28a0800000000000000
+      internalID: -6327673548313387966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9c637b6b369b1b0800000000000000
+      internalID: -5640367421895816768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_021
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aed74e9272f8aec0800000000000000
+      internalID: -3555325331713302875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_022
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.32}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bdf70cb4b8b4a50800000000000000
+      internalID: 6506447244135226185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neutral_0: 3622792381989719942
+      Neutral_000: -7420914703746214561
+      Neutral_001: -338426705903680793
+      Neutral_002: -169322175518623855
+      Neutral_003: 6842963663507615471
+      Neutral_004: -7048751253748875404
+      Neutral_005: 7635033318008103120
+      Neutral_006: -8715940538077782392
+      Neutral_007: -1515587685374225087
+      Neutral_008: 8351379799876687014
+      Neutral_009: -2223383055361970319
+      Neutral_010: 8084937729253850546
+      Neutral_011: 3372826570171262433
+      Neutral_012: 2058358794166060863
+      Neutral_013: -2881177638026169675
+      Neutral_014: 2038676685060963132
+      Neutral_015: -6526672700436272322
+      Neutral_016: -4295630784887790884
+      Neutral_017: 7461463334477445164
+      Neutral_018: -3440183386006536283
+      Neutral_019: -6327673548313387966
+      Neutral_020: -5640367421895816768
+      Neutral_021: -3555325331713302875
+      Neutral_022: 6506447244135226185
+      Neutral_1: 2383063441699928477
+      Neutral_10: -2859895512755532619
+      Neutral_11: -2427433521787781897
+      Neutral_12: 7591584880520665515
+      Neutral_13: -1139781515147391593
+      Neutral_14: 6956274132854524085
+      Neutral_15: 1646272456706723043
+      Neutral_16: -1729793648643626516
+      Neutral_17: -6191742556908721948
+      Neutral_18: -1965597621475837384
+      Neutral_19: 2008177415635584198
+      Neutral_2: 3701341560984894783
+      Neutral_20: 3311873908908299144
+      Neutral_21: -6297406675920731545
+      Neutral_22: -2827912742186592276
+      Neutral_23: 7837713406719923494
+      Neutral_24: 9155908231412293533
+      Neutral_25: -7755929318940405132
+      Neutral_26: 4522891712843840541
+      Neutral_27: 8048809241650786510
+      Neutral_28: 6546037148182388351
+      Neutral_29: 2227550253343352976
+      Neutral_3: -6715582451668183402
+      Neutral_30: 4728915694701069579
+      Neutral_31: 8658514473382131075
+      Neutral_32: -4385567004475602816
+      Neutral_33: -4427339779745886243
+      Neutral_34: -3823431728529927842
+      Neutral_35: -4906309855639518035
+      Neutral_36: 6163929837545635882
+      Neutral_37: -5995576496615507837
+      Neutral_38: -3639713298704543851
+      Neutral_39: -5932618544387947578
+      Neutral_4: 5133102469600751834
+      Neutral_40: -1320955840936455290
+      Neutral_41: 6723617900183274750
+      Neutral_42: 2351841389736914134
+      Neutral_43: 6242683550489854454
+      Neutral_44: -9076993724349050638
+      Neutral_45: 8838388883580203922
+      Neutral_46: -6465215437972260231
+      Neutral_47: -911530519369906011
+      Neutral_48: -8608142311856834459
+      Neutral_49: 1304065820816568238
+      Neutral_5: -6039847083342579129
+      Neutral_50: 3136151595455372710
+      Neutral_51: 2154640801767653970
+      Neutral_52: 5038236273971561365
+      Neutral_53: -4028504324840515681
+      Neutral_54: -4410252287355789055
+      Neutral_55: 5299437206441955971
+      Neutral_56: -8556133341577677059
+      Neutral_57: -2380164391914985231
+      Neutral_58: -2877251514877700312
+      Neutral_59: -5043434334021253049
+      Neutral_6: 4212797036226320894
+      Neutral_60: -7006231114194686375
+      Neutral_61: 6283785558393644336
+      Neutral_62: -8232942322347338697
+      Neutral_63: 7814772352529721819
+      Neutral_64: -2946494994212021158
+      Neutral_65: -4229778561515323482
+      Neutral_66: 6103926477654458238
+      Neutral_67: -1403663825320749162
+      Neutral_68: 264767525875992405
+      Neutral_69: 8509765393958313173
+      Neutral_7: 1854937442425966614
+      Neutral_70: 8935259427230438745
+      Neutral_71: -3361391871675802305
+      Neutral_72: -7012520532013537626
+      Neutral_73: -3088767849260612132
+      Neutral_74: 3978930441593935771
+      Neutral_75: 4754090033599922004
+      Neutral_76: -7329042799745065827
+      Neutral_8: -26873795061099336
+      Neutral_9: 2856470422165171704
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

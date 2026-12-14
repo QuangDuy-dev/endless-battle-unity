@@ -24,6 +24,8 @@ namespace EndlessBattle.Core.Events
     {
         public object Caster;
         public object Skill;
+        public object SkillInstance;
+        public ElementalType EffectiveElement;
         public float CastDuration;
         public IReadOnlyList<object> Targets;
     }

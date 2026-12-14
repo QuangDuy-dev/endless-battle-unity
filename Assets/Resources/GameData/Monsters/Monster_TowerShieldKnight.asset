@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50915796a43a3e9459f1030c791a9c27, type: 3}
+  m_Name: Monster_TowerShieldKnight
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
+  monsterId: mon_tower_shield_knight
+  monsterName: Tower Shield Knight
+  sprite: {fileID: 6518747762563808332, guid: 4fb800b4ac6784945bd708a49aa62219, type: 3}
+  visualPrefab: {fileID: 3268963559419693152, guid: 1b982f2f10d6b7347b965bf81ff166b3, type: 3}
+  visualScaleMultiplier: 1
+  role: 0
+  coexistPolicy: 0
+  isBoss: 0
+  maxWeightCapacity: 5
+  maxEquipmentSlots: 3
+  enemyCooldownMultiplier: 1
+  equipmentDropChance: 0.06
+  bodySize: 0
+  customFootprint: {x: 0, y: 0}
+  preferredTier: 0
+  baseHP: 240
+  basePAtk: 20
+  baseMAtk: 12
+  basePDef: 22
+  baseMDef: 16
+  elementalType: 3
+  weaknessElementalType: 2
+  skills: []
+  expReward: 25
+  goldReward: 12
+  customBehaviorType: 

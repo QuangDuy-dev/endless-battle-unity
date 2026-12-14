@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using EndlessBattle.Combat.Entities;
+using EndlessBattle.Core.Enums;
 
 namespace EndlessBattle.Data.ScriptableObjects.Skills.Deliveries
 {
@@ -17,7 +18,7 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Deliveries
         public float StaggerInterval => staggerInterval;
         public float DropDuration => dropDuration;
 
-        public static event Action<CombatEntity, float, float, SkillDefinitionSO> OnSkyStrikeSpawned;
+        public static event Action<CombatEntity, CombatEntity, float, float, SkillDefinitionSO, ElementalType> OnSkyStrikeSpawned;
 
         public override void Deliver(
             CombatEntity caster,
@@ -27,11 +28,12 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Deliveries
         {
             if (targets == null || targets.Count == 0 || onHitLanded == null) return;
 
+            ElementalType elem = ResolveEffectiveElement(caster, skill);
             int totalHits = skill != null ? skill.HitCount : 1;
             foreach (var target in targets)
             {
                 if (target == null || !target.IsAlive) continue;
-                OnSkyStrikeSpawned?.Invoke(target, skyStartY, dropDuration, skill);
+                OnSkyStrikeSpawned?.Invoke(caster, target, skyStartY, dropDuration, skill, elem);
                 for (int hit = 0; hit < totalHits; hit++)
                 {
                     onHitLanded.Invoke(target, hit, totalHits);
@@ -47,13 +49,14 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Deliveries
         {
             if (targets == null || targets.Count == 0 || onHitLanded == null) yield break;
 
+            ElementalType elem = ResolveEffectiveElement(caster, skill);
             int totalHits = skill != null ? skill.HitCount : 1;
             for (int i = 0; i < targets.Count; i++)
             {
                 var target = targets[i];
                 if (target == null || !target.IsAlive) continue;
 
-                OnSkyStrikeSpawned?.Invoke(target, skyStartY, dropDuration, skill);
+                OnSkyStrikeSpawned?.Invoke(caster, target, skyStartY, dropDuration, skill, elem);
                 if (dropDuration > 0f)
                 {
                     yield return new WaitForSeconds(dropDuration);
@@ -70,6 +73,16 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Deliveries
                     yield return new WaitForSeconds(staggerInterval);
                 }
             }
+        }
+
+        private static ElementalType ResolveEffectiveElement(CombatEntity caster, SkillDefinitionSO skill)
+        {
+            if (caster != null && caster.SkillQueue != null && caster.SkillQueue.CurrentCastingSkill != null &&
+                caster.SkillQueue.CurrentCastingSkill.EffectiveElement != ElementalType.None)
+            {
+                return caster.SkillQueue.CurrentCastingSkill.EffectiveElement;
+            }
+            return skill != null ? skill.ElementalType : ElementalType.None;
         }
         public override bool TryBuildCastSweep(
             CombatEntity caster,

@@ -1,0 +1,13 @@
+{
+  "setId": "TwinBeamVertical",
+  "element": "Water",
+  "cellWidth": 144,
+  "cellHeight": 240,
+  "frameCount": 22,
+  "fps": 22,
+  "pixelsPerUnit": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.16,
+  "sortingOrder": 33,
+  "loop": false
+}

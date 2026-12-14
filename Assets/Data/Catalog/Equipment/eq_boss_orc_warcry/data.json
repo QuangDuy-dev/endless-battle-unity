@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_BossOrcWarcry",
+  "equipmentId": "eq_boss_orc_warcry",
+  "equipmentName": "Hống Thét Bất Khuất",
+  "category": "Defense",
+  "rarity": "Legendary",
+  "weight": 3,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Earth",
+  "elements": [
+    "Earth"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/iron_helmet.png",
+  "description": "[Độc quyền Boss Orc Warlord] Tiếng gầm uy hiếp (-20% PAtk & MAtk Hero trong 6s) + Buff +20% PAtk cho bản thân (6s).",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossOrcWarcry",
+    "skillId": "eq_boss_orc_warcry_skill",
+    "skillName": "Hống Thét Bất Khuất",
+    "element": "Earth",
+    "castDuration": 0.6,
+    "cooldownDuration": 14,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "visualAudioAsset": "VAB_BossOrcWarcry",
+    "impacts": [
+      {
+        "assetName": "Imp_BossOrcWarcry_Sh",
+        "kind": "ApplyState",
+        "stateAsset": "State_Shield",
+        "duration": 6,
+        "magnitude": 0.12,
+        "chance": 1,
+        "isPercentage": true
+      }
+    ]
+  }
+}

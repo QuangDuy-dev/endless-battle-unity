@@ -1,0 +1,44 @@
+{
+  "assetName": "Eq_BossOrcAxe",
+  "equipmentId": "eq_boss_orc_axe",
+  "equipmentName": "Chiến Phủ Chém Ngang",
+  "category": "Melee",
+  "rarity": "Legendary",
+  "weight": 2,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Earth",
+  "elements": [
+    "Earth"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/axe.png",
+  "description": "[Độc quyền Boss Orc Warlord] Chém rìu nặng vào Hero (1 hit, 125% PAtk).",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossOrcAxe",
+    "skillId": "eq_boss_orc_axe_skill",
+    "skillName": "Chiến Phủ Chém Ngang",
+    "element": "Earth",
+    "castDuration": 0.6,
+    "cooldownDuration": 5,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_FrontmostEnemy",
+    "deliveryAsset": "Delivery_MeleeDash",
+    "visualAudioAsset": "VAB_BossOrcAxe",
+    "impacts": [
+      {
+        "assetName": "Imp_BossOrcAxe_Dmg",
+        "kind": "Damage",
+        "multiplier": 1.25,
+        "damageType": "Physical",
+        "element": "Earth"
+      }
+    ]
+  }
+}

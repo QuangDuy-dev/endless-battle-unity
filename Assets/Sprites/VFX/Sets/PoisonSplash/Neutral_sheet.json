@@ -1,0 +1,13 @@
+{
+  "setId": "PoisonSplash",
+  "element": "Neutral",
+  "cellWidth": 184,
+  "cellHeight": 116,
+  "frameCount": 19,
+  "fps": 20,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.28,
+  "sortingOrder": 28,
+  "loop": false
+}

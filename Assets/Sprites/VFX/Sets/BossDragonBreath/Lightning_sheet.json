@@ -1,0 +1,13 @@
+{
+  "setId": "BossDragonBreath",
+  "element": "Lightning",
+  "cellWidth": 224,
+  "cellHeight": 192,
+  "frameCount": 25,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.42,
+  "sortingOrder": 29,
+  "loop": false
+}

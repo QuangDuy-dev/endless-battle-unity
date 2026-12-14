@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50915796a43a3e9459f1030c791a9c27, type: 3}
+  m_Name: Monster_GrimReaper
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
+  monsterId: mon_grim_reaper
+  monsterName: Grim Reaper
+  sprite: {fileID: -8972389856797972602, guid: 29edba322e76eb349891a724b83d94a2, type: 3}
+  visualPrefab: {fileID: 2856454771892480984, guid: 94d63277a4dcb1943a09a0c233eb767b, type: 3}
+  visualScaleMultiplier: 1
+  role: 0
+  coexistPolicy: 0
+  isBoss: 0
+  maxWeightCapacity: 5
+  maxEquipmentSlots: 3
+  enemyCooldownMultiplier: 1
+  equipmentDropChance: 0.06
+  bodySize: 0
+  customFootprint: {x: 0, y: 0}
+  preferredTier: 2
+  baseHP: 155
+  basePAtk: 16
+  baseMAtk: 28
+  basePDef: 9
+  baseMDef: 14
+  elementalType: 5
+  weaknessElementalType: 1
+  skills: []
+  expReward: 25
+  goldReward: 12
+  customBehaviorType: 

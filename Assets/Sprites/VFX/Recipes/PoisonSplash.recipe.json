@@ -1,0 +1,47 @@
+{
+  "setId": "PoisonSplash",
+  "size": [
+    184,
+    116
+  ],
+  "origin": [
+    92,
+    84
+  ],
+  "duration": 0.95,
+  "fps": 20,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.28
+  ],
+  "sortingOrder": 28,
+  "elements": [
+    "Fire",
+    "Water",
+    "Earth",
+    "Lightning",
+    "Nature",
+    "Neutral"
+  ],
+  "layers": [
+    {
+      "effect": "nature/acid-splash",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 19,
+      "light": 0.95,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "water",
+        "Earth": "earth",
+        "Lightning": "volt",
+        "Nature": "leaf",
+        "Neutral": "metal"
+      }
+    }
+  ]
+}

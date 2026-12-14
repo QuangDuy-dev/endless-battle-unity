@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_GreatswordCleave
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: GreatswordCleave
+  defaultPrefab: {fileID: 6704880821289060456, guid: 9b9765d5646b62943bf15efbbd0f5a12, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 3254853963399107604, guid: f09ad5a2217b9e24293fd13d27469e6f, type: 3}
+  - Element: 1
+    Prefab: {fileID: 2225002003517009653, guid: 41eb55e9022f358469ebd7cd2cd399d9, type: 3}
+  - Element: 4
+    Prefab: {fileID: 4266278596528969807, guid: f4fdb4e93268ba64585ee7c124413c44, type: 3}
+  - Element: 5
+    Prefab: {fileID: 8014339355472541377, guid: 6feae8140684a3447bcbd9be57a80119, type: 3}
+  - Element: 2
+    Prefab: {fileID: 354456086305309110, guid: d31ec198e2f8c434a85575b1500ab74e, type: 3}

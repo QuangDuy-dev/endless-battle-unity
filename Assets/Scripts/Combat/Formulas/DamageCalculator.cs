@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using EndlessBattle.Combat.Entities;
 using EndlessBattle.Core.Enums;
@@ -22,6 +23,20 @@ namespace EndlessBattle.Combat.Formulas
             float skillMultiplier,
             DamageType damageType,
             ElementalType elementalType,
+            bool allowCrit = true)
+        {
+            IReadOnlyList<ElementalType> list = elementalType != ElementalType.None
+                ? new[] { elementalType }
+                : null;
+            return CalculateDamage(attacker, target, skillMultiplier, damageType, list, allowCrit);
+        }
+
+        public static CalculatedDamageResult CalculateDamage(
+            CombatEntity attacker,
+            CombatEntity target,
+            float skillMultiplier,
+            DamageType damageType,
+            IReadOnlyList<ElementalType> elementalTypes,
             bool allowCrit = true)
         {
             var res = new CalculatedDamageResult();
@@ -49,7 +64,6 @@ namespace EndlessBattle.Combat.Formulas
             // 3. Defense Mitigation (Asymptotic Formula)
             if (damageType == DamageType.TrueDamage)
             {
-                // True Damage ignores Armor and Magic Defense entirely
                 res.EffectiveDef = 0f;
                 res.DamageAfterDef = res.RawDamage;
             }
@@ -63,24 +77,27 @@ namespace EndlessBattle.Combat.Formulas
                 res.DamageAfterDef = res.RawDamage * (100f / (100f + res.EffectiveDef));
             }
 
-            // 4. Elemental Affinity (+30% Unresisted Bonus)
-            bool hasElementalBonus = false;
-            if (elementalType != ElementalType.None)
+            // 4. Elemental Affinity (+30% Bonus if any weapon element is unresisted by target; True Damage is never altered)
+            bool hasUnresistedElement = false;
+            if (damageType != DamageType.TrueDamage && elementalTypes != null)
             {
-                // Target resists if its intrinsic element matches or it equips defensive armor of this element
-                bool resists = target.ResistsElement(elementalType);
-                if (!resists)
+                for (int i = 0; i < elementalTypes.Count; i++)
                 {
-                    hasElementalBonus = true;
+                    var elem = elementalTypes[i];
+                    if (elem == ElementalType.None) continue;
+                    if (!target.ResistsElement(elem))
+                    {
+                        hasUnresistedElement = true;
+                        break;
+                    }
                 }
             }
 
-            res.DamageAfterElem = hasElementalBonus ? res.DamageAfterDef * 1.30f : res.DamageAfterDef;
+            res.DamageAfterElem = hasUnresistedElement ? res.DamageAfterDef * 1.30f : res.DamageAfterDef;
 
             // 5. Final Damage Amp / Reduction
             if (damageType == DamageType.TrueDamage)
             {
-                // True Damage is immune to % damage amp and % damage reduction
                 res.FinalDamage = res.DamageAfterElem;
             }
             else

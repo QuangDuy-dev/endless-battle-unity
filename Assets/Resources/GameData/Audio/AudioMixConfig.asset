@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2808f39585b88174eac41909c5c3f007, type: 3}
+  m_Name: AudioMixConfig
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Audio.AudioMixConfigSO
+  masterVolume: 1
+  bgmBaseVolume: 0.34
+  ambientBaseVolume: 0.22
+  sfxBaseVolume: 0.8
+  crossfadeDuration: 1.5
+  duckVolumeMultiplier: 0.62
+  duckAttackSeconds: 0.12
+  duckReleaseSeconds: 0.45
+  duckHoldCrit: 0.18
+  duckHoldBossIntro: 0.55
+  duckHoldLevelUp: 0.45
+  duckHoldVictory: 0.6
+  maxConcurrentSfxVoices: 4
+  hitCooldown: 0.055
+  elementalCooldown: 0.08
+  uiCooldown: 0.04
+  defaultPitchJitter: 0.05

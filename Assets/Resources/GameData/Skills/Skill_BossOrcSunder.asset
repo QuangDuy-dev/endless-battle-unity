@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_BossOrcSunder
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: eq_boss_orc_sunder_skill
+  skillName: "\u0110\u1ECBa Li\u1EC7t Cu\u1ED3ng N\u1ED9"
+  description: 
+  icon: {fileID: 21300000, guid: 426dd505e2d59d14db3658991cbdccaf, type: 3}
+  category: 0
+  weight: 1
+  castDuration: 0.9
+  cooldownDuration: 30
+  hitCount: 2
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 3b97817d689ae864f80b34431489e719, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: dd452699dca7f0f45be72a78d032772f, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: be5f4ec59e51c8543889dd94a3134e5f, type: 2}
+  - {fileID: 11400000, guid: b4eaffe88b8b964439b6e4359b0c8429, type: 2}
+  - {fileID: 11400000, guid: faa6608dc6ef838488281fff4756f3b3, type: 2}
+  visualAudio: {fileID: 11400000, guid: f1393368330f5d54fb77cae5bc87c5a2, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

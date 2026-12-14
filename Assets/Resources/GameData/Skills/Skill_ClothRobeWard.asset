@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_ClothRobeWard
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_cloth_robe_ward
+  skillName: "M\xE0n Ch\u1EAFn V\u1EA3i Ph\xE9p"
+  description: "T\u1EA1o m\xE0n ch\u1EAFn 6% MaxHP trong 4s."
+  icon: {fileID: 21300000, guid: 4cd77adea0866ae4eb6f8b73bfe7eb37, type: 3}
+  category: 3
+  weight: 1
+  castDuration: 0.35
+  cooldownDuration: 7
+  hitCount: 1
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 70b07d30bd04b5e4cb20bc88506cf08d, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 6f7155ad8ed3895468fe5a04d407d58c, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: f8c5bd1a9654ed54baa0d5d0b99c9760, type: 2}
+  visualAudio: {fileID: 11400000, guid: 2898246f97bada146adb3366446e9c46, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

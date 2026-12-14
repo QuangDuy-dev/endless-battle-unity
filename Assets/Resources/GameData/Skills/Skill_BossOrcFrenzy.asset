@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_BossOrcFrenzy
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: eq_boss_orc_frenzy_skill
+  skillName: "Li\xEAn Ho\xE0n Lo\u1EA1n V\u0169"
+  description: 
+  icon: {fileID: 21300000, guid: 8c52842e761625e4db962b058cd65052, type: 3}
+  category: 0
+  weight: 1
+  castDuration: 0.75
+  cooldownDuration: 15
+  hitCount: 3
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 3b97817d689ae864f80b34431489e719, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: e671f0e971bad914fbc992e8b32299bc, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: 89b5c2275b6d22649803d67b86b7736a, type: 2}
+  visualAudio: {fileID: 11400000, guid: e091089372e3ad44fa871ed271841d64, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_SkeletonSlash
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: skill_skeleton_slash
+  skillName: "Tr\u1EA3m X\u01B0\u01A1ng"
+  description: "Ch\xE9m nhanh v\xE0o h\xE0ng tr\u01B0\u1EDBc."
+  icon: {fileID: 21300000, guid: c21d07ea3f90fa24d88d68e27c77bc12, type: 3}
+  category: 0
+  weight: 1
+  castDuration: 0.65
+  cooldownDuration: 2.4
+  hitCount: 1
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 3b97817d689ae864f80b34431489e719, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: e671f0e971bad914fbc992e8b32299bc, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: b159d5af1ecdf8546b6fd6994ddb412f, type: 2}
+  visualAudio: {fileID: 11400000, guid: f275eca9397b4664293d278ff6fce2f2, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

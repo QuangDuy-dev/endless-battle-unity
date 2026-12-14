@@ -1,5 +1,7 @@
 using System;
+using System.Collections.Generic;
 using EndlessBattle.Combat.Entities;
+using EndlessBattle.Core.Enums;
 
 namespace EndlessBattle.Combat.Queue
 {
@@ -8,6 +10,8 @@ namespace EndlessBattle.Combat.Queue
     {
         public CombatEntity Caster;
         public CombatEntity PrimaryTarget;
+        public ElementalType EffectiveElement;
+        public IReadOnlyList<ElementalType> EffectiveElements;
         public float TotalFinalDamage;
         public float TotalShieldAbsorbed;
         public float TotalHpDamage;
@@ -15,10 +19,16 @@ namespace EndlessBattle.Combat.Queue
         public int HitsLanded;
         public bool HasCriticalHit;
 
-        public SkillExecutionReport(CombatEntity caster, CombatEntity primaryTarget = null)
+        public SkillExecutionReport(
+            CombatEntity caster,
+            CombatEntity primaryTarget = null,
+            ElementalType effectiveElement = ElementalType.None,
+            IReadOnlyList<ElementalType> effectiveElements = null)
         {
             Caster = caster;
             PrimaryTarget = primaryTarget;
+            EffectiveElement = effectiveElement;
+            EffectiveElements = effectiveElements;
             TotalFinalDamage = 0f;
             TotalShieldAbsorbed = 0f;
             TotalHpDamage = 0f;

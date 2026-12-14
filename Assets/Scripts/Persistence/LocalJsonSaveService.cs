@@ -11,11 +11,23 @@ namespace EndlessBattle.Persistence
     public class LocalJsonSaveService : ISaveService
     {
         private readonly string baseDirectory;
+        private readonly bool useWebGlPrefs;
 
         public event Action<int, string> OnSaveRecoveredFromBackup;
 
         public LocalJsonSaveService(string customDirectory = null)
         {
+#if UNITY_WEBGL && !UNITY_EDITOR
+            useWebGlPrefs = string.IsNullOrEmpty(customDirectory);
+#else
+            useWebGlPrefs = false;
+#endif
+            if (useWebGlPrefs)
+            {
+                baseDirectory = "WebGL_PlayerPrefs";
+                return;
+            }
+
             if (string.IsNullOrEmpty(customDirectory))
             {
                 baseDirectory = Application.persistentDataPath;
@@ -30,6 +42,8 @@ namespace EndlessBattle.Persistence
                 Directory.CreateDirectory(baseDirectory);
             }
         }
+
+        private static string GetWebGlPrefKey(int slotIndex) => $"EndlessBattle_SaveSlot_{slotIndex}";
 
         public string GetSaveFilePath(int slotIndex)
         {
@@ -48,11 +62,24 @@ namespace EndlessBattle.Persistence
 
         public bool HasSave(int slotIndex)
         {
+            if (useWebGlPrefs)
+            {
+                return PlayerPrefs.HasKey(GetWebGlPrefKey(slotIndex));
+            }
             return File.Exists(GetSaveFilePath(slotIndex)) || File.Exists(GetBackupFilePath(slotIndex));
         }
 
         public bool DeleteSave(int slotIndex)
         {
+            if (useWebGlPrefs)
+            {
+                string key = GetWebGlPrefKey(slotIndex);
+                if (!PlayerPrefs.HasKey(key)) return false;
+                PlayerPrefs.DeleteKey(key);
+                PlayerPrefs.Save();
+                return true;
+            }
+
             bool deleted = false;
             string mainPath = GetSaveFilePath(slotIndex);
             string tmpPath = GetTempFilePath(slotIndex);
@@ -81,6 +108,13 @@ namespace EndlessBattle.Persistence
                 data.Checksum = ComputeSha256(prelimJson);
 
                 string finalJson = JsonConvert.SerializeObject(data, Formatting.Indented);
+
+                if (useWebGlPrefs)
+                {
+                    PlayerPrefs.SetString(GetWebGlPrefKey(slotIndex), finalJson);
+                    PlayerPrefs.Save();
+                    return true;
+                }
 
                 string mainPath = GetSaveFilePath(slotIndex);
                 string tmpPath = GetTempFilePath(slotIndex);
@@ -113,6 +147,29 @@ namespace EndlessBattle.Persistence
 
         public SaveDataDTO Load(int slotIndex)
         {
+            if (useWebGlPrefs)
+            {
+                string key = GetWebGlPrefKey(slotIndex);
+                if (!PlayerPrefs.HasKey(key)) return null;
+                try
+                {
+                    string json = PlayerPrefs.GetString(key, string.Empty);
+                    if (!string.IsNullOrWhiteSpace(json))
+                    {
+                        var data = JsonConvert.DeserializeObject<SaveDataDTO>(json);
+                        if (data != null && IsSaveValid(data, json))
+                        {
+                            return SaveMigrationManager.MigrateIfNeeded(data);
+                        }
+                    }
+                }
+                catch (Exception ex)
+                {
+                    Debug.LogWarning($"[LocalJsonSaveService] Error reading WebGL save slot {slotIndex}: {ex.Message}");
+                }
+                return null;
+            }
+
             string mainPath = GetSaveFilePath(slotIndex);
             string bakPath = GetBackupFilePath(slotIndex);
 

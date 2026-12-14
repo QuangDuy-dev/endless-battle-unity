@@ -22,6 +22,8 @@ MonoBehaviour:
   cooldownDuration: 1.6
   hitCount: 1
   delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
   targetFilter: {fileID: 11400000, guid: 70315f9a1dcc5e04ea0eea194aae2e10, type: 2}
   deliveryMethod: {fileID: 11400000, guid: 61a17a574e7ac0548ad14f70e041695c, type: 2}
   impactActions:

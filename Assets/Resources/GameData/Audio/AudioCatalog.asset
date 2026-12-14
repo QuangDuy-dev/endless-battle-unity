@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7211cc2b42d1ba84ab7699fb64e149fc, type: 3}
+  m_Name: AudioCatalog
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Audio.AudioCatalogSO
+  mainMenuBgm: {fileID: 8300000, guid: 97bb26bb7e2b79348be1b678f156867f, type: 3}
+  bossBgm: {fileID: 8300000, guid: 886c117790f8c374da1ec4f21937f8ee, type: 3}
+  sfxEntries:
+  - id: hit
+    clip: {fileID: 8300000, guid: c975fe36265110e46b3ea07ce342be20, type: 3}
+    volumeScale: 1
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: crit
+    clip: {fileID: 8300000, guid: c5a6bc99833a02a46b7e07e536d08250, type: 3}
+    volumeScale: 1.05
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: swing
+    clip: {fileID: 8300000, guid: dae19d2ac2c018e4d96351482ce95c9e, type: 3}
+    volumeScale: 0.85
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: shield
+    clip: {fileID: 8300000, guid: 6b0bc6bf3efc209458939c9ebc5411f2, type: 3}
+    volumeScale: 0.95
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: death
+    clip: {fileID: 8300000, guid: 28542efbc442192439151f423323e213, type: 3}
+    volumeScale: 1
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: boss_intro
+    clip: {fileID: 8300000, guid: 8caefa8b3de715e4c97b1d113f26788d, type: 3}
+    volumeScale: 1.1
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: ui_click
+    clip: {fileID: 8300000, guid: b79f36f78aed2834a8794165fd73f753, type: 3}
+    volumeScale: 0.85
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: ui_hover
+    clip: {fileID: 8300000, guid: d675737739c2cf9498f1f410ced39e1c, type: 3}
+    volumeScale: 0.55
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: book_open
+    clip: {fileID: 8300000, guid: 0214a4d228a06c849bf6886f3080e540, type: 3}
+    volumeScale: 0.9
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: page_flip
+    clip: {fileID: 8300000, guid: 84d4cf01f32e2c74d9c7df366a372157, type: 3}
+    volumeScale: 0.8
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: equip
+    clip: {fileID: 8300000, guid: ab8b25350e002b94581f3bda77b5ed46, type: 3}
+    volumeScale: 0.95
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: level_up
+    clip: {fileID: 8300000, guid: e7fe455eec75a2b418396b8d36a03426, type: 3}
+    volumeScale: 1
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: wave_clear
+    clip: {fileID: 8300000, guid: 60555d3b6dfb7624ba9cd11d02984894, type: 3}
+    volumeScale: 0.95
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  - id: victory
+    clip: {fileID: 8300000, guid: fa12ee129d93728428052e570bef7c55, type: 3}
+    volumeScale: 1
+    cooldownOverride: -1
+    pitchJitterOverride: -1
+  elementalSfxEntries:
+  - element: 1
+    clip: {fileID: 8300000, guid: f6dc442243a5f43479c7f49a07606556, type: 3}
+    volumeScale: 0.95
+  - element: 2
+    clip: {fileID: 8300000, guid: 4a00176ecdb60e445a06249102ee5034, type: 3}
+    volumeScale: 0.9
+  - element: 4
+    clip: {fileID: 8300000, guid: 0a366e8a4c433964c9adbc5888f88248, type: 3}
+    volumeScale: 0.95
+  - element: 3
+    clip: {fileID: 8300000, guid: a5d9e4a211ec40a4e843a5706a4c3456, type: 3}
+    volumeScale: 1
+  - element: 5
+    clip: {fileID: 8300000, guid: 40ec0922fa8fa6a4087b547651fd51b4, type: 3}
+    volumeScale: 0.9

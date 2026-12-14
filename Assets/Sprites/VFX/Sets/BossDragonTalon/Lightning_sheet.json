@@ -1,0 +1,13 @@
+{
+  "setId": "BossDragonTalon",
+  "element": "Lightning",
+  "cellWidth": 176,
+  "cellHeight": 128,
+  "frameCount": 20,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.44,
+  "sortingOrder": 29,
+  "loop": false
+}

@@ -1,0 +1,13 @@
+{
+  "setId": "BossLichGrasp",
+  "element": "Nature",
+  "cellWidth": 208,
+  "cellHeight": 224,
+  "frameCount": 24,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.18,
+  "sortingOrder": 29,
+  "loop": false
+}

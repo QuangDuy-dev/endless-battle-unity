@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1eae28cf3d374541a4d16dcb8d42799, type: 3}
+  m_Name: Wave_R01_01
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Progression.WaveDataSO
+  waveIndex: 1
+  levelOverride: 0
+  subWaves:
+  - SubWaveIndex: 1
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns:
+    - Monster: {fileID: 11400000, guid: 57b06f591de50964ebee791bb74b3188, type: 2}
+      SlotIndex: 0
+      Delay: 0
+      LevelOverride: 0
+    - Monster: {fileID: 11400000, guid: b90217e1d93839244a9b821cdfca7e1c, type: 2}
+      SlotIndex: 1
+      Delay: 0
+      LevelOverride: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  - SubWaveIndex: 2
+    SpawnMode: 0
+    SubWaveTrickleQuota: 0
+    Spawns:
+    - Monster: {fileID: 11400000, guid: b90217e1d93839244a9b821cdfca7e1c, type: 2}
+      SlotIndex: 0
+      Delay: 0
+      LevelOverride: 0
+    - Monster: {fileID: 11400000, guid: 363fd241ef693804981180364e1fc42a, type: 2}
+      SlotIndex: 1
+      Delay: 0
+      LevelOverride: 0
+    ReinforcementSpawns: []
+    ReinforcementDelay: 4
+    TransitionWalkDuration: 2
+  normalTrickle:
+    Enabled: 0
+    TotalNormalQuota: 0
+    MaxSimultaneousOnBoard: 10
+    SpawnIntervalSec: 1.25
+    NormalCandidates: []
+  equipmentPool: []
+  initialSpawns:
+  - Monster: {fileID: 11400000, guid: 57b06f591de50964ebee791bb74b3188, type: 2}
+    SlotIndex: 0
+    Delay: 0
+    LevelOverride: 0
+  - Monster: {fileID: 11400000, guid: b90217e1d93839244a9b821cdfca7e1c, type: 2}
+    SlotIndex: 1
+    Delay: 0
+    LevelOverride: 0
+  reinforcementSpawns: []
+  reinforcementDelay: 4

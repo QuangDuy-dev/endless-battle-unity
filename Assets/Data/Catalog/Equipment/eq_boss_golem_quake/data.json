@@ -1,0 +1,60 @@
+{
+  "assetName": "Eq_BossGolemQuake",
+  "equipmentId": "eq_boss_golem_quake",
+  "equipmentName": "Địa Chấn Dung Nham",
+  "category": "Special",
+  "rarity": "Legendary",
+  "weight": 3,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Fire",
+  "elements": [
+    "Fire"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/axe.png",
+  "description": "[Độc quyền Boss Magma Golem] Cột lửa dung nham phun trào (2 hit: 95% PAtk + 80% MAtk) + gây Thiêu Đốt cộng dồn độc lập.",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossGolemQuake",
+    "skillId": "eq_boss_golem_quake_skill",
+    "skillName": "Địa Chấn Dung Nham",
+    "element": "Fire",
+    "castDuration": 0.7,
+    "cooldownDuration": 15,
+    "hitCount": 2,
+    "targetFilterAsset": "Filter_FrontmostEnemy",
+    "deliveryAsset": "Delivery_OverheadDrop",
+    "visualAudioAsset": "VAB_BossGolemQuake",
+    "impacts": [
+      {
+        "assetName": "Imp_BossGolemQuake_H1",
+        "kind": "Damage",
+        "multiplier": 0.95,
+        "damageType": "Physical",
+        "element": "Fire",
+        "onlyOnHitIndex": 0
+      },
+      {
+        "assetName": "Imp_BossGolemQuake_H2",
+        "kind": "Damage",
+        "multiplier": 0.8,
+        "damageType": "Magic",
+        "element": "Fire",
+        "onlyOnHitIndex": 1
+      },
+      {
+        "assetName": "Imp_BossGolemQuake_Burn",
+        "kind": "IndependentDot",
+        "stateAsset": "Burn",
+        "duration": 0,
+        "magnitude": 0
+      }
+    ]
+  }
+}

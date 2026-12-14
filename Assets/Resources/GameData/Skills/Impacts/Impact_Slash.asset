@@ -16,3 +16,5 @@ MonoBehaviour:
   damageType: 0
   elementalType: 0
   allowCritical: 1
+  onlyOnHitIndex: -1
+  primaryTargetOnly: 0

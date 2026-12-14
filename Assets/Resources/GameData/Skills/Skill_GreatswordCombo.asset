@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_GreatswordCombo
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_greatsword_combo
+  skillName: "Qu\xE9t Ngang & Tr\u1ECDng Tr\u1EA3m"
+  description: "Hit 1 qu\xE9t ngang 2 m\u1EE5c ti\xEAu tr\u01B0\u1EDBc m\u1EB7t (50% C\xF4ng VL); Hit 2 b\u1ED5 m\u1EA1nh m\u1EE5c ti\xEAu \u0111\u1EA7u ti\xEAn (75% C\xF4ng VL)."
+  icon: {fileID: 21300000, guid: 0d4d23e0049c45c4bad265e673c28f02, type: 3}
+  category: 0
+  weight: 2
+  castDuration: 0.75
+  cooldownDuration: 5
+  hitCount: 2
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 0ca98e5393757f54f8a1950f4c551c08, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 61a17a574e7ac0548ad14f70e041695c, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: 4f4eeac78938a8a4c81200011da71e69, type: 2}
+  - {fileID: 11400000, guid: bc3f063125668604f8d39aecf2d20428, type: 2}
+  visualAudio: {fileID: 11400000, guid: 27541d88c24fb0044b9bc718a81083a9, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

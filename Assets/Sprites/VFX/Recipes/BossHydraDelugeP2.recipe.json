@@ -1,0 +1,50 @@
+{
+  "setId": "BossHydraDelugeP2",
+  "size": [
+    240,
+    200
+  ],
+  "origin": [
+    120,
+    148
+  ],
+  "duration": 1.1,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.26
+  ],
+  "sortingOrder": 31,
+  "elements": [
+    "Water"
+  ],
+  "layers": [
+    {
+      "effect": "explosions/plasma-explosion",
+      "startTime": 0,
+      "offset": [
+        0,
+        -14
+      ],
+      "seed": 307,
+      "light": 1,
+      "palettes": {
+        "Water": "arcane"
+      }
+    },
+    {
+      "effect": "scifi/emp-blast",
+      "startTime": 0.04,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 308,
+      "light": 0.95,
+      "palettes": {
+        "Water": "poison"
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b903f0cc4b71a2499279faf2d47155d, type: 3}
+  m_Name: Dungeon_CathedralBossRush_03
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Progression.RoundDataSO
+  roundMode: 1
+  roundId: round_01
+  roundDisplayName: "Th\xE1nh \u0110\u01B0\u1EDDng Boss Rush III (Lv 90)"
+  description: "C\u1EA5p \u0111\u1ED9 Cao C\u1EA5p (Lv 90): 1 Wave \xD7 10 SubWave Boss Tinh Anh (3 \u0111\u1EE3t 2 Boss c\xF9ng l\xFAc). Th\u01B0\u1EDFng 1200 V\xE0ng + R\u01B0\u01A1ng Th\xE1nh \u0110\u01B0\u1EDDng (Th\xE1nh Th\u01B0 Song Quang & \u1EA4n Ch\u1EA5n Khung Th\u1EDDi Gian)."
+  dungeonDescription: "C\u1EA5p \u0111\u1ED9 Cao C\u1EA5p (Lv 90): 1 Wave \xD7 10 SubWave Boss Tinh Anh (3 \u0111\u1EE3t 2 Boss c\xF9ng l\xFAc). Th\u01B0\u1EDFng 1200 V\xE0ng + R\u01B0\u01A1ng Th\xE1nh \u0110\u01B0\u1EDDng (Th\xE1nh Th\u01B0 Song Quang & \u1EA4n Ch\u1EA5n Khung Th\u1EDDi Gian)."
+  recommendedHeroLevel: 90
+  roundIndex: 103
+  backgroundTheme: {fileID: 11400000, guid: 745d51e7235009c4883353b0a5058885, type: 2}
+  waves:
+  - {fileID: 11400000, guid: da2354a89d8ad37459ef083996f07bf5, type: 2}
+  bossData: {fileID: 11400000, guid: 9581ac79a4624264db679af230761002, type: 2}
+  bossDropKey: {fileID: 0}
+  equipmentPool:
+  - {fileID: 11400000, guid: 36799ecf32f252d4c85a855a5cd3cc73, type: 2}
+  - {fileID: 11400000, guid: a5bf29dc5a6aca04fb543a4e9ba7add2, type: 2}
+  dungeonBaseLevel: 90
+  normalMonsterMaxWeightOverride: 0
+  entryCondition:
+    MinHeroLevel: 1
+    RequiredClearedMainRound: 0
+    RequiredKey: {fileID: 0}
+    RequiredKeyCount: 1
+    ConsumeKeyOnEntry: 1
+  completionChest: {fileID: 0}
+  completionChestCount: 1
+  completionBonusGold: 250
+  fixedItemDropLevel: 0
+  customHpMultiplier: 1
+  customAtkMultiplier: 1
+  customDefMultiplier: 1
+  customExpMultiplier: 1
+  customGoldMultiplier: 1

@@ -1,0 +1,32 @@
+{
+  "assetName": "BG_FantasyCitadel",
+  "themeId": "bg_fantasy_citadel",
+  "themeName": "Thị Trấn Tòa Thành Fantasy",
+  "description": "Nền thị trấn tòa thành hoàng hôn 6 lớp 464x396 @ PPU=16 chuẩn pixelcore WebGL2 với trời sao trăng lưỡi liềm, lâu đài nhiều tầng ánh trăng, dãy nhà gỗ mái ngói đỏ/xanh đá, cờ phướn tung bay, đèn đường hắt bóng và quảng trường đá cuội.",
+  "spriteFolder": "Assets/Sprites/Background/FantasyCitadel",
+  "spritePpu": 16,
+  "previewSprite": "Layer_03_Townhouses.png",
+  "cameraColorHex": "#111636",
+  "floorColorHex": "#1C1C29",
+  "bgmPath": "Assets/Audio/BGM/bgm_fantasy_citadel.wav",
+  "bgmVolume": 1.0,
+  "ambientPath": "Assets/Audio/Ambient/amb_fantasy_citadel.wav",
+  "ambientVolume": 1.0,
+  "isVerified": true,
+  "createdWithPixelcore": true,
+  "customBehaviorType": "",
+  "layers": [
+    { "fileName": "Layer_00_TwilightSky.png",  "sortingOrder": -120, "speedFactor": 0.02, "baseAlpha": 1.0 },
+    { "fileName": "Layer_01_FarMountains.png", "sortingOrder": -105, "speedFactor": 0.08, "baseAlpha": 1.0 },
+    { "fileName": "Layer_02_CitadelKeep.png",  "sortingOrder": -90,  "speedFactor": 0.16, "baseAlpha": 1.0 },
+    { "fileName": "Layer_03_Townhouses.png",   "sortingOrder": -60,  "speedFactor": 0.44, "baseAlpha": 1.0 },
+    { "fileName": "Layer_04_StreetLamps.png",  "sortingOrder": -30,  "speedFactor": 0.78, "baseAlpha": 1.0 },
+    { "fileName": "Layer_05_CobblePlaza.png",  "sortingOrder": -10,  "speedFactor": 0.96, "baseAlpha": 1.0 }
+  ],
+  "livingProps": [
+    { "propName": "Banner_Blue", "motionType": "Swing",        "frames": ["Prop_BannerBlue.png"], "sortingOrder": -52, "localPos": [-2.8, -5.8], "scale": 1.0, "swingAngle": 6.5,  "bobFrequency": 1.5, "swingPivotOffset": [0, 1.1], "parallaxSpeedFactor": 0.44, "wrapHalfWidth": 13.34 },
+    { "propName": "Banner_Red",  "motionType": "Swing",        "frames": ["Prop_BannerRed.png"],  "sortingOrder": -52, "localPos": [2.8, -5.8],  "scale": 1.0, "swingAngle": -6.5, "bobFrequency": 1.4, "swingPivotOffset": [0, 1.1], "parallaxSpeedFactor": 0.44, "wrapHalfWidth": 13.34 },
+    { "propName": "Firefly_01",  "motionType": "DriftAndFade", "frames": ["Prop_Firefly.png"],    "sortingOrder": -18, "localPos": [-4.0, -3.5], "scale": 1.0, "moveSpeed": [0.22, 0.18], "bobFrequency": 2.0, "minAlpha": 0.2, "parallaxSpeedFactor": 0.78, "wrapHalfWidth": 10.0 },
+    { "propName": "Firefly_02",  "motionType": "DriftAndFade", "frames": ["Prop_Firefly.png"],    "sortingOrder": -18, "localPos": [3.5, -4.2],  "scale": 1.0, "moveSpeed": [-0.20, 0.15], "bobFrequency": 1.8, "minAlpha": 0.2, "parallaxSpeedFactor": 0.78, "wrapHalfWidth": 10.0 }
+  ]
+}

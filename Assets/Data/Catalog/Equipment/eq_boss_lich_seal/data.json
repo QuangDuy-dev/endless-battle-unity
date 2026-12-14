@@ -1,0 +1,43 @@
+{
+  "assetName": "Eq_BossLichSeal",
+  "equipmentId": "eq_boss_lich_seal",
+  "equipmentName": "Ấn Khóa Hồn Vũ",
+  "category": "Accessory",
+  "rarity": "Legendary",
+  "weight": 3,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Nature",
+  "elements": [
+    "Nature"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/book3.png",
+  "description": "[Độc quyền Boss Lich Lord] CD 24s: Khóa ngẫu nhiên 1 vũ khí của Hero trong 10s (đóng băng CD, không thể kích hoạt).",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossLichSeal",
+    "skillId": "eq_boss_lich_seal_skill",
+    "skillName": "Ấn Khóa Hồn Vũ",
+    "element": "Nature",
+    "castDuration": 0.6,
+    "cooldownDuration": 24,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_FrontmostEnemy",
+    "deliveryAsset": "Delivery_InstantAura",
+    "visualAudioAsset": "VAB_BossLichSeal",
+    "impacts": [
+      {
+        "assetName": "Imp_BossLichSeal_Lock",
+        "kind": "LockRandomWeapon",
+        "duration": 10,
+        "magnitude": 1
+      }
+    ]
+  }
+}

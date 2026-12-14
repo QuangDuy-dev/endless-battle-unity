@@ -1,0 +1,50 @@
+{
+  "setId": "BossDragonTalon",
+  "size": [
+    176,
+    128
+  ],
+  "origin": [
+    88,
+    72
+  ],
+  "duration": 0.9,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.44
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Lightning"
+  ],
+  "layers": [
+    {
+      "effect": "lightning/zap-hit",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 11,
+      "light": 1,
+      "palettes": {
+        "Lightning": "arcane"
+      }
+    },
+    {
+      "effect": "impacts/hit-spark",
+      "startTime": 0.05,
+      "offset": [
+        4,
+        -4
+      ],
+      "seed": 23,
+      "light": 1,
+      "palettes": {
+        "Lightning": "volt"
+      }
+    }
+  ]
+}

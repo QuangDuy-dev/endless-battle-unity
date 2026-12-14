@@ -1,0 +1,444 @@
+{
+  "assetName": "Round_05",
+  "roundIndex": 5,
+  "bossAsset": "",
+  "backgroundAsset": "BG_DarkForest",
+  "equipmentPoolAssets": [
+    "Eq_HunterBow",
+    "Eq_SparkWand",
+    "Eq_PoisonDart",
+    "Eq_PillarStaff",
+    "Eq_RainBow",
+    "Eq_FrostOrb",
+    "Eq_ReflectShield",
+    "Eq_ClothRobe"
+  ],
+  "waves": [
+    {
+      "assetName": "Wave_R05_01",
+      "waveIndex": 1,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 1
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R05_02",
+      "waveIndex": 2,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 1
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R05_03",
+      "waveIndex": 3,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 2
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R05_04",
+      "waveIndex": 4,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R05_05",
+      "waveIndex": 5,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R05_06",
+      "waveIndex": 6,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R05_07",
+      "waveIndex": 7,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R05_08",
+      "waveIndex": 8,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R05_09",
+      "waveIndex": 9,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R05_10",
+      "waveIndex": 10,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ToxicSlime",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_WerewolfSwordsman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_GiantWarBear",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_BeholderEye",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

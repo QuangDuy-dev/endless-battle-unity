@@ -1,0 +1,13 @@
+{
+  "setId": "BossLichSeal",
+  "element": "Nature",
+  "cellWidth": 176,
+  "cellHeight": 160,
+  "frameCount": 23,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.44,
+  "sortingOrder": 29,
+  "loop": false
+}

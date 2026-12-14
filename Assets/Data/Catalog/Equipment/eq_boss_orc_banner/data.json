@@ -1,0 +1,44 @@
+{
+  "assetName": "Eq_BossOrcBanner",
+  "equipmentId": "eq_boss_orc_banner",
+  "equipmentName": "Chiến Kỳ Triệu Hồi",
+  "category": "Accessory",
+  "rarity": "Legendary",
+  "weight": 3,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Earth",
+  "elements": [
+    "Earth"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/spear.png",
+  "description": "[Độc quyền Boss Orc Warlord] CD 24s: Triệu hồi 1 quái thường chủng tộc Orc (Lv = Lv Boss) nếu sân còn ô trống; tự bốc vũ khí từ kho Shared nếu Round không chỉ định.",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossOrcBanner",
+    "skillId": "eq_boss_orc_banner_skill",
+    "skillName": "Chiến Kỳ Triệu Hồi",
+    "element": "Earth",
+    "castDuration": 0.7,
+    "cooldownDuration": 24,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_SummonMinion",
+    "visualAudioAsset": "VAB_BossOrcBanner",
+    "impacts": [
+      {
+        "assetName": "Imp_BossOrcBanner_Sum",
+        "kind": "SummonMinion",
+        "stateAsset": "Monster_OrcWarrior",
+        "duration": 0,
+        "magnitude": 1
+      }
+    ]
+  }
+}

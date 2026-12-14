@@ -36,11 +36,13 @@ namespace EndlessBattle.UI.HUD
 
         private ChainSlotVisualState currentState = ChainSlotVisualState.Empty;
         private SkillInstance boundSkill;
+        private Color activeElementColor = new Color(1f, 0.82f, 0.35f, 1f);
 
         public void SetConnectorVisible(bool visible)
         {
             if (connectorLineRight != null)
             {
+                connectorLineRight.transform.SetAsFirstSibling();
                 connectorLineRight.gameObject.SetActive(visible);
             }
         }
@@ -62,9 +64,10 @@ namespace EndlessBattle.UI.HUD
                 iconImage.gameObject.SetActive(item.Data.Icon != null);
             }
 
+            activeElementColor = PixelFxPaletteMapper.GetElementColor(item.EffectiveElement);
             if (elementBorderImage != null)
             {
-                elementBorderImage.color = PixelFxPaletteMapper.GetElementColor(item.Data.ElementalType);
+                elementBorderImage.color = activeElementColor;
             }
 
             if (skill == null)
@@ -117,12 +120,21 @@ namespace EndlessBattle.UI.HUD
             if (iconImage != null)
             {
                 iconImage.color = state == ChainSlotVisualState.Cooldown
-                    ? new Color(0.55f, 0.55f, 0.6f, 0.85f)
+                    ? new Color(0.78f, 0.80f, 0.86f, 0.94f)
                     : Color.white;
             }
 
             bool isCd = state == ChainSlotVisualState.Cooldown;
-            if (cooldownDimOverlay != null) cooldownDimOverlay.gameObject.SetActive(isCd);
+            if (cooldownDimOverlay != null)
+            {
+                cooldownDimOverlay.gameObject.SetActive(isCd);
+                if (isCd)
+                {
+                    var dc = cooldownDimOverlay.color;
+                    dc.a = Mathf.Min(dc.a, 0.42f);
+                    cooldownDimOverlay.color = dc;
+                }
+            }
             if (cooldownFillImage != null)
             {
                 cooldownFillImage.gameObject.SetActive(isCd);
@@ -147,6 +159,13 @@ namespace EndlessBattle.UI.HUD
                     ? queuePos.ToString()
                     : string.Empty;
             }
+
+            if (connectorLineRight != null)
+            {
+                connectorLineRight.color = isActing
+                    ? Color.Lerp(Color.white, activeElementColor, 0.55f)
+                    : Color.white;
+            }
         }
 
         private void Update()
@@ -154,10 +173,19 @@ namespace EndlessBattle.UI.HUD
             if (currentState == ChainSlotVisualState.Acting && actingHighlightImage != null)
             {
                 float t = (Mathf.Sin(Time.unscaledTime * pulseSpeed) + 1f) * 0.5f;
-                Color c = Color.Lerp(new Color(1f, 0.85f, 0.25f, 0.75f), new Color(1f, 1f, 0.85f, 1f), t);
+                // Keep acting highlight strictly as a subtle glowing border tint so the weapon icon stays 100% readable!
+                Color c = Color.Lerp(new Color(1f, 0.85f, 0.25f, 0.9f), new Color(1f, 1f, 0.78f, 1f), t);
                 actingHighlightImage.color = c;
-                float scale = 1f + 0.06f * t;
+                float scale = 1f + 0.05f * t;
                 actingHighlightImage.rectTransform.localScale = new Vector3(scale, scale, 1f);
+                if (boundSkill != null && castProgressFill != null)
+                {
+                    castProgressFill.fillAmount = Mathf.Clamp01(boundSkill.CastProgress);
+                }
+                if (connectorLineRight != null)
+                {
+                    connectorLineRight.color = Color.Lerp(new Color(1f, 0.90f, 0.65f, 1f), activeElementColor, 0.35f + 0.35f * t);
+                }
             }
             else if (currentState == ChainSlotVisualState.Cooldown && boundSkill != null)
             {
@@ -169,10 +197,6 @@ namespace EndlessBattle.UI.HUD
                 {
                     cooldownText.text = boundSkill.CooldownTimer > 0f ? $"{boundSkill.CooldownTimer:F1}s" : string.Empty;
                 }
-            }
-            else if (currentState == ChainSlotVisualState.Acting && boundSkill != null && castProgressFill != null)
-            {
-                castProgressFill.fillAmount = Mathf.Clamp01(boundSkill.CastProgress);
             }
         }
     }

@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_BossDragonAegis",
+  "equipmentId": "eq_boss_dragon_aegis",
+  "equipmentName": "Cánh Bão Hộ Thể",
+  "description": "[Boss Độc Quyền] Mục tiêu: Bản thân. Tạo Giáp Ảo dày 18% MaxHP trong 6s (CD 14s) + Kháng Lôi.",
+  "category": "Defense",
+  "element": "Lightning",
+  "randomizeElementOnDrop": false,
+  "ownerScope": "EnemyOnly",
+  "weight": 3,
+  "requiredLevel": 1,
+  "primaryStatType": "MaxHP",
+  "primaryBase": 180,
+  "primaryPerLevel": 28,
+  "iconPath": "Assets/Sprites/UI/Items/dragon_helmet.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_BossDragonAegisShield",
+      "kind": "ApplyState",
+      "stateAsset": "State_Shield",
+      "duration": 6,
+      "magnitude": 0.18,
+      "chance": 100,
+      "isPercentage": true
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_BossDragonAegis",
+    "skillId": "sk_boss_dragon_aegis",
+    "skillName": "Cánh Bão Hộ Thể",
+    "description": "Tạo giáp ảo 18% MaxHP trong 6s.",
+    "category": "Defense",
+    "weight": 3,
+    "castDuration": 0.65,
+    "cooldown": 14,
+    "hitCount": 1,
+    "filterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "impactAssets": [
+      "Impact_BossDragonAegisShield"
+    ],
+    "vabAsset": "VAB_BossDragonAegis",
+    "iconPath": "Assets/Sprites/UI/Items/dragon_helmet.png"
+  }
+}

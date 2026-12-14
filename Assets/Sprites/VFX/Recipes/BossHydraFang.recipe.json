@@ -1,0 +1,50 @@
+{
+  "setId": "BossHydraFang",
+  "size": [
+    176,
+    128
+  ],
+  "origin": [
+    88,
+    72
+  ],
+  "duration": 0.9,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.44
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Water"
+  ],
+  "layers": [
+    {
+      "effect": "ice/blizzard-vortex",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 301,
+      "light": 1,
+      "palettes": {
+        "Water": "water"
+      }
+    },
+    {
+      "effect": "impacts/hit-spark",
+      "startTime": 0.04,
+      "offset": [
+        0,
+        -6
+      ],
+      "seed": 302,
+      "light": 0.95,
+      "palettes": {
+        "Water": "poison"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_BossDragonTalon
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_boss_dragon_talon
+  equipmentName: "L\xF4i Tr\u1EA3o Qu\xE9t M\xE2y"
+  description: "[Boss \u0110\u1ED9c Quy\u1EC1n] M\u1EE5c ti\xEAu: H\xE0ng tr\u01B0\u1EDBc phe Hero. \u0110\xF2n \u0111\xE1nh: 1 hit (100% C\xF4ng Ph\xE9p) + 20% Cho\xE1ng 0.6s."
+  icon: {fileID: 21300000, guid: 89f4930b535fb09479ae9dd51914fc5d, type: 3}
+  ownerScope: 0
+  category: 1
+  elementalType: 4
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 2
+  requiredLevel: 1
+  primaryStat:
+    statType: 2
+    baseValue: 35
+    growthPerLevel: 6
+  grantedSkill: {fileID: 11400000, guid: c2b5b4e74b84feb4f9af948618fcd2c5, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

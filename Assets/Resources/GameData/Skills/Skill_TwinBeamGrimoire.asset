@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_TwinBeamGrimoire
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: eq_twin_beam_grimoire_skill
+  skillName: "Song Quang Qu\xE9t S\xE2n"
+  description: 
+  icon: {fileID: 0}
+  category: 0
+  weight: 1
+  castDuration: 5
+  cooldownDuration: 18
+  hitCount: 20
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 2b9ceca4cd825ea40836b837bd3fea1b, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 61a17a574e7ac0548ad14f70e041695c, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: bb84f864a36375e43b853721f7978cae, type: 2}
+  - {fileID: 11400000, guid: 491d4d6c787747e4b8ac84e316a90cbd, type: 2}
+  visualAudio: {fileID: 11400000, guid: a2631db601043184e84709d73132cfbd, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

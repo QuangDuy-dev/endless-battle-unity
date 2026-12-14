@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b903f0cc4b71a2499279faf2d47155d, type: 3}
+  m_Name: Round_12
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Progression.RoundDataSO
+  roundMode: 0
+  roundId: round_01
+  roundDisplayName: "Khu R\u1EEBng B\xF3ng T\u1ED1i"
+  description: 
+  dungeonDescription: 
+  recommendedHeroLevel: 30
+  roundIndex: 12
+  backgroundTheme: {fileID: 11400000, guid: a5618265775ffc1469983270bb427e58, type: 2}
+  waves:
+  - {fileID: 11400000, guid: d9c6f48859e90764a9e80982fe2be21a, type: 2}
+  - {fileID: 11400000, guid: 8dc341f8a01ab4b40aab210492d0ee96, type: 2}
+  - {fileID: 11400000, guid: 49cea5714dc721641941c911b4306b28, type: 2}
+  - {fileID: 11400000, guid: ecb3014847b74534181477b019f5cce7, type: 2}
+  - {fileID: 11400000, guid: 82372f966685f93499d942b344ee94c9, type: 2}
+  - {fileID: 11400000, guid: 94d00d4d058f17749aa954fe42dbb9e6, type: 2}
+  - {fileID: 11400000, guid: ca21bc9095af7cf48956e80babda1adc, type: 2}
+  - {fileID: 11400000, guid: e19860020b814474380e8e09f204f89c, type: 2}
+  - {fileID: 11400000, guid: 9558be7c884f4bc46ac2998e0083f7a0, type: 2}
+  - {fileID: 11400000, guid: 776cf4ccdaa794045baa0a180abc322b, type: 2}
+  bossData: {fileID: 11400000, guid: 9581ac79a4624264db679af230761002, type: 2}
+  bossDropKey: {fileID: 0}
+  equipmentPool:
+  - {fileID: 11400000, guid: 257a5370c4e14ff42a1af2bed39ed16a, type: 2}
+  - {fileID: 11400000, guid: e3561504c18cf7e4ba7e0718c8272528, type: 2}
+  - {fileID: 11400000, guid: 85eadff2b187475418a57cebcc01fbed, type: 2}
+  - {fileID: 11400000, guid: 1c98ab5d5f1ee91408a02b52b5d60ae1, type: 2}
+  - {fileID: 11400000, guid: 99a03c43b38169a469aad97144414421, type: 2}
+  - {fileID: 11400000, guid: 00cf4cea6b28bb34dbd9b4685b844df5, type: 2}
+  - {fileID: 11400000, guid: e11485cbac9fb08498a67e0e15909e2a, type: 2}
+  - {fileID: 11400000, guid: 755ce542fe0a2d74185228761abd4930, type: 2}
+  - {fileID: 11400000, guid: 2733793ee6c5114489be51c4fee41428, type: 2}
+  - {fileID: 11400000, guid: 1d0565387e16be34fafcb02567de7475, type: 2}
+  dungeonBaseLevel: 30
+  normalMonsterMaxWeightOverride: 0
+  entryCondition:
+    MinHeroLevel: 1
+    RequiredClearedMainRound: 0
+    RequiredKey: {fileID: 0}
+    RequiredKeyCount: 1
+    ConsumeKeyOnEntry: 1
+  completionChest: {fileID: 0}
+  completionChestCount: 1
+  completionBonusGold: 250
+  fixedItemDropLevel: 0
+  customHpMultiplier: 1
+  customAtkMultiplier: 1
+  customDefMultiplier: 1
+  customExpMultiplier: 1
+  customGoldMultiplier: 1

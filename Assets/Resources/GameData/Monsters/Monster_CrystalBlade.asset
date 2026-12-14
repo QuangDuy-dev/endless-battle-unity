@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50915796a43a3e9459f1030c791a9c27, type: 3}
+  m_Name: Monster_CrystalBlade
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
+  monsterId: mon_crystal_blade
+  monsterName: Crystal Blade
+  sprite: {fileID: 8665873182112467806, guid: 3c7a5d211cbdc8747900cba4474bbb25, type: 3}
+  visualPrefab: {fileID: 5622722994341822984, guid: 63b99610dca193340991087c3286c687, type: 3}
+  visualScaleMultiplier: 1
+  role: 0
+  coexistPolicy: 0
+  isBoss: 0
+  maxWeightCapacity: 5
+  maxEquipmentSlots: 3
+  enemyCooldownMultiplier: 0.92
+  equipmentDropChance: 0.08
+  bodySize: 0
+  customFootprint: {x: 0, y: 0}
+  preferredTier: 0
+  baseHP: 165
+  basePAtk: 26
+  baseMAtk: 18
+  basePDef: 12
+  baseMDef: 12
+  elementalType: 2
+  weaknessElementalType: 3
+  skills: []
+  expReward: 34
+  goldReward: 18
+  customBehaviorType: 

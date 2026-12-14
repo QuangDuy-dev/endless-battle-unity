@@ -11,8 +11,24 @@ namespace EndlessBattle.Combat.States
 {
     public class StatusEffectManager : MonoBehaviour
     {
+        [SerializeField] private StateComboRegistrySO comboRegistry;
+        public StateComboRegistrySO ComboRegistry { get => comboRegistry; set => comboRegistry = value; }
         private readonly List<ActiveStateInstance> activeStates = new List<ActiveStateInstance>();
+        private readonly List<IndependentDoTInstance> activeIndependentDots = new List<IndependentDoTInstance>();
         private CombatEntity owner;
+
+        [Serializable]
+        public class IndependentDoTInstance
+        {
+            public string DotType;
+            public CombatEntity Source;
+            public int RemainingHits;
+            public float TickInterval;
+            public float TickTimer;
+            public float DamagePerHit;
+        }
+
+        public IReadOnlyList<IndependentDoTInstance> ActiveIndependentDots => activeIndependentDots;
         public CombatEntity Owner
         {
             get
@@ -72,6 +88,33 @@ namespace EndlessBattle.Combat.States
             }
 
             RecalculateFlags();
+
+            if (effect is StunStateSO && Owner != null && Owner.SkillQueue != null)
+            {
+                float extraCd = StatusRuleConfigSO.LoadOrDefault().StunExtraCooldownSeconds;
+                if (extraCd > 0f) Owner.SkillQueue.AddCooldownPenaltyToAll(extraCd);
+            }
+        }
+
+        public void ApplyIndependentDoT(string dotType, CombatEntity source, float triggeringHitDamage, int overrideHits = 0, float overrideDuration = 0f, float overridePercentPerHit = 0f)
+        {
+            if (Owner == null || !Owner.IsAlive) return;
+            var cfg = StatusRuleConfigSO.LoadOrDefault();
+            bool isPoison = string.Equals(dotType, "Poison", StringComparison.OrdinalIgnoreCase);
+            int hits = overrideHits > 0 ? overrideHits : (isPoison ? cfg.PoisonHitCount : cfg.BurnHitCount);
+            float dur = overrideDuration > 0f ? overrideDuration : (isPoison ? cfg.PoisonDuration : cfg.BurnDuration);
+            float pct = overridePercentPerHit > 0f ? overridePercentPerHit : (isPoison ? cfg.PoisonDamagePercentPerHit : cfg.BurnDamagePercentPerHit);
+            float dmgPerHit = Mathf.Max(1f, triggeringHitDamage * pct);
+            float interval = Mathf.Max(0.05f, dur / Mathf.Max(1, hits));
+            activeIndependentDots.Add(new IndependentDoTInstance
+            {
+                DotType = isPoison ? "Poison" : "Burn",
+                Source = source,
+                RemainingHits = hits,
+                TickInterval = interval,
+                TickTimer = interval,
+                DamagePerHit = dmgPerHit
+            });
         }
 
         public void RemoveState(string stateId)
@@ -99,6 +142,7 @@ namespace EndlessBattle.Combat.States
         {
             for (int i = activeStates.Count - 1; i >= 0; i--)
             {
+                if (i >= activeStates.Count) continue;
                 var state = activeStates[i];
                 if (state.RemainingDuration > 0f)
                 {
@@ -106,6 +150,7 @@ namespace EndlessBattle.Combat.States
                     state.Effect?.OnTick(Owner, deltaTime);
                 }
 
+                if (i >= activeStates.Count) continue;
                 if (state.RemainingDuration <= 0f && state.ChargesRemaining <= 0)
                 {
                     state.Effect?.OnExpired(Owner);
@@ -119,6 +164,25 @@ namespace EndlessBattle.Combat.States
                     });
                 }
             }
+            // Tick independent-stacking Burn & Poison DoT instances
+            for (int i = activeIndependentDots.Count - 1; i >= 0; i--)
+            {
+                if (i >= activeIndependentDots.Count || Owner == null || !Owner.IsAlive) break;
+                var dot = activeIndependentDots[i];
+                dot.TickTimer -= deltaTime;
+                while (dot.TickTimer <= 0f && dot.RemainingHits > 0 && Owner != null && Owner.IsAlive)
+                {
+                    dot.TickTimer += dot.TickInterval;
+                    dot.RemainingHits--;
+                    ElementalType elem = dot.DotType == "Poison" ? ElementalType.Nature : ElementalType.Fire;
+                    Owner.Health?.TakeDamage(dot.DamagePerHit, DamageType.TrueDamage, elem, false);
+                }
+                if (i < activeIndependentDots.Count && activeIndependentDots[i] == dot && dot.RemainingHits <= 0)
+                {
+                    activeIndependentDots.RemoveAt(i);
+                }
+            }
+
             RecalculateFlags();
         }
 
@@ -184,6 +248,7 @@ namespace EndlessBattle.Combat.States
         public void Clear()
         {
             activeStates.Clear();
+            activeIndependentDots.Clear();
             IsStunned = false;
             IsFrozen = false;
         }

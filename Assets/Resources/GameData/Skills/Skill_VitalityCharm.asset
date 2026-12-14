@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_VitalityCharm
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_vitality_charm
+  skillName: "H\u1ED3i Sinh M\u1EA1ch M\xE1u"
+  description: "B\u1EA3o h\u1ED9 \u0111\u1ED3ng minh th\u1EA5p m\xE1u nh\u1EA5t (8% MaxHP trong 5s)."
+  icon: {fileID: 21300000, guid: a88f12d244e969a4ba75167a783ef33e, type: 3}
+  category: 4
+  weight: 1
+  castDuration: 0.4
+  cooldownDuration: 6.5
+  hitCount: 1
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: a9113ebe5318c7346a32fc3a059a1f89, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 6f7155ad8ed3895468fe5a04d407d58c, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: 85e99bc0c67dd0a4fa2e50334f5b7593, type: 2}
+  visualAudio: {fileID: 11400000, guid: 2898246f97bada146adb3366446e9c46, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

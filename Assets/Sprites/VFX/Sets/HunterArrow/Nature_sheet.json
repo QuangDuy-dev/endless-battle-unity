@@ -1,0 +1,13 @@
+{
+  "setId": "HunterArrow",
+  "element": "Nature",
+  "cellWidth": 128,
+  "cellHeight": 48,
+  "frameCount": 14,
+  "fps": 24,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.5,
+  "sortingOrder": 28,
+  "loop": false
+}

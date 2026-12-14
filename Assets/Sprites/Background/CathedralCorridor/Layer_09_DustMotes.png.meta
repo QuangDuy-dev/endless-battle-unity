@@ -1,0 +1,509 @@
+fileFormatVersion: 2
+guid: 31fbc0f56d1dfc744b56cc90f9fc06c0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8459831671005503917
+    second: Layer_09_DustMotes_0
+  - first:
+      213: 7037632302224788052
+    second: Layer_09_DustMotes_1
+  - first:
+      213: -7269986717541193861
+    second: Layer_09_DustMotes_2
+  - first:
+      213: 1357709947711674221
+    second: Layer_09_DustMotes_3
+  - first:
+      213: -6666082873333735463
+    second: Layer_09_DustMotes_4
+  - first:
+      213: 2683389856089594132
+    second: Layer_09_DustMotes_5
+  - first:
+      213: 8991843844728467053
+    second: Layer_09_DustMotes_6
+  - first:
+      213: 5855698726866949892
+    second: Layer_09_DustMotes_7
+  - first:
+      213: 5701482134366619318
+    second: Layer_09_DustMotes_8
+  - first:
+      213: -6932032414811377042
+    second: Layer_09_DustMotes_9
+  - first:
+      213: 8757392015899370467
+    second: Layer_09_DustMotes_10
+  - first:
+      213: 3608588185998761579
+    second: Layer_09_DustMotes_11
+  - first:
+      213: -6179973140378909679
+    second: Layer_09_DustMotes_12
+  - first:
+      213: -3679109501685284876
+    second: Layer_09_DustMotes_13
+  - first:
+      213: 5466546302273109300
+    second: Layer_09_DustMotes_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 219
+        width: 118
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e1e16dae3a89a80800000000000000
+      internalID: -8459831671005503917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_1
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 261
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a4ce9ba41baa160800000000000000
+      internalID: 7037632302224788052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_2
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 173
+        width: 166
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7726233991db1b90800000000000000
+      internalID: -7269986717541193861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_3
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 205
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d675e55010e87d210800000000000000
+      internalID: 1357709947711674221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_4
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 173
+        width: 40
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df90a3f1f05d73a0800000000000000
+      internalID: -6666082873333735463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_5
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 201
+        width: 308
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4195b1e5bd05d3520800000000000000
+      internalID: 2683389856089594132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_6
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 271
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ea2d0065279cc70800000000000000
+      internalID: 8991843844728467053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_7
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 171
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4079c9e97fe934150800000000000000
+      internalID: 5855698726866949892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_8
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 163
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b688202bcbbf1f40800000000000000
+      internalID: 5701482134366619318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_9
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 139
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62bca70f397ccf90800000000000000
+      internalID: -6932032414811377042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 111
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3268ac3a1888970800000000000000
+      internalID: 8757392015899370467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_11
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 101
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e902706d7441230800000000000000
+      internalID: 3608588185998761579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_12
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 81
+        width: 84
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1148246fb235c3aa0800000000000000
+      internalID: -6179973140378909679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_13
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 65
+        width: 52
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffb846a66d21fcc0800000000000000
+      internalID: -3679109501685284876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_DustMotes_14
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 83
+        width: 76
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43db63f16e21ddb40800000000000000
+      internalID: 5466546302273109300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Layer_09_DustMotes_0: -8459831671005503917
+      Layer_09_DustMotes_1: 7037632302224788052
+      Layer_09_DustMotes_10: 8757392015899370467
+      Layer_09_DustMotes_11: 3608588185998761579
+      Layer_09_DustMotes_12: -6179973140378909679
+      Layer_09_DustMotes_13: -3679109501685284876
+      Layer_09_DustMotes_14: 5466546302273109300
+      Layer_09_DustMotes_2: -7269986717541193861
+      Layer_09_DustMotes_3: 1357709947711674221
+      Layer_09_DustMotes_4: -6666082873333735463
+      Layer_09_DustMotes_5: 2683389856089594132
+      Layer_09_DustMotes_6: 8991843844728467053
+      Layer_09_DustMotes_7: 5855698726866949892
+      Layer_09_DustMotes_8: 5701482134366619318
+      Layer_09_DustMotes_9: -6932032414811377042
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -84,18 +84,32 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Deliveries
             out DeliveryVfxSweep sweep)
         {
             sweep = default;
-            if (caster == null || !TryComputeTargetBounds(targets, out float minX, out float maxX, out float avgY))
+            if (caster == null || targets == null || targets.Count == 0)
                 return false;
+
+            Vector3 targetCenter = Vector3.zero;
+            int count = 0;
+            for (int i = 0; i < targets.Count; i++)
+            {
+                if (targets[i] != null && targets[i].IsAlive)
+                {
+                    targetCenter += targets[i].GetCenterPosition();
+                    count++;
+                }
+            }
+            if (count == 0) return false;
+            targetCenter /= count;
 
             bool fromLeft = caster.IsPlayerSide;
             float castDur = skill != null ? skill.CastDuration : 0.6f;
             sweep = new DeliveryVfxSweep
             {
-                StartPos = caster.transform.position + new Vector3(0f, 3.25f, 0f),
-                EndPos = new Vector3(fromLeft ? maxX + 0.30f : minX - 0.30f, avgY + 1.85f, 0f),
-                Scale = 1.45f,
+                StartPos = caster.GetCenterPosition() + new Vector3(fromLeft ? 0.30f : -0.30f, 0.15f, 0f),
+                EndPos = targetCenter,
+                Scale = 1.40f,
                 Duration = Mathf.Clamp(castDur * 0.55f, minFlightDuration, maxFlightDuration),
-                FlipX = !fromLeft
+                FlipX = !fromLeft,
+                OrientAlongTrajectory = false
             };
             return true;
         }

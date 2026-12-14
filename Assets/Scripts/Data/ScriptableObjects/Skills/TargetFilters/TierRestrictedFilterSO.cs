@@ -34,9 +34,9 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.TargetFilters
             foreach (var entity in candidates)
             {
                 if (entity == null || !entity.IsAlive) continue;
-                bool match = (entity.CurrentTier == SlotTier.Ground && allowGround) ||
-                             (entity.CurrentTier == SlotTier.High && allowHigh) ||
-                             (entity.CurrentTier == SlotTier.SuperHigh && allowSuperHigh);
+                bool match = (entity.OccupiesTier(SlotTier.Ground) && allowGround) ||
+                             (entity.OccupiesTier(SlotTier.High) && allowHigh) ||
+                             (entity.OccupiesTier(SlotTier.SuperHigh) && allowSuperHigh);
                 if (match)
                 {
                     result.Add(entity);

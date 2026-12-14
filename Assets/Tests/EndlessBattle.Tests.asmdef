@@ -2,7 +2,8 @@
     "name": "EndlessBattle.Tests",
     "rootNamespace": "EndlessBattle.Tests",
     "references": [
-        "EndlessBattle"
+        "EndlessBattle",
+        "Unity.TextMeshPro"
     ],
     "includePlatforms": [
         "Editor"

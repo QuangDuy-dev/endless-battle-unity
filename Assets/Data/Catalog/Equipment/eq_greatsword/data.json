@@ -1,0 +1,37 @@
+{
+  "assetName": "Eq_Greatsword",
+  "equipmentId": "eq_greatsword",
+  "equipmentName": "Đại Kiếm Phá Trận",
+  "description": "Mục tiêu: Chỉ đánh tầng Mặt Đất (4 ô dưới).\nHit 1: Quét ngang kẻ địch đầu tiên và kẻ địch ngay sau nó, gây 50% Công Vật Lý mỗi mục tiêu.\nHit 2: Bổ mạnh xuống duy nhất kẻ địch đầu tiên, gây 75% Công Vật Lý.",
+  "category": "Melee",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 2,
+  "requiredLevel": 1,
+  "primaryStatType": "PhysicalAttack",
+  "primaryBase": 30,
+  "primaryPerLevel": 5.5,
+  "iconPath": "Assets/Sprites/UI/Items/sword10.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    { "assetName": "Impact_GreatswordSweep", "kind": "Damage", "multiplier": 0.50, "damageType": "Physical", "element": "None", "onlyOnHitIndex": 0, "primaryTargetOnly": false },
+    { "assetName": "Impact_GreatswordCleave", "kind": "Damage", "multiplier": 0.75, "damageType": "Physical", "element": "None", "onlyOnHitIndex": 1, "primaryTargetOnly": true }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_GreatswordCombo",
+    "skillId": "sk_greatsword_combo",
+    "skillName": "Quét Ngang & Trọng Trảm",
+    "description": "Hit 1 quét ngang 2 mục tiêu trước mặt (50% Công VL); Hit 2 bổ mạnh mục tiêu đầu tiên (75% Công VL).",
+    "category": "Melee",
+    "weight": 2,
+    "castDuration": 0.75,
+    "cooldown": 5.0,
+    "hitCount": 2,
+    "filterAsset": "Filter_GroundFrontAndBehind",
+    "deliveryAsset": "Delivery_RadialBlast",
+    "impactAssets": ["Impact_GreatswordSweep", "Impact_GreatswordCleave"],
+    "vabAsset": "VAB_GreatswordSweep",
+    "iconPath": "Assets/Sprites/UI/Items/sword10.png"
+  }
+}

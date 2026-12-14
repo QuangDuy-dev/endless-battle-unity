@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50915796a43a3e9459f1030c791a9c27, type: 3}
+  m_Name: Monster_ToxicSlime
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
+  monsterId: mon_toxic_slime
+  monsterName: Toxic Slime
+  sprite: {fileID: 4610576671343732192, guid: 73a16e4f6c9d25f46af2d74d80f780f1, type: 3}
+  visualPrefab: {fileID: 4679048718173723565, guid: 2e5999cab23ec044794271e91aefec83, type: 3}
+  visualScaleMultiplier: 1
+  role: 0
+  coexistPolicy: 0
+  isBoss: 0
+  maxWeightCapacity: 3
+  maxEquipmentSlots: 2
+  enemyCooldownMultiplier: 1
+  equipmentDropChance: 0.06
+  bodySize: 0
+  customFootprint: {x: 0, y: 0}
+  preferredTier: 0
+  baseHP: 125
+  basePAtk: 10
+  baseMAtk: 16
+  basePDef: 6
+  baseMDef: 8
+  elementalType: 2
+  weaknessElementalType: 4
+  skills: []
+  expReward: 25
+  goldReward: 12
+  customBehaviorType: 

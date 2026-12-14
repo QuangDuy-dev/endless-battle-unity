@@ -1,0 +1,52 @@
+{
+  "assetName": "Eq_TwinBeamGrimoire",
+  "equipmentId": "eq_twin_beam_grimoire",
+  "equipmentName": "Thánh Thư Song Quang",
+  "category": "Special",
+  "rarity": "Mythic",
+  "weight": 3,
+  "ownerScope": "HeroOnly",
+  "randomizeElementOnDrop": true,
+  "element": "Fire",
+  "elements": [
+    "Fire",
+    "Water"
+  ],
+  "iconPath": "Assets/Sprites/UI/Icons/Icon_Staff.png",
+  "description": "[Trang bị Hiếm 3W - Song Hệ] Quét 2 tia ma pháp trong 5s (20 hit, 15% MAtk/hit mỗi tia): Tia 1 (Hệ 1) quét ngang từ dưới lên trên (Ground -> High -> SuperHigh); Tia 2 (Hệ 2) quét dọc từ cột 1 -> cột 4. Đánh trúng toàn bộ kẻ địch trên đường tia.",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 24,
+    "physicalDefense": 0,
+    "magicDefense": 12
+  },
+  "skill": {
+    "assetName": "Skill_TwinBeamGrimoire",
+    "skillId": "eq_twin_beam_grimoire_skill",
+    "skillName": "Song Quang Quét Sân",
+    "element": "Fire",
+    "castDuration": 5,
+    "cooldownDuration": 18,
+    "hitCount": 20,
+    "targetFilterAsset": "Filter_AllEnemies",
+    "deliveryAsset": "Delivery_RadialBlast",
+    "visualAudioAsset": "VAB_TwinBeamGrimoire",
+    "impacts": [
+      {
+        "assetName": "Imp_TwinBeam_H1",
+        "kind": "Damage",
+        "multiplier": 0.15,
+        "damageType": "Magic",
+        "element": "None"
+      },
+      {
+        "assetName": "Imp_TwinBeam_H2",
+        "kind": "Damage",
+        "multiplier": 0.15,
+        "damageType": "Magic",
+        "element": "None"
+      }
+    ]
+  }
+}

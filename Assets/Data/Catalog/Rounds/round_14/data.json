@@ -1,0 +1,451 @@
+{
+  "assetName": "Round_14",
+  "roundIndex": 14,
+  "bossAsset": "",
+  "backgroundAsset": "BG_LavaCavern",
+  "equipmentPoolAssets": [
+    "Eq_ShortSword",
+    "Eq_WoodenBuckler",
+    "Eq_HunterBow",
+    "Eq_Greatsword",
+    "Eq_PillarStaff",
+    "Eq_TwinDaggers",
+    "Eq_SparkWand",
+    "Eq_ClothRobe",
+    "Eq_VitalityCharm",
+    "Eq_PoisonDart",
+    "Eq_PiercingSpear",
+    "Eq_RainBow",
+    "Eq_SoulScythe",
+    "Eq_ReflectShield",
+    "Eq_FrostOrb"
+  ],
+  "waves": [
+    {
+      "assetName": "Wave_R14_01",
+      "waveIndex": 1,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 1
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R14_02",
+      "waveIndex": 2,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 1
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R14_03",
+      "waveIndex": 3,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 2
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R14_04",
+      "waveIndex": 4,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_WingedDemon",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_WingedDemon",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R14_05",
+      "waveIndex": 5,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_WingedDemon",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_WingedDemon",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R14_06",
+      "waveIndex": 6,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_WingedDemon",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_WingedDemon",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R14_07",
+      "waveIndex": 7,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_WingedDemon",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_FlameSkull",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R14_08",
+      "waveIndex": 8,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_WingedDemon",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_FlameSkull",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R14_09",
+      "waveIndex": 9,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_WingedDemon",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_FlameSkull",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R14_10",
+      "waveIndex": 10,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_WingedDemon",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_Hellhound",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_ImpBlade",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_FlameSkull",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

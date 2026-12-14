@@ -20,5 +20,20 @@ namespace EndlessBattle.Core
         [Header("Audio Mix")]
         [Range(0f, 1f)] public float sfxVolume = 0.78f;
         [Range(0f, 0.5f)] public float bgmVolume = 0.22f;
+
+        [Header("Character Animation & Flash")]
+        [Range(0.02f, 0.25f)] public float hurtFlashDuration = 0.08f;
+        [Range(0.10f, 1.00f)] public float hurtFlashIntensity = 0.75f;
+        [Range(4f, 16f)] public float attackFpsMin = 8f;
+        [Range(8f, 24f)] public float attackFpsMax = 16f;
+        [Range(0f, 1f)] public float attackBreathDamp = 0.15f;
+        [Range(0.20f, 2.50f)] public float deathFlashDuration = 1.1f;
+
+        public float HurtFlashDuration => hurtFlashDuration;
+        public float HurtFlashIntensity => hurtFlashIntensity;
+        public float AttackFpsMin => attackFpsMin;
+        public float AttackFpsMax => Mathf.Max(attackFpsMin, attackFpsMax);
+        public float AttackBreathDamp => attackBreathDamp;
+        public float DeathFlashDuration => deathFlashDuration;
     }
 }

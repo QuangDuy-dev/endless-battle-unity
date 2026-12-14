@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_RainBowVolley
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_rain_bow
+  skillName: "M\u01B0a T\xEAn Li\xEAn X\u1EA1"
+  description: "B\u1EAFn 2 hit (40% C\xF4ng VL/hit) v\xE0o 2 m\u1EE5c ti\xEAu ng\u1EABu nhi\xEAn."
+  icon: {fileID: 21300000, guid: 92d7d72748002844ebaf609beb919b5b, type: 3}
+  category: 1
+  weight: 2
+  castDuration: 0.65
+  cooldownDuration: 5.5
+  hitCount: 2
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 727923c644a6bdd4f85175ae98fa2116, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 10c7c871678bbdd4cb714fcb9737fa94, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: a0aa042b1a6fad2499c872b538282361, type: 2}
+  visualAudio: {fileID: 11400000, guid: e230ce02c7f8a9b41a64d209a7338ada, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_ClothRobe",
+  "equipmentId": "eq_cloth_robe",
+  "equipmentName": "Áo Giáp Vải Kháng Phép",
+  "description": "Mục tiêu: Bản thân (Thuần thụ động).\nHiệu ứng: Tăng Thủ Phép, cấp kháng nguyên tố theo hệ của áo và tự tạo giáp nhẹ 6% MaxHP trong 4s mỗi 7s.",
+  "category": "Defense",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 1,
+  "requiredLevel": 1,
+  "primaryStatType": "MagicDefense",
+  "primaryBase": 12,
+  "primaryPerLevel": 2.5,
+  "iconPath": "Assets/Sprites/UI/Items/iron_chest.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_ClothRobeWard",
+      "kind": "ApplyState",
+      "stateAsset": "State_Shield",
+      "duration": 4,
+      "magnitude": 0.06,
+      "chance": 100,
+      "isPercentage": true
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_ClothRobeWard",
+    "skillId": "sk_cloth_robe_ward",
+    "skillName": "Màn Chắn Vải Phép",
+    "description": "Tạo màn chắn 6% MaxHP trong 4s.",
+    "category": "Defense",
+    "weight": 1,
+    "castDuration": 0.35,
+    "cooldown": 7,
+    "hitCount": 1,
+    "filterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "impactAssets": [
+      "Impact_ClothRobeWard"
+    ],
+    "vabAsset": "VAB_HealAura",
+    "iconPath": "Assets/Sprites/UI/Items/iron_chest.png"
+  }
+}

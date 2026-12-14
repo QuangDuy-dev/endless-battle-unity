@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_PillarStaff
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_pillar_staff
+  equipmentName: "Tr\u01B0\u1EE3ng C\u1ED9t Nguy\xEAn T\u1ED1"
+  description: "M\u1EE5c ti\xEAu: Nh\u1EAFm k\u1EBB \u0111\u1ECBch \u0111\u1EA7u ti\xEAn \u1EDF t\u1EA7ng M\u1EB7t \u0110\u1EA5t (4 \xF4 d\u01B0\u1EDBi), c\u1ED9t ma ph\xE1p \u0111\xE1nh lan l\xEAn 1 m\u1EE5c ti\xEAu ngay ph\xEDa tr\xEAn \u1EDF t\u1EA7ng Cao.\n\u0110\xF2n \u0111\xE1nh: 1 hit, g\xE2y 75% C\xF4ng Ph\xE9p c\u1EE7a ch\u1EE7 s\u1EDF h\u1EEFu."
+  icon: {fileID: 21300000, guid: 89f4930b535fb09479ae9dd51914fc5d, type: 3}
+  ownerScope: 0
+  category: 1
+  elementalType: 0
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 2
+  requiredLevel: 1
+  primaryStat:
+    statType: 2
+    baseValue: 30
+    growthPerLevel: 5.5
+  grantedSkill: {fileID: 11400000, guid: b3505193a6c08ec488072f5a0904cd8c, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

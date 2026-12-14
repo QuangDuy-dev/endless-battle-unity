@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_GreatswordSweep
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: GreatswordSweep
+  defaultPrefab: {fileID: 4816545460921689449, guid: c57063295feb4014c95a243f29eed84c, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 2126336363486842285, guid: f4690c8a070c3c446a6d1a16336f9535, type: 3}
+  - Element: 1
+    Prefab: {fileID: 7269426101040982447, guid: 86494bb3a44a8cf49adc3bc042496d6d, type: 3}
+  - Element: 4
+    Prefab: {fileID: 3682982853459818422, guid: 2541beda6adc3984fa230f56b969a723, type: 3}
+  - Element: 5
+    Prefab: {fileID: 8551006839891722008, guid: 4f44e9d326e5efb43a4128729129fe94, type: 3}
+  - Element: 2
+    Prefab: {fileID: 412230201718080777, guid: 0190ccba97c8c6349a6b6d7196e71cbd, type: 3}

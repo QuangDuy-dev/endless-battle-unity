@@ -1,0 +1,50 @@
+{
+  "setId": "BossOrcSunderP2",
+  "size": [
+    240,
+    200
+  ],
+  "origin": [
+    120,
+    148
+  ],
+  "duration": 1.1,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.26
+  ],
+  "sortingOrder": 31,
+  "elements": [
+    "Earth"
+  ],
+  "layers": [
+    {
+      "effect": "impacts/ground-slam",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 407,
+      "light": 1,
+      "palettes": {
+        "Earth": "earth"
+      }
+    },
+    {
+      "effect": "explosions/smoke-bomb",
+      "startTime": 0.05,
+      "offset": [
+        0,
+        -10
+      ],
+      "seed": 408,
+      "light": 0.85,
+      "palettes": {
+        "Earth": "shadow"
+      }
+    }
+  ]
+}

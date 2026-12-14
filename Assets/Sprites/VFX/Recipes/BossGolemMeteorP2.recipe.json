@@ -1,0 +1,50 @@
+{
+  "setId": "BossGolemMeteorP2",
+  "size": [
+    240,
+    200
+  ],
+  "origin": [
+    120,
+    148
+  ],
+  "duration": 1.1,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.26
+  ],
+  "sortingOrder": 31,
+  "elements": [
+    "Fire"
+  ],
+  "layers": [
+    {
+      "effect": "explosions/big-explosion",
+      "startTime": 0,
+      "offset": [
+        0,
+        -12
+      ],
+      "seed": 207,
+      "light": 1,
+      "palettes": {
+        "Fire": "fire"
+      }
+    },
+    {
+      "effect": "impacts/ground-slam",
+      "startTime": 0.04,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 208,
+      "light": 0.95,
+      "palettes": {
+        "Fire": "volt"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "assetName": "Eq_SoulScythe",
+  "equipmentId": "eq_soul_scythe",
+  "equipmentName": "Lưỡi Hái Hút Hồn",
+  "description": "Mục tiêu: Kẻ địch đầu tiên ở tầng Mặt Đất và 1 kẻ địch ngay sau nó.\nĐòn đánh: 1 hit, gây 85% Công Phép mỗi mục tiêu.",
+  "category": "Melee",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 2,
+  "requiredLevel": 1,
+  "primaryStatType": "MagicAttack",
+  "primaryBase": 30,
+  "primaryPerLevel": 5.4,
+  "iconPath": "Assets/Sprites/UI/Items/axe.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_SoulScytheDmg",
+      "kind": "Damage",
+      "multiplier": 0.85,
+      "damageType": "Magic",
+      "element": "None"
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_SoulScytheReap",
+    "skillId": "sk_soul_scythe",
+    "skillName": "Gặt Hồn",
+    "description": "Quét lưỡi hái 85% Công Phép lên 2 mục tiêu hàng trước.",
+    "category": "Melee",
+    "weight": 2,
+    "castDuration": 0.65,
+    "cooldown": 5,
+    "hitCount": 1,
+    "filterAsset": "Filter_GroundFrontAndBehind",
+    "deliveryAsset": "Delivery_RadialBlast",
+    "impactAssets": [
+      "Impact_SoulScytheDmg"
+    ],
+    "vabAsset": "VAB_ScytheReap",
+    "iconPath": "Assets/Sprites/UI/Items/axe.png"
+  }
+}

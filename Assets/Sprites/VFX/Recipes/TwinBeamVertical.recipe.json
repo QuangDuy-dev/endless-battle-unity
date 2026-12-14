@@ -1,0 +1,62 @@
+{
+  "setId": "TwinBeamVertical",
+  "size": [
+    144,
+    240
+  ],
+  "origin": [
+    72,
+    200
+  ],
+  "duration": 1,
+  "fps": 22,
+  "pixelsPerUnit": 32,
+  "pivot": [
+    0.5,
+    0.16
+  ],
+  "sortingOrder": 33,
+  "elements": [
+    "Fire",
+    "Water",
+    "Earth",
+    "Lightning",
+    "Nature"
+  ],
+  "layers": [
+    {
+      "effect": "holy/holy-pillar",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 703,
+      "light": 1,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "ice",
+        "Earth": "earth",
+        "Lightning": "volt",
+        "Nature": "poison"
+      }
+    },
+    {
+      "effect": "fire/flame-pillar",
+      "startTime": 0.04,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 704,
+      "light": 0.9,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "ice",
+        "Earth": "earth",
+        "Lightning": "volt",
+        "Nature": "poison"
+      }
+    }
+  ]
+}

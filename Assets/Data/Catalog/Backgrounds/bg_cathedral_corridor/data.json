@@ -1,0 +1,31 @@
+{
+  "assetName": "BG_CathedralCorridor",
+  "themeId": "bg_cathedral_corridor",
+  "themeName": "Hành Lang Thánh Đường",
+  "description": "Nền hành lang thánh đường Gothic 5 lớp 464x396 @ PPU=16 chuẩn pixelcore WebGL2 với 3 khung cửa vòm nhìn thẳng ra bầu trời sao và trăng tròn phát sáng, vòm gạch đá ấm, đèn chùm đồng đung đưa, chân nến và nền cẩm thạch thảm đỏ.",
+  "spriteFolder": "Assets/Sprites/Background/CathedralCorridor",
+  "spritePpu": 16,
+  "previewSprite": "Layer_03_NaveArches.png",
+  "cameraColorHex": "#0D1229",
+  "floorColorHex": "#25263D",
+  "bgmPath": "Assets/Audio/BGM/bgm_cathedral_corridor.wav",
+  "bgmVolume": 1.0,
+  "ambientPath": "Assets/Audio/Ambient/amb_cathedral_corridor.wav",
+  "ambientVolume": 1.0,
+  "isVerified": true,
+  "createdWithPixelcore": true,
+  "customBehaviorType": "",
+  "layers": [
+    { "fileName": "Layer_00_NightSky.png",     "sortingOrder": -120, "speedFactor": 0.02, "baseAlpha": 1.0 },
+    { "fileName": "Layer_01_FullMoon.png",     "sortingOrder": -110, "speedFactor": 0.04, "baseAlpha": 1.0 },
+    { "fileName": "Layer_02_GothicWall.png",   "sortingOrder": -90,  "speedFactor": 0.18, "baseAlpha": 1.0 },
+    { "fileName": "Layer_03_NaveArches.png",   "sortingOrder": -60,  "speedFactor": 0.45, "baseAlpha": 1.0 },
+    { "fileName": "Layer_04_MarbleCarpet.png", "sortingOrder": -10,  "speedFactor": 0.96, "baseAlpha": 1.0 }
+  ],
+  "livingProps": [
+    { "propName": "Chandelier_Left",  "motionType": "Swing",        "frames": ["Prop_Chandelier.png"], "sortingOrder": -52, "localPos": [-6.8, 3.6], "scale": 1.0, "swingAngle": 5.5,  "bobFrequency": 0.85, "swingPivotOffset": [0, 3.0], "parallaxSpeedFactor": 0.45, "wrapHalfWidth": 13.34 },
+    { "propName": "Chandelier_Right", "motionType": "Swing",        "frames": ["Prop_Chandelier.png"], "sortingOrder": -52, "localPos": [6.8, 3.6],  "scale": 1.0, "swingAngle": -5.5, "bobFrequency": 0.85, "swingPivotOffset": [0, 3.0], "parallaxSpeedFactor": 0.45, "wrapHalfWidth": 13.34 },
+    { "propName": "DustMote_01",      "motionType": "DriftAndFade", "frames": ["Prop_DustMote.png"],   "sortingOrder": -20, "localPos": [-2.5, 0.5], "scale": 1.0, "moveSpeed": [0.18, 0.25], "bobFrequency": 1.4, "minAlpha": 0.15, "parallaxSpeedFactor": 0.65, "wrapHalfWidth": 10.0 },
+    { "propName": "DustMote_02",      "motionType": "DriftAndFade", "frames": ["Prop_DustMote.png"],   "sortingOrder": -20, "localPos": [3.2, -1.2], "scale": 1.0, "moveSpeed": [-0.15, 0.22], "bobFrequency": 1.6, "minAlpha": 0.15, "parallaxSpeedFactor": 0.65, "wrapHalfWidth": 10.0 }
+  ]
+}

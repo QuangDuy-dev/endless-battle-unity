@@ -1,0 +1,5397 @@
+fileFormatVersion: 2
+guid: f2a840bdc29eebf4287d673e488c2c3b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7718739615100750937
+    second: Layer_06_Sunbeams_0
+  - first:
+      213: -7852926948509643146
+    second: Layer_06_Sunbeams_1
+  - first:
+      213: 7596918072058480114
+    second: Layer_06_Sunbeams_2
+  - first:
+      213: 7738492768321006122
+    second: Layer_06_Sunbeams_3
+  - first:
+      213: 8260360723708443588
+    second: Layer_06_Sunbeams_4
+  - first:
+      213: -3478832279027497297
+    second: Layer_06_Sunbeams_5
+  - first:
+      213: -6558841092309448688
+    second: Layer_06_Sunbeams_6
+  - first:
+      213: -4752829088857592988
+    second: Layer_06_Sunbeams_7
+  - first:
+      213: 7309811349557092358
+    second: Layer_06_Sunbeams_8
+  - first:
+      213: -2339150882225125563
+    second: Layer_06_Sunbeams_9
+  - first:
+      213: -1040113285378058816
+    second: Layer_06_Sunbeams_10
+  - first:
+      213: -3023621403140322936
+    second: Layer_06_Sunbeams_11
+  - first:
+      213: 8748055647315333611
+    second: Layer_06_Sunbeams_12
+  - first:
+      213: -7300559311321427142
+    second: Layer_06_Sunbeams_13
+  - first:
+      213: -1551351181900657600
+    second: Layer_06_Sunbeams_14
+  - first:
+      213: 5907270464194460061
+    second: Layer_06_Sunbeams_15
+  - first:
+      213: 51941355244520736
+    second: Layer_06_Sunbeams_16
+  - first:
+      213: -5260833946109210279
+    second: Layer_06_Sunbeams_17
+  - first:
+      213: 8634170287975450440
+    second: Layer_06_Sunbeams_18
+  - first:
+      213: -8247611880872933534
+    second: Layer_06_Sunbeams_19
+  - first:
+      213: 2840588965432679463
+    second: Layer_06_Sunbeams_20
+  - first:
+      213: -1897032585043818789
+    second: Layer_06_Sunbeams_21
+  - first:
+      213: 3002519296778254772
+    second: Layer_06_Sunbeams_22
+  - first:
+      213: 4770090374123849269
+    second: Layer_06_Sunbeams_23
+  - first:
+      213: 8147579164140881044
+    second: Layer_06_Sunbeams_24
+  - first:
+      213: 3698461590271723619
+    second: Layer_06_Sunbeams_25
+  - first:
+      213: -2157092978765736337
+    second: Layer_06_Sunbeams_26
+  - first:
+      213: -6008493820646310198
+    second: Layer_06_Sunbeams_27
+  - first:
+      213: -5948613289183852129
+    second: Layer_06_Sunbeams_28
+  - first:
+      213: -3157742466968989258
+    second: Layer_06_Sunbeams_29
+  - first:
+      213: -4105262266000784284
+    second: Layer_06_Sunbeams_30
+  - first:
+      213: 8613451514826969358
+    second: Layer_06_Sunbeams_31
+  - first:
+      213: -490249382139680517
+    second: Layer_06_Sunbeams_32
+  - first:
+      213: -3690763718220685003
+    second: Layer_06_Sunbeams_33
+  - first:
+      213: 8362610744675635947
+    second: Layer_06_Sunbeams_34
+  - first:
+      213: 7278697922240915101
+    second: Layer_06_Sunbeams_35
+  - first:
+      213: 1174633003424948286
+    second: Layer_06_Sunbeams_36
+  - first:
+      213: 3940381546165515846
+    second: Layer_06_Sunbeams_37
+  - first:
+      213: -4470233135911481529
+    second: Layer_06_Sunbeams_38
+  - first:
+      213: -3156014218195935646
+    second: Layer_06_Sunbeams_39
+  - first:
+      213: -283442370590603225
+    second: Layer_06_Sunbeams_40
+  - first:
+      213: -1319688601094193147
+    second: Layer_06_Sunbeams_41
+  - first:
+      213: -5377274831104675880
+    second: Layer_06_Sunbeams_42
+  - first:
+      213: -7746799695985066592
+    second: Layer_06_Sunbeams_43
+  - first:
+      213: -7033295258225216580
+    second: Layer_06_Sunbeams_44
+  - first:
+      213: 1540131390537654611
+    second: Layer_06_Sunbeams_45
+  - first:
+      213: 2403732435303179078
+    second: Layer_06_Sunbeams_46
+  - first:
+      213: -704019594068525665
+    second: Layer_06_Sunbeams_47
+  - first:
+      213: 9148017678442536021
+    second: Layer_06_Sunbeams_48
+  - first:
+      213: 9070845167311380469
+    second: Layer_06_Sunbeams_49
+  - first:
+      213: -2854706669333202615
+    second: Layer_06_Sunbeams_50
+  - first:
+      213: -291901387377397143
+    second: Layer_06_Sunbeams_51
+  - first:
+      213: 6577286956872798617
+    second: Layer_06_Sunbeams_52
+  - first:
+      213: -3010302758559092699
+    second: Layer_06_Sunbeams_53
+  - first:
+      213: -792891414650181331
+    second: Layer_06_Sunbeams_54
+  - first:
+      213: -8724468116891407277
+    second: Layer_06_Sunbeams_55
+  - first:
+      213: 3600482702654788590
+    second: Layer_06_Sunbeams_56
+  - first:
+      213: -4119962241392083929
+    second: Layer_06_Sunbeams_57
+  - first:
+      213: 5334927570941303166
+    second: Layer_06_Sunbeams_58
+  - first:
+      213: -3961588179330513710
+    second: Layer_06_Sunbeams_59
+  - first:
+      213: -5127637623027968670
+    second: Layer_06_Sunbeams_60
+  - first:
+      213: 5239885269745206358
+    second: Layer_06_Sunbeams_61
+  - first:
+      213: -5913872966400654059
+    second: Layer_06_Sunbeams_62
+  - first:
+      213: -6679458896232279939
+    second: Layer_06_Sunbeams_63
+  - first:
+      213: 6317757750490211800
+    second: Layer_06_Sunbeams_64
+  - first:
+      213: -793344084240149002
+    second: Layer_06_Sunbeams_65
+  - first:
+      213: 2705941001440136547
+    second: Layer_06_Sunbeams_66
+  - first:
+      213: 7338854674183466939
+    second: Layer_06_Sunbeams_67
+  - first:
+      213: -4758619881376394113
+    second: Layer_06_Sunbeams_68
+  - first:
+      213: -961056194027298667
+    second: Layer_06_Sunbeams_69
+  - first:
+      213: 6201130920443276880
+    second: Layer_06_Sunbeams_70
+  - first:
+      213: -34558083922745298
+    second: Layer_06_Sunbeams_71
+  - first:
+      213: -5366915994613129041
+    second: Layer_06_Sunbeams_72
+  - first:
+      213: 7362459670524185707
+    second: Layer_06_Sunbeams_73
+  - first:
+      213: -4101224500218326238
+    second: Layer_06_Sunbeams_74
+  - first:
+      213: 2469008443128617217
+    second: Layer_06_Sunbeams_75
+  - first:
+      213: -6475486443468857472
+    second: Layer_06_Sunbeams_76
+  - first:
+      213: 3743079498332198434
+    second: Layer_06_Sunbeams_77
+  - first:
+      213: 7081894196492352654
+    second: Layer_06_Sunbeams_78
+  - first:
+      213: 6566732071249196254
+    second: Layer_06_Sunbeams_79
+  - first:
+      213: -1713217970227558339
+    second: Layer_06_Sunbeams_80
+  - first:
+      213: -4491407830426002243
+    second: Layer_06_Sunbeams_81
+  - first:
+      213: -8122599856341362011
+    second: Layer_06_Sunbeams_82
+  - first:
+      213: 749747852361970810
+    second: Layer_06_Sunbeams_83
+  - first:
+      213: -4443186808306811053
+    second: Layer_06_Sunbeams_84
+  - first:
+      213: -7209473804072141825
+    second: Layer_06_Sunbeams_85
+  - first:
+      213: 6836243460510331407
+    second: Layer_06_Sunbeams_86
+  - first:
+      213: 8435465077111587135
+    second: Layer_06_Sunbeams_87
+  - first:
+      213: -4231338142381499515
+    second: Layer_06_Sunbeams_88
+  - first:
+      213: 3583270020459451688
+    second: Layer_06_Sunbeams_89
+  - first:
+      213: 3802553896706876119
+    second: Layer_06_Sunbeams_90
+  - first:
+      213: 7962555534122203587
+    second: Layer_06_Sunbeams_91
+  - first:
+      213: 188247013123812283
+    second: Layer_06_Sunbeams_92
+  - first:
+      213: -6201550915140329378
+    second: Layer_06_Sunbeams_93
+  - first:
+      213: 4787175373135080924
+    second: Layer_06_Sunbeams_94
+  - first:
+      213: -411468551337111296
+    second: Layer_06_Sunbeams_95
+  - first:
+      213: -6647059759935934244
+    second: Layer_06_Sunbeams_96
+  - first:
+      213: -8162698009036341394
+    second: Layer_06_Sunbeams_97
+  - first:
+      213: 7605634319996112813
+    second: Layer_06_Sunbeams_98
+  - first:
+      213: 3448275735801085262
+    second: Layer_06_Sunbeams_99
+  - first:
+      213: -6064088029811792387
+    second: Layer_06_Sunbeams_100
+  - first:
+      213: 1141647172185964768
+    second: Layer_06_Sunbeams_101
+  - first:
+      213: 3990582636869692981
+    second: Layer_06_Sunbeams_102
+  - first:
+      213: -2078002077109200626
+    second: Layer_06_Sunbeams_103
+  - first:
+      213: 2389167890726648154
+    second: Layer_06_Sunbeams_104
+  - first:
+      213: 4752650853696451024
+    second: Layer_06_Sunbeams_105
+  - first:
+      213: -8468823709326737269
+    second: Layer_06_Sunbeams_106
+  - first:
+      213: 3696727335297133329
+    second: Layer_06_Sunbeams_107
+  - first:
+      213: 6627677385682194290
+    second: Layer_06_Sunbeams_108
+  - first:
+      213: -7644044125563229743
+    second: Layer_06_Sunbeams_109
+  - first:
+      213: -6684163041802594371
+    second: Layer_06_Sunbeams_110
+  - first:
+      213: -8747814005859060406
+    second: Layer_06_Sunbeams_111
+  - first:
+      213: 6430934806784568259
+    second: Layer_06_Sunbeams_112
+  - first:
+      213: -1618093353359908719
+    second: Layer_06_Sunbeams_113
+  - first:
+      213: -3127516657960253892
+    second: Layer_06_Sunbeams_114
+  - first:
+      213: 3057129564382537450
+    second: Layer_06_Sunbeams_115
+  - first:
+      213: 5754446568584062084
+    second: Layer_06_Sunbeams_116
+  - first:
+      213: 8276006564721482472
+    second: Layer_06_Sunbeams_117
+  - first:
+      213: 6680076237237423471
+    second: Layer_06_Sunbeams_118
+  - first:
+      213: 4108957643050093905
+    second: Layer_06_Sunbeams_119
+  - first:
+      213: -5991025349637238039
+    second: Layer_06_Sunbeams_120
+  - first:
+      213: 6968830591661260844
+    second: Layer_06_Sunbeams_121
+  - first:
+      213: 3147237930657034052
+    second: Layer_06_Sunbeams_122
+  - first:
+      213: 8878192559902640745
+    second: Layer_06_Sunbeams_123
+  - first:
+      213: -8245655157914068862
+    second: Layer_06_Sunbeams_124
+  - first:
+      213: -6121815049935577451
+    second: Layer_06_Sunbeams_125
+  - first:
+      213: -1862468562223750129
+    second: Layer_06_Sunbeams_126
+  - first:
+      213: 4579328859593401732
+    second: Layer_06_Sunbeams_127
+  - first:
+      213: -4694083869133706050
+    second: Layer_06_Sunbeams_128
+  - first:
+      213: -2689298926806027807
+    second: Layer_06_Sunbeams_129
+  - first:
+      213: -3493852578535673930
+    second: Layer_06_Sunbeams_130
+  - first:
+      213: 8248828599380338998
+    second: Layer_06_Sunbeams_131
+  - first:
+      213: -7568110805172832618
+    second: Layer_06_Sunbeams_132
+  - first:
+      213: -95990405169707524
+    second: Layer_06_Sunbeams_133
+  - first:
+      213: 2052680553123584036
+    second: Layer_06_Sunbeams_134
+  - first:
+      213: 8243543523410349511
+    second: Layer_06_Sunbeams_135
+  - first:
+      213: 5066255375915056370
+    second: Layer_06_Sunbeams_136
+  - first:
+      213: -762145188206954846
+    second: Layer_06_Sunbeams_137
+  - first:
+      213: 7859141265542843866
+    second: Layer_06_Sunbeams_138
+  - first:
+      213: -2878007057066970147
+    second: Layer_06_Sunbeams_139
+  - first:
+      213: 3932222204438562617
+    second: Layer_06_Sunbeams_140
+  - first:
+      213: -41987454351487040
+    second: Layer_06_Sunbeams_141
+  - first:
+      213: -8906413524201519137
+    second: Layer_06_Sunbeams_142
+  - first:
+      213: 3019645299176410964
+    second: Layer_06_Sunbeams_143
+  - first:
+      213: -7544277083379264986
+    second: Layer_06_Sunbeams_144
+  - first:
+      213: -2827473742089002608
+    second: Layer_06_Sunbeams_145
+  - first:
+      213: 7739366698544261345
+    second: Layer_06_Sunbeams_146
+  - first:
+      213: 801835734928873196
+    second: Layer_06_Sunbeams_147
+  - first:
+      213: -6286657875128297541
+    second: Layer_06_Sunbeams_148
+  - first:
+      213: -5107503897946294799
+    second: Layer_06_Sunbeams_149
+  - first:
+      213: 1235877216304812379
+    second: Layer_06_Sunbeams_150
+  - first:
+      213: -7476198698348707201
+    second: Layer_06_Sunbeams_151
+  - first:
+      213: -7837956503349591964
+    second: Layer_06_Sunbeams_152
+  - first:
+      213: 865685817263887626
+    second: Layer_06_Sunbeams_153
+  - first:
+      213: -7162217452157925805
+    second: Layer_06_Sunbeams_154
+  - first:
+      213: 3158745424361209983
+    second: Layer_06_Sunbeams_155
+  - first:
+      213: 1194075494423805948
+    second: Layer_06_Sunbeams_156
+  - first:
+      213: -6434154700789891857
+    second: Layer_06_Sunbeams_157
+  - first:
+      213: 8512802764577664014
+    second: Layer_06_Sunbeams_158
+  - first:
+      213: -3083257766897240978
+    second: Layer_06_Sunbeams_159
+  - first:
+      213: 284717047967732161
+    second: Layer_06_Sunbeams_160
+  - first:
+      213: -2180835203674585950
+    second: Layer_06_Sunbeams_161
+  - first:
+      213: -4611093611099384536
+    second: Layer_06_Sunbeams_162
+  - first:
+      213: -5675462814752177320
+    second: Layer_06_Sunbeams_163
+  - first:
+      213: 4567267236668155149
+    second: Layer_06_Sunbeams_164
+  - first:
+      213: -310156823590533797
+    second: Layer_06_Sunbeams_165
+  - first:
+      213: 3970914380604269664
+    second: Layer_06_Sunbeams_166
+  - first:
+      213: 7578466333654981538
+    second: Layer_06_Sunbeams_167
+  - first:
+      213: 5111127333366789684
+    second: Layer_06_Sunbeams_168
+  - first:
+      213: 1955319974199574581
+    second: Layer_06_Sunbeams_169
+  - first:
+      213: -4524914752484632655
+    second: Layer_06_Sunbeams_170
+  - first:
+      213: -4948516189016288963
+    second: Layer_06_Sunbeams_171
+  - first:
+      213: -5747046057267071781
+    second: Layer_06_Sunbeams_172
+  - first:
+      213: 1670682539793592361
+    second: Layer_06_Sunbeams_173
+  - first:
+      213: -5539482482519542807
+    second: Layer_06_Sunbeams_174
+  - first:
+      213: 1998251472007455418
+    second: Layer_06_Sunbeams_175
+  - first:
+      213: -3801770783547811415
+    second: Layer_06_Sunbeams_176
+  - first:
+      213: 7642291952225099026
+    second: Layer_06_Sunbeams_177
+  - first:
+      213: 3615248342758145297
+    second: Layer_06_Sunbeams_178
+  - first:
+      213: 2483222057461750024
+    second: Layer_06_Sunbeams_179
+  - first:
+      213: 2635827477851200714
+    second: Layer_06_Sunbeams_180
+  - first:
+      213: -2538977287829653183
+    second: Layer_06_Sunbeams_181
+  - first:
+      213: -3657424796192484477
+    second: Layer_06_Sunbeams_182
+  - first:
+      213: 5470747209422337108
+    second: Layer_06_Sunbeams_183
+  - first:
+      213: 974330598377722521
+    second: Layer_06_Sunbeams_184
+  - first:
+      213: -1263514751680633994
+    second: Layer_06_Sunbeams_185
+  - first:
+      213: -9138556514330235588
+    second: Layer_06_Sunbeams_186
+  - first:
+      213: -2741008367983213032
+    second: Layer_06_Sunbeams_187
+  - first:
+      213: -4151963608055015727
+    second: Layer_06_Sunbeams_188
+  - first:
+      213: -7238072683039964884
+    second: Layer_06_Sunbeams_189
+  - first:
+      213: -6523254022354539959
+    second: Layer_06_Sunbeams_190
+  - first:
+      213: 5755863143859198961
+    second: Layer_06_Sunbeams_191
+  - first:
+      213: -2504503919957524150
+    second: Layer_06_Sunbeams_192
+  - first:
+      213: -2213741626308517967
+    second: Layer_06_Sunbeams_193
+  - first:
+      213: -2604478103898509683
+    second: Layer_06_Sunbeams_194
+  - first:
+      213: -312254751104264542
+    second: Layer_06_Sunbeams_195
+  - first:
+      213: -8673712083614754584
+    second: Layer_06_Sunbeams_196
+  - first:
+      213: -4161786980429047546
+    second: Layer_06_Sunbeams_197
+  - first:
+      213: -6212392514274425775
+    second: Layer_06_Sunbeams_198
+  - first:
+      213: -4421698770308313232
+    second: Layer_06_Sunbeams_199
+  - first:
+      213: -987229354536011616
+    second: Layer_06_Sunbeams_200
+  - first:
+      213: -1270478220400695465
+    second: Layer_06_Sunbeams_201
+  - first:
+      213: -3014810273428897652
+    second: Layer_06_Sunbeams_202
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 427
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a33f28373781e490800000000000000
+      internalID: -7718739615100750937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_1
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 427
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e8df20c8cc40390800000000000000
+      internalID: -7852926948509643146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_2
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 427
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f58ac08cbcad6960800000000000000
+      internalID: 7596918072058480114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_3
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 427
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ae3b82c26a46b60800000000000000
+      internalID: 7738492768321006122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_4
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 427
+        width: 29
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbfa3d1052b2a270800000000000000
+      internalID: 8260360723708443588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_5
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 419
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6476f4974b8bfc0800000000000000
+      internalID: -3478832279027497297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_6
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 419
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01809aad6c05af4a0800000000000000
+      internalID: -6558841092309448688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_7
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 419
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46bef70102f8a0eb0800000000000000
+      internalID: -4752829088857592988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_8
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 419
+        width: 33
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600287181baa17560800000000000000
+      internalID: 7309811349557092358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_9
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 411
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5470eec7aaaa98fd0800000000000000
+      internalID: -2339150882225125563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_10
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 411
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c550ea4a76c091f0800000000000000
+      internalID: -1040113285378058816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_11
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 411
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8898d8a8a50f906d0800000000000000
+      internalID: -3023621403140322936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_12
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 411
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be194951346576970800000000000000
+      internalID: 8748055647315333611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_13
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 403
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3314038cf33faa90800000000000000
+      internalID: -7300559311321427142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_14
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 403
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ccde8c15e787ae0800000000000000
+      internalID: -1551351181900657600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_15
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 403
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99b77a6037daf150800000000000000
+      internalID: 5907270464194460061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_16
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 403
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025808c236888b000800000000000000
+      internalID: 51941355244520736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_17
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 395
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95118db2663cdf6b0800000000000000
+      internalID: -5260833946109210279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_18
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 395
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8474201912cb2d770800000000000000
+      internalID: 8634170287975450440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_19
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 395
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267074b21b89a8d80800000000000000
+      internalID: -8247611880872933534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_20
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 395
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c528d2d9ccb6720800000000000000
+      internalID: 2840588965432679463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_21
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 387
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd64f113ae26ca5e0800000000000000
+      internalID: -1897032585043818789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_22
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 387
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b939b374671ba920800000000000000
+      internalID: 3002519296778254772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_23
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 387
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53689281ce3c23240800000000000000
+      internalID: 4770090374123849269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_24
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 387
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494cdf10514021170800000000000000
+      internalID: 8147579164140881044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_25
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 379
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36882979833935330800000000000000
+      internalID: 3698461590271723619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_26
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 379
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66dd255d577012e0800000000000000
+      internalID: -2157092978765736337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_27
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 379
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace3f3954ba8d9ca0800000000000000
+      internalID: -6008493820646310198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_28
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 379
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9947080bb7427da0800000000000000
+      internalID: -5948613289183852129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_29
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 371
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1d52ce4f17d24d0800000000000000
+      internalID: -3157742466968989258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_30
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 371
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464453d38bd2707c0800000000000000
+      internalID: -4105262266000784284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_31
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 371
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01df474480298770800000000000000
+      internalID: 8613451514826969358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_32
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 371
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8a53ec8c84239f0800000000000000
+      internalID: -490249382139680517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_33
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 363
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5316e89e3f5c7ccc0800000000000000
+      internalID: -3690763718220685003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_34
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 363
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2914f4a26fd0470800000000000000
+      internalID: 8362610744675635947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_35
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 363
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d962b823231230560800000000000000
+      internalID: 7278697922240915101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_36
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 363
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30289e3e722d4010800000000000000
+      internalID: 1174633003424948286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_37
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 355
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64633b2a32c0fa630800000000000000
+      internalID: 3940381546165515846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_38
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 355
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fc0dea5aa86f1c0800000000000000
+      internalID: -4470233135911481529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_39
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 355
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e59523ac59334d0800000000000000
+      internalID: -3156014218195935646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_40
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 355
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72807aa6aa2011cf0800000000000000
+      internalID: -283442370590603225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_41
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 347
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50006a595368fade0800000000000000
+      internalID: -1319688601094193147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_42
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 347
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df6b58f7051065b0800000000000000
+      internalID: -5377274831104675880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_43
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 347
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adb4b688b6dd7490800000000000000
+      internalID: -7746799695985066592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_44
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 347
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3fb050a37b46e90800000000000000
+      internalID: -7033295258225216580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_45
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 339
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351ec68f655af5510800000000000000
+      internalID: 1540131390537654611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_46
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 339
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643a4551ae5cb5120800000000000000
+      internalID: 2403732435303179078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_47
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 339
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d71a4c8e1da36f0800000000000000
+      internalID: -704019594068525665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_48
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 339
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c9f8a3c9944fe70800000000000000
+      internalID: 9148017678442536021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_49
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 331
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffd92ace9d12ed70800000000000000
+      internalID: 9070845167311380469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_50
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 331
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949b47cb86b0268d0800000000000000
+      internalID: -2854706669333202615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_51
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 331
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9623de71c35f2fbf0800000000000000
+      internalID: -291901387377397143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_52
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 331
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991963aa3a7374b50800000000000000
+      internalID: 6577286956872798617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_53
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 323
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520f4b127914936d0800000000000000
+      internalID: -3010302758559092699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_54
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 323
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29a15495751ff4f0800000000000000
+      internalID: -792891414650181331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_55
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 323
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c677ec8767ce680800000000000000
+      internalID: -8724468116891407277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_56
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 323
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee35daf11fb77f130800000000000000
+      internalID: 3600482702654788590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_57
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 315
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c7dc18b24f2d6c0800000000000000
+      internalID: -4119962241392083929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_58
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 315
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79d4603c58790a40800000000000000
+      internalID: 5334927570941303166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_59
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 315
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d44e905a8c9509c0800000000000000
+      internalID: -3961588179330513710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_60
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 315
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2655d7ecfb8f6d8b0800000000000000
+      internalID: -5127637623027968670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_61
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 307
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65407f604efc7b840800000000000000
+      internalID: 5239885269745206358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_62
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 307
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51547eebed3bdeda0800000000000000
+      internalID: -5913872966400654059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_63
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 307
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70904ee58bcd43a0800000000000000
+      internalID: -6679458896232279939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_64
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 307
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5a0fe733f2da750800000000000000
+      internalID: 6317757750490211800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_65
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 299
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5553a32c97df4f0800000000000000
+      internalID: -793344084240149002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_66
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 299
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d010e010f6d8520800000000000000
+      internalID: 2705941001440136547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_67
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 299
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfabe87179d8d560800000000000000
+      internalID: 7338854674183466939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_68
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 299
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74d27d1e6cf5fdb0800000000000000
+      internalID: -4758619881376394113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_69
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 291
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59060d1cb74a9a2f0800000000000000
+      internalID: -961056194027298667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_70
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 291
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e66b697b7de0650800000000000000
+      internalID: 6201130920443276880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_71
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 291
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28aaa31b99358ff0800000000000000
+      internalID: -34558083922745298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_72
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 291
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0e8b98652e485b0800000000000000
+      internalID: -5366915994613129041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_73
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 283
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ccbb6ff06bc2660800000000000000
+      internalID: 7362459670524185707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_74
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 283
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2239b58db068517c0800000000000000
+      internalID: -4101224500218326238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_75
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 283
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1091f10091ea34220800000000000000
+      internalID: 2469008443128617217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_76
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 283
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f5e2563637226a0800000000000000
+      internalID: -6475486443468857472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_77
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 275
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2265328d8f612f330800000000000000
+      internalID: 3743079498332198434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_78
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 275
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cb3de0041f74260800000000000000
+      internalID: 7081894196492352654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_79
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 275
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed439f9d608b12b50800000000000000
+      internalID: 6566732071249196254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_80
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 275
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3845c5455d6938e0800000000000000
+      internalID: -1713217970227558339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_81
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 267
+        width: 41
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcdc0eef505ba1c0800000000000000
+      internalID: -4491407830426002243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_82
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 267
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa522e477ab64f80800000000000000
+      internalID: -8122599856341362011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_83
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 267
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74b52b03b3a76a00800000000000000
+      internalID: 749747852361970810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_84
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 267
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fbb2c8321a652c0800000000000000
+      internalID: -4443186808306811053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 259
+        width: 37
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbbbcac5cdc2fb90800000000000000
+      internalID: -7209473804072141825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_86
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 259
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f023ec515373fde50800000000000000
+      internalID: 6836243460510331407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_87
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 259
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31037c6bcac01570800000000000000
+      internalID: 8435465077111587135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_88
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 259
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b1acac0644745c0800000000000000
+      internalID: -4231338142381499515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_89
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 259
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825dacf39155ab130800000000000000
+      internalID: 3583270020459451688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 251
+        width: 33
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2ad7c4f9265c430800000000000000
+      internalID: 3802553896706876119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_91
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 251
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9bca3221ea08e60800000000000000
+      internalID: 7962555534122203587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_92
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 251
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbe54b39a9cc9200800000000000000
+      internalID: 188247013123812283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_93
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 251
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50ef86cc4aafe9a0800000000000000
+      internalID: -6201550915140329378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_94
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 251
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdde63963a67f6240800000000000000
+      internalID: 4787175373135080924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 243
+        width: 31
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0019e49588b2a4af0800000000000000
+      internalID: -411468551337111296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_96
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 243
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0b930bd56e0c3a0800000000000000
+      internalID: -6647059759935934244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_97
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 243
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fb99a986548be80800000000000000
+      internalID: -8162698009036341394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_98
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 243
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf43ee1e14ac8960800000000000000
+      internalID: 7605634319996112813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_99
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 243
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4db500138cbadf20800000000000000
+      internalID: 3448275735801085262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 235
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5ae58d01808dba0800000000000000
+      internalID: -6064088029811792387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_101
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 235
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e049fced02f7df00800000000000000
+      internalID: 1141647172185964768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_102
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 235
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ea575e3c5616730800000000000000
+      internalID: 3990582636869692981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_103
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 235
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09d16fde147923e0800000000000000
+      internalID: -2078002077109200626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_104
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 235
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59f78bc987082120800000000000000
+      internalID: 2389167890726648154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 227
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1b80455cec4f140800000000000000
+      internalID: 4752650853696451024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_106
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 227
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b808c24c4b1b87a80800000000000000
+      internalID: -8468823709326737269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_107
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 227
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bacd3ece96d4330800000000000000
+      internalID: 3696727335297133329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_108
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 227
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f0a73a77d3afb50800000000000000
+      internalID: 6627677385682194290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_109
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 227
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d964602e56eae590800000000000000
+      internalID: -7644044125563229743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 219
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7df80b0251d33a0800000000000000
+      internalID: -6684163041802594371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_111
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 219
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4575937285899680800000000000000
+      internalID: -8747814005859060406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_112
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 219
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbe61c52254f3950800000000000000
+      internalID: 6430934806784568259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_113
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 219
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190ef8b0ba06b89e0800000000000000
+      internalID: -1618093353359908719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_114
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 219
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36892d7b24d894d0800000000000000
+      internalID: -3127516657960253892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_115
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 211
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6ad55342b1d6a20800000000000000
+      internalID: 3057129564382537450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_116
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 211
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4842b6f6aa6ebdf40800000000000000
+      internalID: 5754446568584062084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_117
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 211
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea56095f184ad270800000000000000
+      internalID: 8276006564721482472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_118
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 211
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d8019f1f564bc50800000000000000
+      internalID: 6680076237237423471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_119
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 211
+        width: 27
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d8027c433f50930800000000000000
+      internalID: 4108957643050093905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 203
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e21382bf2a9bdca0800000000000000
+      internalID: -5991025349637238039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_121
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 203
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2048db208246b060800000000000000
+      internalID: 6968830591661260844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_122
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 203
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fa270293c3dab20800000000000000
+      internalID: 3147237930657034052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_123
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 203
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a4384381da53b70800000000000000
+      internalID: 8878192559902640745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_124
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 203
+        width: 29
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2881a2c325c819d80800000000000000
+      internalID: -8245655157914068862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_125
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 195
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e13f795a1fa0ba0800000000000000
+      internalID: -6121815049935577451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_126
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 195
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04225fd5be2726e0800000000000000
+      internalID: -1862468562223750129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_127
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 195
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48562c1e55b0d8f30800000000000000
+      internalID: 4579328859593401732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_128
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 195
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebce46267934bdeb0800000000000000
+      internalID: -4694083869133706050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_129
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 195
+        width: 33
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e133e4efd0bdaad0800000000000000
+      internalID: -2689298926806027807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_130
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 187
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf6cce4797538fc0800000000000000
+      internalID: -3493852578535673930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_131
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 187
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639e52f28e9b97270800000000000000
+      internalID: 8248828599380338998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_132
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 187
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696b0ecf15ba8f690800000000000000
+      internalID: -7568110805172832618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_133
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 187
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5830e2c39faaef0800000000000000
+      internalID: -95990405169707524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_134
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 187
+        width: 37
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428984666169c7c10800000000000000
+      internalID: 2052680553123584036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_135
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 179
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd885b8823f66270800000000000000
+      internalID: 8243543523410349511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_136
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 179
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc74d61c64fe4640800000000000000
+      internalID: 5066255375915056370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_137
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 179
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6b6a54df05c65f0800000000000000
+      internalID: -762145188206954846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_138
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 179
+        width: 41
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add8b4c6757411d60800000000000000
+      internalID: 7859141265542843866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_139
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 171
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3b47674d34f08d0800000000000000
+      internalID: -2878007057066970147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_140
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 171
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937c679d24f029630800000000000000
+      internalID: 3932222204438562617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_141
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 171
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf4b5af1a4da6ff0800000000000000
+      internalID: -41987454351487040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_142
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 171
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7cb338610166480800000000000000
+      internalID: -8906413524201519137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_143
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 163
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f861d966fe7e920800000000000000
+      internalID: 3019645299176410964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_144
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 163
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6221f06c6f75d4790800000000000000
+      internalID: -7544277083379264986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_145
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 163
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0916a07bc9bc2c8d0800000000000000
+      internalID: -2827473742089002608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_146
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 163
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8e735e101c76b60800000000000000
+      internalID: 7739366698544261345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_147
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 155
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce656a44a51b02b00800000000000000
+      internalID: 801835734928873196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_148
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 155
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7d09088fd41c8a0800000000000000
+      internalID: -6286657875128297541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_149
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 155
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5fcf9f3408e19b0800000000000000
+      internalID: -5107503897946294799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_150
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 155
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51d8dfb7c7b62110800000000000000
+      internalID: 1235877216304812379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_151
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 147
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7200baf4e43f3890800000000000000
+      internalID: -7476198698348707201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_152
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 147
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46082e4661cf93390800000000000000
+      internalID: -7837956503349591964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_153
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 147
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a059b190aa8830c00800000000000000
+      internalID: 865685817263887626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_154
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 147
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3560600ac21ba9c90800000000000000
+      internalID: -7162217452157925805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_155
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 139
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70c0fa4a3e16db20800000000000000
+      internalID: 3158745424361209983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_156
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 139
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff3120f555329010800000000000000
+      internalID: 1194075494423805948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_157
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 139
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec3285a36a45b6a0800000000000000
+      internalID: -6434154700789891857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_158
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 139
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c6d99f20d832670800000000000000
+      internalID: 8512802764577664014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_159
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 131
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64302595611635d0800000000000000
+      internalID: -3083257766897240978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_160
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 131
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c15d9985a483f300800000000000000
+      internalID: 284717047967732161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_161
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 131
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a44f43dfed1cb1e0800000000000000
+      internalID: -2180835203674585950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_162
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 131
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82519549aca1200c0800000000000000
+      internalID: -4611093611099384536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_163
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 123
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85302cec3a4bc31b0800000000000000
+      internalID: -5675462814752177320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_164
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 123
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05a2e37a51326f30800000000000000
+      internalID: 4567267236668155149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_165
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 123
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b550931230a12bbf0800000000000000
+      internalID: -310156823590533797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_166
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 123
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064686127958b1730800000000000000
+      internalID: 3970914380604269664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_167
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 115
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab13cf5afe1c2960800000000000000
+      internalID: 7578466333654981538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_168
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 115
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436fd13da3f5ee640800000000000000
+      internalID: 5111127333366789684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_169
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 115
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53044642821b22b10800000000000000
+      internalID: 1955319974199574581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_170
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 115
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b79a33b1064431c0800000000000000
+      internalID: -4524914752484632655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_171
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 107
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d311a649eb6535bb0800000000000000
+      internalID: -4948516189016288963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_172
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 107
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd479c06f046e30b0800000000000000
+      internalID: -5747046057267071781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_173
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 107
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92038d41be47f2710800000000000000
+      internalID: 1670682539793592361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_174
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 107
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e37ce5180ecf13b0800000000000000
+      internalID: -5539482482519542807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_175
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 99
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2e7e860273bbb10800000000000000
+      internalID: 1998251472007455418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_176
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 99
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a99c217d956d3bc0800000000000000
+      internalID: -3801770783547811415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_177
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 99
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d143a3a00ee0a60800000000000000
+      internalID: 7642291952225099026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_178
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 99
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d3bec9631fb2230800000000000000
+      internalID: 3615248342758145297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_179
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 91
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8091c69fd4d267220800000000000000
+      internalID: 2483222057461750024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_180
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 91
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accd88a3027549420800000000000000
+      internalID: 2635827477851200714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_181
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 91
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149f02adb9db3ccd0800000000000000
+      internalID: -2538977287829653183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_182
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 91
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383dd3696873e3dc0800000000000000
+      internalID: -3657424796192484477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_183
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 83
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454f3990a9ffbeb40800000000000000
+      internalID: 5470747209422337108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_184
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 83
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992191a5484858d00800000000000000
+      internalID: 974330598377722521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_185
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 83
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6732c991708177ee0800000000000000
+      internalID: -1263514751680633994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_186
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 83
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3da383b4435d2180800000000000000
+      internalID: -9138556514330235588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_187
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 75
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816ccfb696bf5f9d0800000000000000
+      internalID: -2741008367983213032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_188
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 75
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d61885b8134166c0800000000000000
+      internalID: -4151963608055015727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_189
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 75
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21c1f46e333d8b90800000000000000
+      internalID: -7238072683039964884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_190
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 75
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a6be1470fb875a0800000000000000
+      internalID: -6523254022354539959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_191
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 67
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb9d71980fe0ef40800000000000000
+      internalID: 5755863143859198961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_192
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 67
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41cb5844f63e3dd0800000000000000
+      internalID: -2504503919957524150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_193
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 67
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf926348b53741e0800000000000000
+      internalID: -2213741626308517967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_194
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 67
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ea8dfa6f80bdbd0800000000000000
+      internalID: -2604478103898509683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_195
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 59
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6900155f5aaabf0800000000000000
+      internalID: -312254751104264542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_196
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 59
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e81124b0d8c0a780800000000000000
+      internalID: -8673712083614754584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_197
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 59
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6095ea89acc5e36c0800000000000000
+      internalID: -4161786980429047546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_198
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 59
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15480654ce529c9a0800000000000000
+      internalID: -6212392514274425775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_199
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 51
+        width: 52
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07fcdf34568f2a2c0800000000000000
+      internalID: -4421698770308313232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_200
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 51
+        width: 58
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8fa03f128ac42f0800000000000000
+      internalID: -987229354536011616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_201
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 51
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75765223aca5e5ee0800000000000000
+      internalID: -1270478220400695465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_06_Sunbeams_202
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 51
+        width: 42
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80821b870e3926d0800000000000000
+      internalID: -3014810273428897652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Layer_06_Sunbeams_0: -7718739615100750937
+      Layer_06_Sunbeams_1: -7852926948509643146
+      Layer_06_Sunbeams_10: -1040113285378058816
+      Layer_06_Sunbeams_100: -6064088029811792387
+      Layer_06_Sunbeams_101: 1141647172185964768
+      Layer_06_Sunbeams_102: 3990582636869692981
+      Layer_06_Sunbeams_103: -2078002077109200626
+      Layer_06_Sunbeams_104: 2389167890726648154
+      Layer_06_Sunbeams_105: 4752650853696451024
+      Layer_06_Sunbeams_106: -8468823709326737269
+      Layer_06_Sunbeams_107: 3696727335297133329
+      Layer_06_Sunbeams_108: 6627677385682194290
+      Layer_06_Sunbeams_109: -7644044125563229743
+      Layer_06_Sunbeams_11: -3023621403140322936
+      Layer_06_Sunbeams_110: -6684163041802594371
+      Layer_06_Sunbeams_111: -8747814005859060406
+      Layer_06_Sunbeams_112: 6430934806784568259
+      Layer_06_Sunbeams_113: -1618093353359908719
+      Layer_06_Sunbeams_114: -3127516657960253892
+      Layer_06_Sunbeams_115: 3057129564382537450
+      Layer_06_Sunbeams_116: 5754446568584062084
+      Layer_06_Sunbeams_117: 8276006564721482472
+      Layer_06_Sunbeams_118: 6680076237237423471
+      Layer_06_Sunbeams_119: 4108957643050093905
+      Layer_06_Sunbeams_12: 8748055647315333611
+      Layer_06_Sunbeams_120: -5991025349637238039
+      Layer_06_Sunbeams_121: 6968830591661260844
+      Layer_06_Sunbeams_122: 3147237930657034052
+      Layer_06_Sunbeams_123: 8878192559902640745
+      Layer_06_Sunbeams_124: -8245655157914068862
+      Layer_06_Sunbeams_125: -6121815049935577451
+      Layer_06_Sunbeams_126: -1862468562223750129
+      Layer_06_Sunbeams_127: 4579328859593401732
+      Layer_06_Sunbeams_128: -4694083869133706050
+      Layer_06_Sunbeams_129: -2689298926806027807
+      Layer_06_Sunbeams_13: -7300559311321427142
+      Layer_06_Sunbeams_130: -3493852578535673930
+      Layer_06_Sunbeams_131: 8248828599380338998
+      Layer_06_Sunbeams_132: -7568110805172832618
+      Layer_06_Sunbeams_133: -95990405169707524
+      Layer_06_Sunbeams_134: 2052680553123584036
+      Layer_06_Sunbeams_135: 8243543523410349511
+      Layer_06_Sunbeams_136: 5066255375915056370
+      Layer_06_Sunbeams_137: -762145188206954846
+      Layer_06_Sunbeams_138: 7859141265542843866
+      Layer_06_Sunbeams_139: -2878007057066970147
+      Layer_06_Sunbeams_14: -1551351181900657600
+      Layer_06_Sunbeams_140: 3932222204438562617
+      Layer_06_Sunbeams_141: -41987454351487040
+      Layer_06_Sunbeams_142: -8906413524201519137
+      Layer_06_Sunbeams_143: 3019645299176410964
+      Layer_06_Sunbeams_144: -7544277083379264986
+      Layer_06_Sunbeams_145: -2827473742089002608
+      Layer_06_Sunbeams_146: 7739366698544261345
+      Layer_06_Sunbeams_147: 801835734928873196
+      Layer_06_Sunbeams_148: -6286657875128297541
+      Layer_06_Sunbeams_149: -5107503897946294799
+      Layer_06_Sunbeams_15: 5907270464194460061
+      Layer_06_Sunbeams_150: 1235877216304812379
+      Layer_06_Sunbeams_151: -7476198698348707201
+      Layer_06_Sunbeams_152: -7837956503349591964
+      Layer_06_Sunbeams_153: 865685817263887626
+      Layer_06_Sunbeams_154: -7162217452157925805
+      Layer_06_Sunbeams_155: 3158745424361209983
+      Layer_06_Sunbeams_156: 1194075494423805948
+      Layer_06_Sunbeams_157: -6434154700789891857
+      Layer_06_Sunbeams_158: 8512802764577664014
+      Layer_06_Sunbeams_159: -3083257766897240978
+      Layer_06_Sunbeams_16: 51941355244520736
+      Layer_06_Sunbeams_160: 284717047967732161
+      Layer_06_Sunbeams_161: -2180835203674585950
+      Layer_06_Sunbeams_162: -4611093611099384536
+      Layer_06_Sunbeams_163: -5675462814752177320
+      Layer_06_Sunbeams_164: 4567267236668155149
+      Layer_06_Sunbeams_165: -310156823590533797
+      Layer_06_Sunbeams_166: 3970914380604269664
+      Layer_06_Sunbeams_167: 7578466333654981538
+      Layer_06_Sunbeams_168: 5111127333366789684
+      Layer_06_Sunbeams_169: 1955319974199574581
+      Layer_06_Sunbeams_17: -5260833946109210279
+      Layer_06_Sunbeams_170: -4524914752484632655
+      Layer_06_Sunbeams_171: -4948516189016288963
+      Layer_06_Sunbeams_172: -5747046057267071781
+      Layer_06_Sunbeams_173: 1670682539793592361
+      Layer_06_Sunbeams_174: -5539482482519542807
+      Layer_06_Sunbeams_175: 1998251472007455418
+      Layer_06_Sunbeams_176: -3801770783547811415
+      Layer_06_Sunbeams_177: 7642291952225099026
+      Layer_06_Sunbeams_178: 3615248342758145297
+      Layer_06_Sunbeams_179: 2483222057461750024
+      Layer_06_Sunbeams_18: 8634170287975450440
+      Layer_06_Sunbeams_180: 2635827477851200714
+      Layer_06_Sunbeams_181: -2538977287829653183
+      Layer_06_Sunbeams_182: -3657424796192484477
+      Layer_06_Sunbeams_183: 5470747209422337108
+      Layer_06_Sunbeams_184: 974330598377722521
+      Layer_06_Sunbeams_185: -1263514751680633994
+      Layer_06_Sunbeams_186: -9138556514330235588
+      Layer_06_Sunbeams_187: -2741008367983213032
+      Layer_06_Sunbeams_188: -4151963608055015727
+      Layer_06_Sunbeams_189: -7238072683039964884
+      Layer_06_Sunbeams_19: -8247611880872933534
+      Layer_06_Sunbeams_190: -6523254022354539959
+      Layer_06_Sunbeams_191: 5755863143859198961
+      Layer_06_Sunbeams_192: -2504503919957524150
+      Layer_06_Sunbeams_193: -2213741626308517967
+      Layer_06_Sunbeams_194: -2604478103898509683
+      Layer_06_Sunbeams_195: -312254751104264542
+      Layer_06_Sunbeams_196: -8673712083614754584
+      Layer_06_Sunbeams_197: -4161786980429047546
+      Layer_06_Sunbeams_198: -6212392514274425775
+      Layer_06_Sunbeams_199: -4421698770308313232
+      Layer_06_Sunbeams_2: 7596918072058480114
+      Layer_06_Sunbeams_20: 2840588965432679463
+      Layer_06_Sunbeams_200: -987229354536011616
+      Layer_06_Sunbeams_201: -1270478220400695465
+      Layer_06_Sunbeams_202: -3014810273428897652
+      Layer_06_Sunbeams_21: -1897032585043818789
+      Layer_06_Sunbeams_22: 3002519296778254772
+      Layer_06_Sunbeams_23: 4770090374123849269
+      Layer_06_Sunbeams_24: 8147579164140881044
+      Layer_06_Sunbeams_25: 3698461590271723619
+      Layer_06_Sunbeams_26: -2157092978765736337
+      Layer_06_Sunbeams_27: -6008493820646310198
+      Layer_06_Sunbeams_28: -5948613289183852129
+      Layer_06_Sunbeams_29: -3157742466968989258
+      Layer_06_Sunbeams_3: 7738492768321006122
+      Layer_06_Sunbeams_30: -4105262266000784284
+      Layer_06_Sunbeams_31: 8613451514826969358
+      Layer_06_Sunbeams_32: -490249382139680517
+      Layer_06_Sunbeams_33: -3690763718220685003
+      Layer_06_Sunbeams_34: 8362610744675635947
+      Layer_06_Sunbeams_35: 7278697922240915101
+      Layer_06_Sunbeams_36: 1174633003424948286
+      Layer_06_Sunbeams_37: 3940381546165515846
+      Layer_06_Sunbeams_38: -4470233135911481529
+      Layer_06_Sunbeams_39: -3156014218195935646
+      Layer_06_Sunbeams_4: 8260360723708443588
+      Layer_06_Sunbeams_40: -283442370590603225
+      Layer_06_Sunbeams_41: -1319688601094193147
+      Layer_06_Sunbeams_42: -5377274831104675880
+      Layer_06_Sunbeams_43: -7746799695985066592
+      Layer_06_Sunbeams_44: -7033295258225216580
+      Layer_06_Sunbeams_45: 1540131390537654611
+      Layer_06_Sunbeams_46: 2403732435303179078
+      Layer_06_Sunbeams_47: -704019594068525665
+      Layer_06_Sunbeams_48: 9148017678442536021
+      Layer_06_Sunbeams_49: 9070845167311380469
+      Layer_06_Sunbeams_5: -3478832279027497297
+      Layer_06_Sunbeams_50: -2854706669333202615
+      Layer_06_Sunbeams_51: -291901387377397143
+      Layer_06_Sunbeams_52: 6577286956872798617
+      Layer_06_Sunbeams_53: -3010302758559092699
+      Layer_06_Sunbeams_54: -792891414650181331
+      Layer_06_Sunbeams_55: -8724468116891407277
+      Layer_06_Sunbeams_56: 3600482702654788590
+      Layer_06_Sunbeams_57: -4119962241392083929
+      Layer_06_Sunbeams_58: 5334927570941303166
+      Layer_06_Sunbeams_59: -3961588179330513710
+      Layer_06_Sunbeams_6: -6558841092309448688
+      Layer_06_Sunbeams_60: -5127637623027968670
+      Layer_06_Sunbeams_61: 5239885269745206358
+      Layer_06_Sunbeams_62: -5913872966400654059
+      Layer_06_Sunbeams_63: -6679458896232279939
+      Layer_06_Sunbeams_64: 6317757750490211800
+      Layer_06_Sunbeams_65: -793344084240149002
+      Layer_06_Sunbeams_66: 2705941001440136547
+      Layer_06_Sunbeams_67: 7338854674183466939
+      Layer_06_Sunbeams_68: -4758619881376394113
+      Layer_06_Sunbeams_69: -961056194027298667
+      Layer_06_Sunbeams_7: -4752829088857592988
+      Layer_06_Sunbeams_70: 6201130920443276880
+      Layer_06_Sunbeams_71: -34558083922745298
+      Layer_06_Sunbeams_72: -5366915994613129041
+      Layer_06_Sunbeams_73: 7362459670524185707
+      Layer_06_Sunbeams_74: -4101224500218326238
+      Layer_06_Sunbeams_75: 2469008443128617217
+      Layer_06_Sunbeams_76: -6475486443468857472
+      Layer_06_Sunbeams_77: 3743079498332198434
+      Layer_06_Sunbeams_78: 7081894196492352654
+      Layer_06_Sunbeams_79: 6566732071249196254
+      Layer_06_Sunbeams_8: 7309811349557092358
+      Layer_06_Sunbeams_80: -1713217970227558339
+      Layer_06_Sunbeams_81: -4491407830426002243
+      Layer_06_Sunbeams_82: -8122599856341362011
+      Layer_06_Sunbeams_83: 749747852361970810
+      Layer_06_Sunbeams_84: -4443186808306811053
+      Layer_06_Sunbeams_85: -7209473804072141825
+      Layer_06_Sunbeams_86: 6836243460510331407
+      Layer_06_Sunbeams_87: 8435465077111587135
+      Layer_06_Sunbeams_88: -4231338142381499515
+      Layer_06_Sunbeams_89: 3583270020459451688
+      Layer_06_Sunbeams_9: -2339150882225125563
+      Layer_06_Sunbeams_90: 3802553896706876119
+      Layer_06_Sunbeams_91: 7962555534122203587
+      Layer_06_Sunbeams_92: 188247013123812283
+      Layer_06_Sunbeams_93: -6201550915140329378
+      Layer_06_Sunbeams_94: 4787175373135080924
+      Layer_06_Sunbeams_95: -411468551337111296
+      Layer_06_Sunbeams_96: -6647059759935934244
+      Layer_06_Sunbeams_97: -8162698009036341394
+      Layer_06_Sunbeams_98: 7605634319996112813
+      Layer_06_Sunbeams_99: 3448275735801085262
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

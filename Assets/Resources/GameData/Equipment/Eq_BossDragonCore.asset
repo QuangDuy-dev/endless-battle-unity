@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_BossDragonCore
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_boss_dragon_core
+  equipmentName: "L\xF4i H\u1EA1ch C\u1ED9ng H\u01B0\u1EDFng"
+  description: "[Boss B\xF9a Ch\xFA] M\u1EE5c ti\xEAu: B\u1EA3n th\xE2n. N\u1EA1p L\xF4i H\u1EA1ch c\u1ED9ng h\u01B0\u1EDFng (S\xE1t th\u01B0\u01A1ng chu\u1EA9n xuy\xEAn gi\xE1p \u1EA3o Hero, CD 12s)."
+  icon: {fileID: 21300000, guid: a88f12d244e969a4ba75167a783ef33e, type: 3}
+  ownerScope: 0
+  category: 4
+  elementalType: 4
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 2
+  requiredLevel: 1
+  primaryStat:
+    statType: 2
+    baseValue: 30
+    growthPerLevel: 5
+  grantedSkill: {fileID: 11400000, guid: 035bc1f5e3eddd64e80f50b4395000a3, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

@@ -1,0 +1,13 @@
+{
+  "setId": "HealAura",
+  "element": "Water",
+  "cellWidth": 112,
+  "cellHeight": 112,
+  "frameCount": 20,
+  "fps": 20,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.25,
+  "sortingOrder": 28,
+  "loop": false
+}

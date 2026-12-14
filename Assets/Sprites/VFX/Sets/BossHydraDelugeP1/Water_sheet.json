@@ -1,0 +1,13 @@
+{
+  "setId": "BossHydraDelugeP1",
+  "element": "Water",
+  "cellWidth": 240,
+  "cellHeight": 224,
+  "frameCount": 24,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.22,
+  "sortingOrder": 30,
+  "loop": false
+}

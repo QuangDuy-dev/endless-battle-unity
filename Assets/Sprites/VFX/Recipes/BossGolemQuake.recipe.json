@@ -1,0 +1,50 @@
+{
+  "setId": "BossGolemQuake",
+  "size": [
+    208,
+    224
+  ],
+  "origin": [
+    104,
+    184
+  ],
+  "duration": 1.1,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.18
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Fire"
+  ],
+  "layers": [
+    {
+      "effect": "fire/flame-pillar",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 203,
+      "light": 1,
+      "palettes": {
+        "Fire": "fire"
+      }
+    },
+    {
+      "effect": "explosions/big-explosion",
+      "startTime": 0.08,
+      "offset": [
+        0,
+        -14
+      ],
+      "seed": 204,
+      "light": 0.95,
+      "palettes": {
+        "Fire": "ember"
+      }
+    }
+  ]
+}

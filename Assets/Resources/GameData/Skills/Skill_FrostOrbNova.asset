@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_FrostOrbNova
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_frost_orb
+  skillName: "B\u0103ng C\u1EA7u N\u1ED5 Lan"
+  description: "G\xE2y 75% C\xF4ng Ph\xE9p n\u1ED5 lan + 35% \u0110\xF3ng B\u0103ng 1.2s."
+  icon: {fileID: 21300000, guid: a6589bf2cb3a64643afa828fd4fae062, type: 3}
+  category: 1
+  weight: 2
+  castDuration: 0.65
+  cooldownDuration: 6
+  hitCount: 1
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 9a0d8e6c6fa9b66479396b9087d4289e, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 61a17a574e7ac0548ad14f70e041695c, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: 725c89e5695e4fe4db36a6400590ff30, type: 2}
+  - {fileID: 11400000, guid: b45aabd1827eb4a4baec0cf24949b28c, type: 2}
+  visualAudio: {fileID: 11400000, guid: 18e527fcb09ab6b4483664bc3aecf48f, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

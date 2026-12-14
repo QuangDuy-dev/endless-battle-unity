@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1b1b82565deca543ba67e8c40f98b3e, type: 3}
+  m_Name: BG_CathedralCorridor
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.BackgroundThemeSO
+  themeId: bg_cathedral_corridor
+  themeName: "H\xE0nh Lang Th\xE1nh \u0110\u01B0\u1EDDng"
+  description: "N\u1EC1n h\xE0nh lang th\xE1nh \u0111\u01B0\u1EDDng Gothic 5 l\u1EDBp 464x396 @ PPU=16 chu\u1EA9n pixelcore WebGL2 v\u1EDBi 3 khung c\u1EEDa v\xF2m nh\xECn th\u1EB3ng ra b\u1EA7u tr\u1EDDi sao v\xE0 tr\u0103ng tr\xF2n ph\xE1t s\xE1ng, v\xF2m g\u1EA1ch \u0111\xE1 \u1EA5m, \u0111\xE8n ch\xF9m \u0111\u1ED3ng \u0111ung \u0111\u01B0a, ch\xE2n n\u1EBFn v\xE0 n\u1EC1n c\u1EA9m th\u1EA1ch th\u1EA3m \u0111\u1ECF."
+  previewThumbnail: {fileID: 21300000, guid: a3300cb7fdc74c54c9c98a84043bd2db, type: 3}
+  isVerified: 1
+  isDefaultTheme: 0
+  createdWithPixelcore: 1
+  cameraBackgroundColor: {r: 0.050980393, g: 0.07058824, b: 0.16078432, a: 1}
+  floorFillColor: {r: 0.14509805, g: 0.14901961, b: 0.23921569, a: 1}
+  floorFillSortingOrder: 0
+  layers:
+  - LayerName: Layer_00_NightSky
+    Sprite: {fileID: 21300000, guid: c37b0adf0ee951444966e1018fdb7d7b, type: 3}
+    SortingOrder: -120
+    SpeedFactor: 0.02
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_01_FullMoon
+    Sprite: {fileID: 21300000, guid: e4f6736ff8434874d8302ef1029e5333, type: 3}
+    SortingOrder: -110
+    SpeedFactor: 0.04
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_02_GothicWall
+    Sprite: {fileID: 21300000, guid: 8161100f853d88e439b662fa4ac2def0, type: 3}
+    SortingOrder: -90
+    SpeedFactor: 0.18
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_03_NaveArches
+    Sprite: {fileID: 21300000, guid: a3300cb7fdc74c54c9c98a84043bd2db, type: 3}
+    SortingOrder: -60
+    SpeedFactor: 0.45
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_04_MarbleCarpet
+    Sprite: {fileID: 21300000, guid: 4c588f82fa64037498bc437abe1e7f16, type: 3}
+    SortingOrder: -10
+    SpeedFactor: 0.96
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  livingProps:
+  - PropName: Chandelier_Left
+    MotionType: 3
+    Frames:
+    - {fileID: 21300000, guid: e25e9c497590ac946b74a33473c3438e, type: 3}
+    SortingOrder: -52
+    LocalPosition: {x: -6.8, y: 3.6}
+    Scale: 1
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: 0
+    BobAmplitude: 0.12
+    BobFrequency: 0.85
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.45
+    WrapHalfWidth: 13.34
+    FlipXWithDirection: 1
+    SwingAngle: 5.5
+    SwingPivotOffset: {x: 0, y: 3}
+    MinAlpha: 0.45
+  - PropName: Chandelier_Right
+    MotionType: 3
+    Frames:
+    - {fileID: 21300000, guid: e25e9c497590ac946b74a33473c3438e, type: 3}
+    SortingOrder: -52
+    LocalPosition: {x: 6.8, y: 3.6}
+    Scale: 1
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: 0
+    BobAmplitude: 0.12
+    BobFrequency: 0.85
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.45
+    WrapHalfWidth: 13.34
+    FlipXWithDirection: 1
+    SwingAngle: -5.5
+    SwingPivotOffset: {x: 0, y: 3}
+    MinAlpha: 0.45
+  - PropName: DustMote_01
+    MotionType: 5
+    Frames:
+    - {fileID: 21300000, guid: bc122a2ecd4e1e84ca35b6eeefa65d2a, type: 3}
+    SortingOrder: -20
+    LocalPosition: {x: -2.5, y: 0.5}
+    Scale: 1
+    MoveSpeed: {x: 0.18, y: 0.25}
+    SpinSpeed: 0
+    BobAmplitude: 0.12
+    BobFrequency: 1.4
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.65
+    WrapHalfWidth: 10
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.15
+  - PropName: DustMote_02
+    MotionType: 5
+    Frames:
+    - {fileID: 21300000, guid: bc122a2ecd4e1e84ca35b6eeefa65d2a, type: 3}
+    SortingOrder: -20
+    LocalPosition: {x: 3.2, y: -1.2}
+    Scale: 1
+    MoveSpeed: {x: -0.15, y: 0.22}
+    SpinSpeed: 0
+    BobAmplitude: 0.12
+    BobFrequency: 1.6
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.65
+    WrapHalfWidth: 10
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.15
+  customBehaviorType: 
+  bgmClip: {fileID: 8300000, guid: e998f9123614b2d48b8f2c5f9eebb9f6, type: 3}
+  bgmVolume: 1
+  ambientClip: {fileID: 8300000, guid: 3917c819b682a134095ea80d2aa54de1, type: 3}
+  ambientVolume: 1

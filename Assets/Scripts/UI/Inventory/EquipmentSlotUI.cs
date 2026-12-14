@@ -2,8 +2,9 @@ using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using EndlessBattle.Core.Enums;
 using EndlessBattle.Progression.Inventory;
-using EndlessBattle.Visuals;
+using EndlessBattle.UI.Common;
 
 namespace EndlessBattle.UI.Inventory
 {
@@ -15,7 +16,9 @@ namespace EndlessBattle.UI.Inventory
         [SerializeField] private Image selectedHighlight;
         [SerializeField] private Sprite fallbackItemSprite;
         [SerializeField] private TextMeshProUGUI levelText;
+        [SerializeField] private GameObject weightBadgeRoot;
         [SerializeField] private TextMeshProUGUI weightText;
+        [SerializeField] private ElementBadgeStripUI elementBadgeStrip;
         [SerializeField] private Button actionButton;
 
         public InventoryItem BoundItem { get; private set; }
@@ -37,31 +40,65 @@ namespace EndlessBattle.UI.Inventory
         public void Bind(InventoryItem item)
         {
             BoundItem = item;
-            if (item != null && item.Data != null)
+            if (item == null)
             {
-                if (iconImage != null)
-                {
-                    Sprite icon = item.Data.Icon != null ? item.Data.Icon : fallbackItemSprite;
-                    iconImage.sprite = icon;
-                    iconImage.color = Color.white;
-                    iconImage.preserveAspect = true;
-                    iconImage.gameObject.SetActive(icon != null);
-                }
+                Clear();
+                return;
+            }
 
+            Sprite icon = item.DisplayIcon != null ? item.DisplayIcon : fallbackItemSprite;
+            if (iconImage != null)
+            {
+                iconImage.sprite = icon;
+                iconImage.color = Color.white;
+                iconImage.preserveAspect = true;
+                iconImage.gameObject.SetActive(icon != null);
+            }
+
+            if (item.Kind == InventoryItemKind.Equipment && item.Data != null)
+            {
                 if (elementBorderImage != null)
                 {
-                    elementBorderImage.color = PixelFxPaletteMapper.GetElementColor(item.Data.ElementalType);
+                    elementBorderImage.color = new Color(0.44f, 0.36f, 0.28f, 0.85f);
                 }
-
+                if (elementBadgeStrip != null)
+                {
+                    elementBadgeStrip.SetElements(item.EffectiveElements);
+                }
                 if (levelText != null)
                 {
                     levelText.text = $"+{item.Level}";
                 }
-
+                if (weightBadgeRoot != null)
+                {
+                    weightBadgeRoot.SetActive(true);
+                }
                 if (weightText != null)
                 {
                     weightText.text = $"{item.Data.Weight}W";
                 }
+            }
+            else if (item.Kind == InventoryItemKind.RewardChest && item.ChestData != null)
+            {
+                if (elementBorderImage != null)
+                {
+                    elementBorderImage.color = new Color(0.95f, 0.72f, 0.20f, 0.95f);
+                }
+                if (elementBadgeStrip != null) elementBadgeStrip.Clear();
+                if (levelText != null) levelText.text = string.Empty;
+                if (weightBadgeRoot != null) weightBadgeRoot.SetActive(true);
+                if (weightText != null) weightText.text = "Rương";
+            }
+            else if (item.Kind == InventoryItemKind.DungeonKey && item.KeyData != null)
+            {
+                if (elementBorderImage != null)
+                {
+                    elementBorderImage.color = new Color(0.35f, 0.85f, 0.95f, 0.95f);
+                }
+                if (elementBadgeStrip != null) elementBadgeStrip.Clear();
+                if (levelText != null) levelText.text = string.Empty;
+                if (weightBadgeRoot != null) weightBadgeRoot.SetActive(true);
+                if (weightText != null) weightText.text = $"x{item.Quantity}";
             }
             else
             {
@@ -87,7 +124,9 @@ namespace EndlessBattle.UI.Inventory
             }
             if (elementBorderImage != null) elementBorderImage.color = new Color(0.35f, 0.35f, 0.4f, 0.7f);
             if (levelText != null) levelText.text = string.Empty;
+            if (weightBadgeRoot != null) weightBadgeRoot.SetActive(false);
             if (weightText != null) weightText.text = string.Empty;
+            if (elementBadgeStrip != null) elementBadgeStrip.Clear();
             SetSelected(false);
         }
     }

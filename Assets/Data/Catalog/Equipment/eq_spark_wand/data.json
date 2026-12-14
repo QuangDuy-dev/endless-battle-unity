@@ -1,0 +1,54 @@
+{
+  "assetName": "Eq_SparkWand",
+  "equipmentId": "eq_spark_wand",
+  "equipmentName": "Đũa Phép Tia Chớp",
+  "description": "Mục tiêu: 1 kẻ địch ngẫu nhiên ở mọi tầng.\nĐòn đánh: 1 hit, gây 95% Công Phép và có 25% tỉ lệ gây Choáng (0.8s).",
+  "category": "Ranged",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 1,
+  "requiredLevel": 1,
+  "primaryStatType": "MagicAttack",
+  "primaryBase": 20,
+  "primaryPerLevel": 3.5,
+  "iconPath": "Assets/Sprites/UI/Items/staff2.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_SparkWandDmg",
+      "kind": "Damage",
+      "multiplier": 0.95,
+      "damageType": "Magic",
+      "element": "None"
+    },
+    {
+      "assetName": "Impact_SparkWandStun",
+      "kind": "ApplyState",
+      "stateAsset": "State_Stun",
+      "duration": 0.8,
+      "magnitude": 1,
+      "chance": 25,
+      "isPercentage": false
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_SparkWandBolt",
+    "skillId": "sk_spark_wand",
+    "skillName": "Tia Phép Chấn Động",
+    "description": "Bắn tia phép 95% Công Phép + 25% Choáng 0.8s.",
+    "category": "Ranged",
+    "weight": 1,
+    "castDuration": 0.45,
+    "cooldown": 4.5,
+    "hitCount": 1,
+    "filterAsset": "Filter_Random1Enemy",
+    "deliveryAsset": "Delivery_ProjectileFlight",
+    "impactAssets": [
+      "Impact_SparkWandDmg",
+      "Impact_SparkWandStun"
+    ],
+    "vabAsset": "VAB_MagicBolt",
+    "iconPath": "Assets/Sprites/UI/Items/staff2.png"
+  }
+}

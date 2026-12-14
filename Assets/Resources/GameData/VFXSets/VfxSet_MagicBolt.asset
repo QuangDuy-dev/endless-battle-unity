@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_MagicBolt
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: MagicBolt
+  defaultPrefab: {fileID: 2665255689143852987, guid: d47c8997fd2e3ce429f32056c9a8278c, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 2522222097168264288, guid: f85ae90bc492b6b4db72a33126821154, type: 3}
+  - Element: 1
+    Prefab: {fileID: 4856180325839102452, guid: 429a9a9aab950cf4e8d86fb67a662274, type: 3}
+  - Element: 4
+    Prefab: {fileID: 3468148452664237963, guid: d071666d83c976148892fbe7b6e57231, type: 3}
+  - Element: 5
+    Prefab: {fileID: 5062881003720048654, guid: 0e35614e5cfc7d24795fd8c558a4899b, type: 3}
+  - Element: 2
+    Prefab: {fileID: 3412819262131699954, guid: 4a0f6feef4b98a1428edea8ddc41df97, type: 3}

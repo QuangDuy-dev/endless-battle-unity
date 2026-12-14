@@ -20,8 +20,8 @@ namespace EndlessBattle.Visuals
         [SerializeField] private float targetWorldSize = 0.95f;
         [SerializeField] private float holdDuration = 0.65f;
         [SerializeField] private float fadeDuration = 0.20f;
-        // Painted helmet sits ~2.5 above root; float weapon cleanly ABOVE the head at +3.35
-        [SerializeField] private Vector3 localOffset = new Vector3(0f, 3.35f, 0f);
+        [Tooltip("Extra clearance above the entity's HeadAnchor (works identically for Hero, 1x1 Enemies, and 2x2 Bosses).")]
+        [SerializeField] private Vector3 headClearanceOffset = new Vector3(0f, 0.72f, 0f);
 
         private float normalizedBaseScale = 1f;
 
@@ -100,22 +100,10 @@ namespace EndlessBattle.Visuals
         {
             if (boundEntity == null || !boundEntity.IsAlive || skill == null || skill.Definition == null) return;
 
-            Sprite icon = skill.Definition.Icon;
-            ElementalType elem = skill.Definition.ElementalType;
-
-            if (boundInventory != null)
-            {
-                for (int i = 0; i < boundInventory.EquippedItems.Count; i++)
-                {
-                    var eq = boundInventory.EquippedItems[i];
-                    if (eq != null && eq.Data != null && eq.Data.GrantedSkill == skill.Definition)
-                    {
-                        if (eq.Data.Icon != null) icon = eq.Data.Icon;
-                        if (eq.Data.ElementalType != ElementalType.None) elem = eq.Data.ElementalType;
-                        break;
-                    }
-                }
-            }
+            ElementalType elem = skill.EffectiveElement != ElementalType.None
+                ? skill.EffectiveElement
+                : skill.Definition.ElementalType;
+            Sprite icon = skill.SourceItemIcon != null ? skill.SourceItemIcon : skill.Definition.Icon;
 
             if (icon == null) icon = fallbackWeaponSprite;
             if (icon == null) return;
@@ -124,7 +112,7 @@ namespace EndlessBattle.Visuals
                 ? (boundEntity.IsPlayerSide ? new Color(1f, 0.94f, 0.68f, 1f) : new Color(1f, 0.45f, 0.35f, 1f))
                 : PixelFxPaletteMapper.GetElementColor(elem);
             float customHold = Mathf.Max(0.45f, skill.Definition.CastDuration);
-            Show(icon, boundEntity.transform.position, tint, customHold, !boundEntity.IsPlayerSide);
+            Show(icon, boundEntity.GetHeadPosition(), tint, customHold, !boundEntity.IsPlayerSide);
         }
 
         private void HandleCastCompleted(SkillInstance _, SkillExecutionReport __)
@@ -143,7 +131,7 @@ namespace EndlessBattle.Visuals
 
             StopActiveSummonVfx();
 
-            startWorldPos = casterWorldPos + localOffset;
+            startWorldPos = casterWorldPos + headClearanceOffset;
             weaponRenderer.transform.position = startWorldPos;
             weaponRenderer.sprite = weaponSprite;
 

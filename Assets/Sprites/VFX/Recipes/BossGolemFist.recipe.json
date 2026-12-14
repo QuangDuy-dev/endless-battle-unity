@@ -1,0 +1,50 @@
+{
+  "setId": "BossGolemFist",
+  "size": [
+    176,
+    144
+  ],
+  "origin": [
+    88,
+    92
+  ],
+  "duration": 0.9,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.36
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Fire"
+  ],
+  "layers": [
+    {
+      "effect": "impacts/ground-slam",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 201,
+      "light": 1,
+      "palettes": {
+        "Fire": "fire"
+      }
+    },
+    {
+      "effect": "impacts/hit-spark",
+      "startTime": 0.04,
+      "offset": [
+        0,
+        -10
+      ],
+      "seed": 202,
+      "light": 1,
+      "palettes": {
+        "Fire": "volt"
+      }
+    }
+  ]
+}

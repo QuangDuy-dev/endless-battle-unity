@@ -1,0 +1,44 @@
+{
+  "assetName": "Eq_TwinDaggers",
+  "equipmentId": "eq_twin_daggers",
+  "equipmentName": "Song Dao Liên Kích",
+  "description": "Mục tiêu: 1 kẻ địch gần nhất ở tầng Mặt Đất.\nĐòn đánh: 3 hit, gây 30% Công Vật Lý mỗi hit (tổng 90%).",
+  "category": "Melee",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 1,
+  "requiredLevel": 1,
+  "primaryStatType": "PhysicalAttack",
+  "primaryBase": 19,
+  "primaryPerLevel": 3.3,
+  "iconPath": "Assets/Sprites/UI/Items/dagger.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_TwinDaggersHit",
+      "kind": "Damage",
+      "multiplier": 0.3,
+      "damageType": "Physical",
+      "element": "None"
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_TwinDaggersFlurry",
+    "skillId": "sk_twin_daggers",
+    "skillName": "Liên Hoàn Chém",
+    "description": "Chém nhanh 3 hit (30% Công VL mỗi hit).",
+    "category": "Melee",
+    "weight": 1,
+    "castDuration": 0.5,
+    "cooldown": 4,
+    "hitCount": 3,
+    "filterAsset": "Filter_FrontmostGround",
+    "deliveryAsset": "Delivery_MeleeDash",
+    "impactAssets": [
+      "Impact_TwinDaggersHit"
+    ],
+    "vabAsset": "VAB_DaggerFlurry",
+    "iconPath": "Assets/Sprites/UI/Items/dagger.png"
+  }
+}

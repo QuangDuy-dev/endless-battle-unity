@@ -1,0 +1,39 @@
+{
+  "assetName": "BG_ClockworkTower",
+  "themeId": "bg_clockwork_tower",
+  "themeName": "Tháp Đồng Hồ Dây Cót",
+  "description": "Nền bên trong tháp đồng hồ 11 lớp hội họa 928x793 chuẩn pixelcore WebGL2 với mặt đồng hồ La Mã, vòm đá Gothic, tia sáng volumetric, bánh răng xoay và quả lắc đung đưa.",
+  "spriteFolder": "Assets/Sprites/Background/ClockworkTower",
+  "spritePpu": 32,
+  "previewSprite": "Layer_08_GothicArches.png",
+  "cameraColorHex": "#060812",
+  "floorColorHex": "#0F0D16",
+  "bgmPath": "Assets/Audio/BGM/bgm_clockwork_tower.wav",
+  "bgmVolume": 1.0,
+  "ambientPath": "Assets/Audio/Ambient/amb_clockwork_tower.wav",
+  "ambientVolume": 1.0,
+  "isVerified": true,
+  "createdWithPixelcore": true,
+  "customBehaviorType": "",
+  "layers": [
+    { "fileName": "Layer_00_SkyNight.png",     "sortingOrder": -120, "speedFactor": 0.03, "baseAlpha": 1.0 },
+    { "fileName": "Layer_01_FarWindows.png",   "sortingOrder": -110, "speedFactor": 0.06, "baseAlpha": 1.0 },
+    { "fileName": "Layer_02_FarWall.png",      "sortingOrder": -100, "speedFactor": 0.12, "baseAlpha": 1.0 },
+    { "fileName": "Layer_03_FarGears.png",     "sortingOrder": -90,  "speedFactor": 0.18, "baseAlpha": 1.0 },
+    { "fileName": "Layer_04_LightShafts.png",  "sortingOrder": -80,  "speedFactor": 0.24, "baseAlpha": 0.85 },
+    { "fileName": "Layer_05_ClockFace.png",    "sortingOrder": -70,  "speedFactor": 0.30, "baseAlpha": 1.0 },
+    { "fileName": "Layer_06_MidCatwalk.png",   "sortingOrder": -60,  "speedFactor": 0.42, "baseAlpha": 1.0 },
+    { "fileName": "Layer_07_MidGears.png",     "sortingOrder": -50,  "speedFactor": 0.52, "baseAlpha": 1.0 },
+    { "fileName": "Layer_08_GothicArches.png", "sortingOrder": -30,  "speedFactor": 0.78, "baseAlpha": 1.0 },
+    { "fileName": "Layer_09_Lanterns.png",     "sortingOrder": -20,  "speedFactor": 0.85, "baseAlpha": 1.0 },
+    { "fileName": "Layer_10_PlayFloor.png",    "sortingOrder": -10,  "speedFactor": 0.95, "baseAlpha": 1.0 }
+  ],
+  "livingProps": [
+    { "propName": "GearBig_Upper1", "motionType": "Spin", "frames": ["Prop_GearBig.png"], "sortingOrder": -55, "localPos": [-2.8, 2.2], "scale": 0.92, "spinSpeed": 24, "parallaxSpeedFactor": 0.48, "wrapHalfWidth": 13.34 },
+    { "propName": "GearBig_Upper2", "motionType": "Spin", "frames": ["Prop_GearBig.png"], "sortingOrder": -55, "localPos": [3.2, 2.5], "scale": 0.85, "spinSpeed": -20, "parallaxSpeedFactor": 0.48, "wrapHalfWidth": 13.34 },
+    { "propName": "GearSmall_Mid1", "motionType": "Spin", "frames": ["Prop_GearSmall.png"], "sortingOrder": -54, "localPos": [-0.5, -1.6], "scale": 0.92, "spinSpeed": -36, "parallaxSpeedFactor": 0.48, "wrapHalfWidth": 13.34 },
+    { "propName": "Pendulum_Main",  "motionType": "Swing", "frames": ["Prop_Pendulum.png"], "sortingOrder": -45, "localPos": [-0.8, -1.5], "scale": 0.92, "bobFrequency": 2.1, "swingAngle": 15, "swingPivotOffset": [0, 3.6], "parallaxSpeedFactor": 0.48, "wrapHalfWidth": 13.34 },
+    { "propName": "ClockSpark_1",   "motionType": "DriftAndFade", "frames": ["Prop_Spark_0.png", "Prop_Spark_1.png"], "sortingOrder": -15, "localPos": [-1.8, -2.5], "scale": 0.9, "moveSpeed": [0.22, 0.35], "bobAmplitude": 1.2, "bobFrequency": 1.8, "minAlpha": 0.25, "frameInterval": 0.18, "parallaxSpeedFactor": 0.7, "wrapHalfWidth": 6.5 },
+    { "propName": "ClockSpark_2",   "motionType": "Flicker", "frames": ["Prop_Spark_0.png", "Prop_Spark_1.png"], "sortingOrder": -15, "localPos": [1.4, -0.4], "scale": 1.0, "bobFrequency": 3.4, "minAlpha": 0.4, "frameInterval": 0.22, "parallaxSpeedFactor": 0.7, "wrapHalfWidth": 6.5 }
+  ]
+}

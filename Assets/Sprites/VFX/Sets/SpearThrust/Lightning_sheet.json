@@ -1,0 +1,13 @@
+{
+  "setId": "SpearThrust",
+  "element": "Lightning",
+  "cellWidth": 224,
+  "cellHeight": 96,
+  "frameCount": 17,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.42,
+  "pivotY": 0.42,
+  "sortingOrder": 28,
+  "loop": false
+}

@@ -1,0 +1,240 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1b1b82565deca543ba67e8c40f98b3e, type: 3}
+  m_Name: BG_ClockworkTower
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.BackgroundThemeSO
+  themeId: bg_clockwork_tower
+  themeName: "Th\xE1p \u0110\u1ED3ng H\u1ED3 D\xE2y C\xF3t"
+  description: "N\u1EC1n b\xEAn trong th\xE1p \u0111\u1ED3ng h\u1ED3 11 l\u1EDBp h\u1ED9i h\u1ECDa 928x793 chu\u1EA9n pixelcore WebGL2 v\u1EDBi m\u1EB7t \u0111\u1ED3ng h\u1ED3 La M\xE3, v\xF2m \u0111\xE1 Gothic, tia s\xE1ng volumetric, b\xE1nh r\u0103ng xoay v\xE0 qu\u1EA3 l\u1EAFc \u0111ung \u0111\u01B0a."
+  previewThumbnail: {fileID: 21300000, guid: 0506a719c4831e748a4d8f743e38ed25, type: 3}
+  isVerified: 1
+  isDefaultTheme: 0
+  createdWithPixelcore: 1
+  cameraBackgroundColor: {r: 0.023529412, g: 0.03137255, b: 0.07058824, a: 1}
+  floorFillColor: {r: 0.05882353, g: 0.050980393, b: 0.08627451, a: 1}
+  floorFillSortingOrder: 0
+  layers:
+  - LayerName: Layer_00_SkyNight
+    Sprite: {fileID: 21300000, guid: de007e7188325264ebf8218dcf3683a8, type: 3}
+    SortingOrder: -120
+    SpeedFactor: 0.03
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_01_FarWindows
+    Sprite: {fileID: 21300000, guid: ceeed3aa96d78be40b09f3b826eed655, type: 3}
+    SortingOrder: -110
+    SpeedFactor: 0.06
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_02_FarWall
+    Sprite: {fileID: 21300000, guid: bafbee10f342cab44b75b23d4ad460a9, type: 3}
+    SortingOrder: -100
+    SpeedFactor: 0.12
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_03_FarGears
+    Sprite: {fileID: 21300000, guid: a9305a48cb0777e4d829437e3a31d748, type: 3}
+    SortingOrder: -90
+    SpeedFactor: 0.18
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_04_LightShafts
+    Sprite: {fileID: 21300000, guid: 22f72e6562047e14fac54ee0518e7e5c, type: 3}
+    SortingOrder: -80
+    SpeedFactor: 0.24
+    BaseAlpha: 0.85
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_05_ClockFace
+    Sprite: {fileID: 21300000, guid: b568b7f06b10b544fab27aa95978bc05, type: 3}
+    SortingOrder: -70
+    SpeedFactor: 0.3
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_06_MidCatwalk
+    Sprite: {fileID: 21300000, guid: 798c84caa4396164cb039dd7cc7e0643, type: 3}
+    SortingOrder: -60
+    SpeedFactor: 0.42
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_07_MidGears
+    Sprite: {fileID: 21300000, guid: cf1e92b4b9c7f5f44aedc89932b9266c, type: 3}
+    SortingOrder: -50
+    SpeedFactor: 0.52
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_08_GothicArches
+    Sprite: {fileID: 21300000, guid: 0506a719c4831e748a4d8f743e38ed25, type: 3}
+    SortingOrder: -30
+    SpeedFactor: 0.78
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_09_Lanterns
+    Sprite: {fileID: 21300000, guid: 9e8864e2264190b43af2b6d41c40a8fc, type: 3}
+    SortingOrder: -20
+    SpeedFactor: 0.85
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_10_PlayFloor
+    Sprite: {fileID: 21300000, guid: 3032a523269be1f4ebf816d5fb09307d, type: 3}
+    SortingOrder: -10
+    SpeedFactor: 0.95
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  livingProps:
+  - PropName: GearBig_Upper1
+    MotionType: 0
+    Frames:
+    - {fileID: 21300000, guid: 9a38d1301f39e55469a613ff9af72257, type: 3}
+    SortingOrder: -55
+    LocalPosition: {x: -2.8, y: 2.2}
+    Scale: 0.92
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: 24
+    BobAmplitude: 0.12
+    BobFrequency: 2
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.48
+    WrapHalfWidth: 13.34
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.45
+  - PropName: GearBig_Upper2
+    MotionType: 0
+    Frames:
+    - {fileID: 21300000, guid: 9a38d1301f39e55469a613ff9af72257, type: 3}
+    SortingOrder: -55
+    LocalPosition: {x: 3.2, y: 2.5}
+    Scale: 0.85
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: -20
+    BobAmplitude: 0.12
+    BobFrequency: 2
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.48
+    WrapHalfWidth: 13.34
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.45
+  - PropName: GearSmall_Mid1
+    MotionType: 0
+    Frames:
+    - {fileID: 21300000, guid: f491b8595b4bef04f852a13767e306f1, type: 3}
+    SortingOrder: -54
+    LocalPosition: {x: -0.5, y: -1.6}
+    Scale: 0.92
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: -36
+    BobAmplitude: 0.12
+    BobFrequency: 2
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.48
+    WrapHalfWidth: 13.34
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.45
+  - PropName: Pendulum_Main
+    MotionType: 3
+    Frames:
+    - {fileID: 21300000, guid: 401f97af120bc174594a251fc3931108, type: 3}
+    SortingOrder: -45
+    LocalPosition: {x: -0.8, y: -1.5}
+    Scale: 0.92
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: 0
+    BobAmplitude: 0.12
+    BobFrequency: 2.1
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.48
+    WrapHalfWidth: 13.34
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 3.6}
+    MinAlpha: 0.45
+  - PropName: ClockSpark_1
+    MotionType: 5
+    Frames:
+    - {fileID: 21300000, guid: dafdc113b931bd741ab12fc3bcd133ce, type: 3}
+    - {fileID: 21300000, guid: c6477896cc5df4943a2dab8f852089bd, type: 3}
+    SortingOrder: -15
+    LocalPosition: {x: -1.8, y: -2.5}
+    Scale: 0.9
+    MoveSpeed: {x: 0.22, y: 0.35}
+    SpinSpeed: 0
+    BobAmplitude: 1.2
+    BobFrequency: 1.8
+    FrameInterval: 0.18
+    ParallaxSpeedFactor: 0.7
+    WrapHalfWidth: 6.5
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.25
+  - PropName: ClockSpark_2
+    MotionType: 4
+    Frames:
+    - {fileID: 21300000, guid: dafdc113b931bd741ab12fc3bcd133ce, type: 3}
+    - {fileID: 21300000, guid: c6477896cc5df4943a2dab8f852089bd, type: 3}
+    SortingOrder: -15
+    LocalPosition: {x: 1.4, y: -0.4}
+    Scale: 1
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: 0
+    BobAmplitude: 0.12
+    BobFrequency: 3.4
+    FrameInterval: 0.22
+    ParallaxSpeedFactor: 0.7
+    WrapHalfWidth: 6.5
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.4
+  customBehaviorType: 
+  bgmClip: {fileID: 8300000, guid: 8e3268660566eb54a8b0afa0b676c0a9, type: 3}
+  bgmVolume: 1
+  ambientClip: {fileID: 8300000, guid: 7e3f592677ffd62458dc9b19a0625c2c, type: 3}
+  ambientVolume: 1

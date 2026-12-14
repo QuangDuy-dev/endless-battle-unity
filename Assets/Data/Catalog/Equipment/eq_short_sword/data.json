@@ -1,0 +1,36 @@
+{
+  "assetName": "Eq_ShortSword",
+  "equipmentId": "eq_short_sword",
+  "equipmentName": "Đoản Kiếm Sắt",
+  "description": "Mục tiêu: 1 kẻ địch gần nhất ở tầng Mặt Đất.\nĐòn đánh: 1 hit, gây 100% Công Vật Lý của chủ sở hữu.",
+  "category": "Melee",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 1,
+  "requiredLevel": 1,
+  "primaryStatType": "PhysicalAttack",
+  "primaryBase": 20,
+  "primaryPerLevel": 3.5,
+  "iconPath": "Assets/Sprites/UI/Items/dagger.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    { "assetName": "Impact_ShortSwordSlash", "kind": "Damage", "multiplier": 1.0, "damageType": "Physical", "element": "None" }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_ShortSwordSlash",
+    "skillId": "sk_short_sword_slash",
+    "skillName": "Chém Nhanh",
+    "description": "Chém 1 nhát vào kẻ địch gần nhất dưới đất, gây 100% Công Vật Lý.",
+    "category": "Melee",
+    "weight": 1,
+    "castDuration": 0.45,
+    "cooldown": 3.0,
+    "hitCount": 1,
+    "filterAsset": "Filter_FrontmostGround",
+    "deliveryAsset": "Delivery_MeleeDash",
+    "impactAssets": ["Impact_ShortSwordSlash"],
+    "vabAsset": "VAB_PhysicalSlash",
+    "iconPath": "Assets/Sprites/UI/Items/dagger.png"
+  }
+}

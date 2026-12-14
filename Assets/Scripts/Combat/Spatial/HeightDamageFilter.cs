@@ -9,10 +9,13 @@ namespace EndlessBattle.Combat.Spatial
         {
             if (attacker == null || target == null || !target.IsAlive) return false;
 
-            // Ground-level melee attacks cannot reach Super-High tier targets
+            // Ground-level melee attacks only miss targets restricted exclusively to Super-High tier
             if (category == EquipmentCategory.Melee && attacker.CurrentTier == SlotTier.Ground)
             {
-                if (target.CurrentTier == SlotTier.SuperHigh)
+                bool targetIsOnlySuperHigh = target.OccupiesTier(SlotTier.SuperHigh)
+                    && !target.OccupiesTier(SlotTier.Ground)
+                    && !target.OccupiesTier(SlotTier.High);
+                if (targetIsOnlySuperHigh)
                 {
                     return false;
                 }

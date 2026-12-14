@@ -1,0 +1,45 @@
+{
+  "setId": "ShieldDomeFull",
+  "size": [192, 120],
+  "origin": [96, 78],
+  "duration": 1.1,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [0.52, 0.35],
+  "sortingOrder": 28,
+  "elements": ["Fire", "Water", "Earth", "Lightning", "Nature", "Neutral"],
+  "layers": [
+    {
+      "effect": "impacts/shield-block",
+      "startTime": 0.0,
+      "offset": [-4, 0],
+      "flipX": false,
+      "seed": 17,
+      "light": 0.95,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "water",
+        "Earth": "earth",
+        "Lightning": "volt",
+        "Nature": "leaf",
+        "Neutral": "ice"
+      }
+    },
+    {
+      "effect": "impacts/shield-block",
+      "startTime": 0.0,
+      "offset": [4, 0],
+      "flipX": true,
+      "seed": 17,
+      "light": 0.95,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "water",
+        "Earth": "earth",
+        "Lightning": "volt",
+        "Nature": "leaf",
+        "Neutral": "ice"
+      }
+    }
+  ]
+}

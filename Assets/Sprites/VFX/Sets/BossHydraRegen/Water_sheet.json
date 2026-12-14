@@ -1,0 +1,13 @@
+{
+  "setId": "BossHydraRegen",
+  "element": "Water",
+  "cellWidth": 208,
+  "cellHeight": 176,
+  "frameCount": 25,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.28,
+  "sortingOrder": 29,
+  "loop": false
+}

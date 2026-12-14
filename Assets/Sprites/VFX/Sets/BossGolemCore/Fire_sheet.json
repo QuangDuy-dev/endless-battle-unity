@@ -1,0 +1,13 @@
+{
+  "setId": "BossGolemCore",
+  "element": "Fire",
+  "cellWidth": 160,
+  "cellHeight": 144,
+  "frameCount": 22,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.46,
+  "sortingOrder": 29,
+  "loop": false
+}

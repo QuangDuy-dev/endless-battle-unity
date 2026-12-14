@@ -1,0 +1,13 @@
+{
+  "setId": "BossDragonScale",
+  "element": "Lightning",
+  "cellWidth": 176,
+  "cellHeight": 144,
+  "frameCount": 22,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.42,
+  "sortingOrder": 29,
+  "loop": false
+}

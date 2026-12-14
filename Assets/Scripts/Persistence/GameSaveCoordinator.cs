@@ -93,7 +93,7 @@ namespace EndlessBattle.Persistence
                 data.PlayerStats.PendingBossChests = progression.PendingBossChests;
             }
 
-            // 2. Inventory & Equipment
+            // 2. Inventory & Equipment (save BOTH storage bag AND equipped items so RestoreInventoryFromSave can re-equip them!)
             if (inventory != null)
             {
                 data.Inventory = new List<InventoryItemDTO>();
@@ -108,24 +108,43 @@ namespace EndlessBattle.Persistence
                 data.EquippedItems = new List<EquippedItemDTO>();
                 for (int i = 0; i < inventory.EquippedItems.Count; i++)
                 {
-                    if (inventory.EquippedItems[i] != null)
+                    var eqItem = inventory.EquippedItems[i];
+                    if (eqItem != null)
                     {
+                        data.Inventory.Add(eqItem.ToDTO());
                         data.EquippedItems.Add(new EquippedItemDTO
                         {
-                            InstanceId = inventory.EquippedItems[i].InstanceId,
+                            InstanceId = eqItem.InstanceId,
                             SlotIndex = i
                         });
                     }
                 }
             }
 
-            // 3. Rounds & Waves
+            // 3. Rounds & Waves (Preserve existing MainEndless progression when inside a Dungeon!)
             if (rounds != null)
             {
-                data.Progression.CurrentRound = rounds.CurrentRound;
-                data.Progression.CurrentWave = rounds.CurrentWave;
-                data.Progression.HighestRoundReached = Mathf.Max(data.Progression.HighestRoundReached, rounds.CurrentRound);
-                data.Progression.HighestWaveReached = Mathf.Max(data.Progression.HighestWaveReached, rounds.CurrentWave);
+                if (rounds.IsDungeonMode)
+                {
+                    var prev = SaveService.Load(data.SlotIndex);
+                    if (prev != null && prev.Progression != null)
+                    {
+                        data.Progression = prev.Progression;
+                    }
+                    else
+                    {
+                        data.Progression.CurrentRound = rounds.CurrentRound;
+                        data.Progression.CurrentWave = rounds.CurrentWave;
+                        data.Progression.HighestRoundReached = Mathf.Max(1, rounds.HighestMainRoundReached);
+                    }
+                }
+                else
+                {
+                    data.Progression.CurrentRound = rounds.CurrentRound;
+                    data.Progression.CurrentWave = rounds.CurrentWave;
+                    data.Progression.HighestRoundReached = Mathf.Max(data.Progression.HighestRoundReached, rounds.HighestMainRoundReached);
+                    data.Progression.HighestWaveReached = Mathf.Max(data.Progression.HighestWaveReached, rounds.CurrentWave);
+                }
             }
 
             // 4. Talents
@@ -142,7 +161,7 @@ namespace EndlessBattle.Persistence
             return success;
         }
 
-        public bool LoadGame(int slotIndex)
+        public bool LoadGame(int slotIndex, bool startRoundAtLoadedWave = true)
         {
             int slot = Mathf.Clamp(slotIndex, 0, 2);
             var data = SaveService.Load(slot);
@@ -165,10 +184,14 @@ namespace EndlessBattle.Persistence
                 talents.ImportDTO(data.TalentLevels);
             }
 
-            // 3. Restore Rounds
+            // 3. Restore Main Endless Rounds & Wave (even if launching into a Dungeon, preserve HighestMainRoundReached!)
             if (rounds != null && data.Progression != null)
             {
-                rounds.StartRound(data.Progression.CurrentRound);
+                rounds.HighestMainRoundReached = Mathf.Max(1, data.Progression.HighestRoundReached);
+                if (startRoundAtLoadedWave)
+                {
+                    rounds.StartRoundAtWave(data.Progression.CurrentRound, data.Progression.CurrentWave);
+                }
             }
 
             OnGameLoaded?.Invoke(slot);

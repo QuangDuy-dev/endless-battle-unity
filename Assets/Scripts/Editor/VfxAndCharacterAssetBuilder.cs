@@ -2,6 +2,9 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using Newtonsoft.Json;
+using EndlessBattle.Core.Enums;
+using EndlessBattle.Data.ScriptableObjects.Visuals;
 using EndlessBattle.Visuals;
 using UnityEditor;
 using UnityEngine;
@@ -62,9 +65,10 @@ namespace EndlessBattle.EditorTools
             EnsureSolidWhiteMaterial();
             AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
             BuildAllVfxPrefabs();
+            BuildElementalVfxSets();
             AssetDatabase.SaveAssets();
             AssetDatabase.Refresh();
-            Debug.Log("[VfxAndCharacterAssetBuilder] Completed character/background/VFX slicing and VFX prefab generation.");
+            Debug.Log("[VfxAndCharacterAssetBuilder] Completed character/background/VFX slicing, VFX prefabs, and ElementalVfxSetSO auto-binding.");
         }
 
         private static void ConfigureCharacterSheets()
@@ -91,9 +95,151 @@ namespace EndlessBattle.EditorTools
                         continue;
                     }
 
-                    SliceGridSpriteSheet(new SheetSpec(assetPath, 100, 100, 0, new Vector2(0.5f, 0.25f), 32f));
+                    StripBakedGroundShadow(assetPath, 100, 100);
+                    float autoPivotY = MeasureFeetPivotNormalized(assetPath, 100, 100, 0.25f);
+                    SliceGridSpriteSheet(new SheetSpec(assetPath, 100, 100, 0, new Vector2(0.5f, autoPivotY), 32f));
                 }
             }
+        }
+
+        /// <summary>
+        /// Strips the Tiny RPG Character Pack's baked-in flat ground shadow oval (#534545)
+        /// from the lower shadow band of each 100x100 cell while leaving all character body pixels intact.
+        /// </summary>
+        private static void StripBakedGroundShadow(string assetPath, int cellW, int cellH)
+        {
+            if (string.IsNullOrEmpty(assetPath) || !File.Exists(assetPath)) return;
+
+            byte[] bytes = File.ReadAllBytes(assetPath);
+            var tex = new Texture2D(2, 2, TextureFormat.RGBA32, false);
+            if (!tex.LoadImage(bytes))
+            {
+                UnityEngine.Object.DestroyImmediate(tex);
+                return;
+            }
+
+            Color32[] pixels = tex.GetPixels32();
+            int w = tex.width;
+            int h = tex.height;
+            bool modified = false;
+
+            int cols = Mathf.Max(1, w / cellW);
+            int rows = Mathf.Max(1, h / cellH);
+
+            for (int r = 0; r < rows; r++)
+            {
+                int cellBottomY = h - (r + 1) * cellH;
+                if (cellBottomY < 0) continue;
+
+                for (int c = 0; c < cols; c++)
+                {
+                    int cellLeftX = c * cellW;
+                    // Find bottom-most painted row in this cell
+                    int minY = cellH;
+                    for (int ly = 0; ly < cellH; ly++)
+                    {
+                        int rowOff = (cellBottomY + ly) * w + cellLeftX;
+                        for (int lx = 0; lx < cellW && cellLeftX + lx < w; lx++)
+                        {
+                            if (pixels[rowOff + lx].a > 12)
+                            {
+                                minY = ly;
+                                break;
+                            }
+                        }
+                        if (minY < cellH) break;
+                    }
+                    if (minY >= cellH) continue;
+
+                    // Only inspect the bottom 8 rows above minY where the flat #534545 ground oval lives
+                    int bandMax = Mathf.Min(cellH, minY + 8);
+                    for (int ly = minY; ly < bandMax; ly++)
+                    {
+                        int rowOff = (cellBottomY + ly) * w + cellLeftX;
+                        for (int lx = 0; lx < cellW && cellLeftX + lx < w; lx++)
+                        {
+                            Color32 p = pixels[rowOff + lx];
+                            if (p.a > 0 &&
+                                Mathf.Abs(p.r - 0x53) <= 3 &&
+                                Mathf.Abs(p.g - 0x45) <= 3 &&
+                                Mathf.Abs(p.b - 0x45) <= 3)
+                            {
+                                pixels[rowOff + lx] = new Color32(0, 0, 0, 0);
+                                modified = true;
+                            }
+                        }
+                    }
+                }
+            }
+
+            if (modified)
+            {
+                tex.SetPixels32(pixels);
+                tex.Apply();
+                File.WriteAllBytes(assetPath, tex.EncodeToPNG());
+            }
+
+            UnityEngine.Object.DestroyImmediate(tex);
+        }
+
+        /// <summary>
+        /// Scans the raw PNG pixels of the first cell to find the exact painted bottom-most
+        /// and top-most opaque pixel rows (independent of cell resolution or transparent padding).
+        /// </summary>
+        public static bool TryMeasureFirstCellPaintedRows(string assetPath, int cellW, int cellH, out int minY, out int maxY, out int actualCellH)
+        {
+            minY = 0;
+            maxY = cellH - 1;
+            actualCellH = cellH;
+            if (string.IsNullOrEmpty(assetPath) || !File.Exists(assetPath)) return false;
+
+            byte[] bytes = File.ReadAllBytes(assetPath);
+            var temp = new Texture2D(2, 2, TextureFormat.RGBA32, false);
+            if (!temp.LoadImage(bytes))
+            {
+                UnityEngine.Object.DestroyImmediate(temp);
+                return false;
+            }
+
+            int w = Mathf.Min(cellW > 0 ? cellW : temp.width, temp.width);
+            int h = Mathf.Min(cellH > 0 ? cellH : temp.height, temp.height);
+            actualCellH = h;
+
+            // Top-left cell in Unity bottom-up texture coordinates
+            int startY = temp.height - h;
+            Color32[] pixels = temp.GetPixels32();
+            int texW = temp.width;
+
+            int foundMin = h;
+            int foundMax = -1;
+            for (int y = 0; y < h; y++)
+            {
+                int rowOffset = (startY + y) * texW;
+                for (int x = 0; x < w; x++)
+                {
+                    if (pixels[rowOffset + x].a > 12)
+                    {
+                        if (y < foundMin) foundMin = y;
+                        if (y > foundMax) foundMax = y;
+                    }
+                }
+            }
+
+            UnityEngine.Object.DestroyImmediate(temp);
+            if (foundMax < foundMin) return false;
+
+            minY = foundMin;
+            maxY = foundMax;
+            return true;
+        }
+
+        private static float MeasureFeetPivotNormalized(string assetPath, int cellW, int cellH, float fallbackPivotY)
+        {
+            if (TryMeasureFirstCellPaintedRows(assetPath, cellW, cellH, out int minY, out _, out int actualCellH) && actualCellH > 0)
+            {
+                return Mathf.Clamp01((float)minY / actualCellH);
+            }
+            return fallbackPivotY;
         }
 
         private static void ConfigureForestBackgrounds()
@@ -182,6 +328,32 @@ namespace EndlessBattle.EditorTools
                 mat.shader = shader;
                 EditorUtility.SetDirty(mat);
             }
+        }
+
+        private static Material EnsureElementalPaletteMaterial()
+        {
+            const string matDir = "Assets/Materials";
+            const string matPath = "Assets/Materials/VfxElementalPalette.mat";
+            if (!Directory.Exists(matDir))
+            {
+                Directory.CreateDirectory(matDir);
+            }
+
+            Shader shader = Shader.Find("EndlessBattle/SpriteElementalPalette");
+            if (shader == null) return null;
+
+            Material mat = AssetDatabase.LoadAssetAtPath<Material>(matPath);
+            if (mat == null)
+            {
+                mat = new Material(shader);
+                AssetDatabase.CreateAsset(mat, matPath);
+            }
+            else if (mat.shader != shader)
+            {
+                mat.shader = shader;
+                EditorUtility.SetDirty(mat);
+            }
+            return mat;
         }
 
         private static void ConfigureSingleSprite(string assetPath, float ppu, Vector2 pivot, SpriteMeshType meshType)
@@ -336,6 +508,140 @@ namespace EndlessBattle.EditorTools
                 {
                     UnityEngine.Object.DestroyImmediate(go);
                 }
+            }
+        }
+
+        [Serializable]
+        private class SheetMetaJson
+        {
+            public string setId;
+            public string element;
+            public int cellWidth = 128;
+            public int cellHeight = 128;
+            public int frameCount = 16;
+            public float fps = 24f;
+            public float pixelsPerUnit = 48f;
+            public float pivotX = 0.5f;
+            public float pivotY = 0.4f;
+            public int sortingOrder = 28;
+            public bool loop = false;
+        }
+
+        [MenuItem("EndlessBattle/Build Elemental VFX Sets")]
+        public static void BuildElementalVfxSets()
+        {
+            const string setsRoot = "Assets/Sprites/VFX/Sets";
+            const string prefabSetsRoot = "Assets/Prefabs/VFX/Sets";
+            const string dataSetsRoot = "Assets/Resources/GameData/VFXSets";
+
+            if (!Directory.Exists(setsRoot)) return;
+            Directory.CreateDirectory(prefabSetsRoot);
+            Directory.CreateDirectory(dataSetsRoot);
+
+            AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
+
+            string[] setDirs = Directory.GetDirectories(setsRoot);
+            foreach (string rawSetDir in setDirs)
+            {
+                string setId = Path.GetFileName(rawSetDir);
+                string[] jsonFiles = Directory.GetFiles(rawSetDir, "*_sheet.json", SearchOption.TopDirectoryOnly);
+                if (jsonFiles.Length == 0) continue;
+
+                string outPrefabDir = $"{prefabSetsRoot}/{setId}";
+                Directory.CreateDirectory(outPrefabDir);
+
+                var variantList = new List<(ElementalType elem, VfxPlaybackInstance prefab)>();
+                VfxPlaybackInstance defaultPrefab = null;
+
+                foreach (string rawJsonPath in jsonFiles)
+                {
+                    var meta = JsonConvert.DeserializeObject<SheetMetaJson>(File.ReadAllText(rawJsonPath));
+                    if (meta == null || string.IsNullOrEmpty(meta.element)) continue;
+
+                    string pngPath = Path.Combine(rawSetDir, $"{meta.element}.png").Replace('\\', '/');
+                    if (!File.Exists(pngPath)) continue;
+
+                    SliceGridSpriteSheet(new SheetSpec(
+                        pngPath,
+                        meta.cellWidth,
+                        meta.cellHeight,
+                        meta.frameCount,
+                        new Vector2(meta.pivotX, meta.pivotY),
+                        meta.pixelsPerUnit));
+
+                    Sprite[] frames = LoadSortedSprites(pngPath);
+                    if (frames == null || frames.Length == 0) continue;
+
+                    string prefabName = $"VFX_{setId}_{meta.element}";
+                    string prefabPath = $"{outPrefabDir}/{prefabName}.prefab";
+
+                    var go = new GameObject(prefabName);
+                    try
+                    {
+                        var sr = go.AddComponent<SpriteRenderer>();
+                        sr.sprite = frames[0];
+                        sr.color = Color.white;
+                        sr.sortingOrder = meta.sortingOrder;
+                        sr.drawMode = SpriteDrawMode.Simple;
+
+                        var playback = go.AddComponent<VfxPlaybackInstance>();
+                        var so = new SerializedObject(playback);
+                        so.FindProperty("spriteRenderer").objectReferenceValue = sr;
+                        so.FindProperty("frameRate").floatValue = Mathf.Max(1f, meta.fps);
+                        so.FindProperty("loop").boolValue = meta.loop;
+
+                        var framesProp = so.FindProperty("frames");
+                        framesProp.arraySize = frames.Length;
+                        for (int i = 0; i < frames.Length; i++)
+                        {
+                            framesProp.GetArrayElementAtIndex(i).objectReferenceValue = frames[i];
+                        }
+                        so.ApplyModifiedPropertiesWithoutUndo();
+
+                        PrefabUtility.SaveAsPrefabAsset(go, prefabPath);
+                    }
+                    finally
+                    {
+                        UnityEngine.Object.DestroyImmediate(go);
+                    }
+
+                    var savedPrefab = AssetDatabase.LoadAssetAtPath<VfxPlaybackInstance>(prefabPath);
+                    if (savedPrefab == null) continue;
+
+                    if (string.Equals(meta.element, "Neutral", StringComparison.OrdinalIgnoreCase) ||
+                        string.Equals(meta.element, "None", StringComparison.OrdinalIgnoreCase))
+                    {
+                        defaultPrefab = savedPrefab;
+                    }
+                    else if (Enum.TryParse(meta.element, true, out ElementalType parsedElem) && parsedElem != ElementalType.None)
+                    {
+                        variantList.Add((parsedElem, savedPrefab));
+                        if (defaultPrefab == null) defaultPrefab = savedPrefab;
+                    }
+                }
+
+                string soPath = $"{dataSetsRoot}/VfxSet_{setId}.asset";
+                var vfxSet = AssetDatabase.LoadAssetAtPath<ElementalVfxSetSO>(soPath);
+                if (vfxSet == null)
+                {
+                    vfxSet = ScriptableObject.CreateInstance<ElementalVfxSetSO>();
+                    AssetDatabase.CreateAsset(vfxSet, soPath);
+                }
+
+                var setSo = new SerializedObject(vfxSet);
+                setSo.FindProperty("setId").stringValue = setId;
+                setSo.FindProperty("defaultPrefab").objectReferenceValue = defaultPrefab;
+                var varsProp = setSo.FindProperty("variants");
+                varsProp.arraySize = variantList.Count;
+                for (int i = 0; i < variantList.Count; i++)
+                {
+                    var elemProp = varsProp.GetArrayElementAtIndex(i);
+                    elemProp.FindPropertyRelative("Element").enumValueIndex = (int)variantList[i].elem;
+                    elemProp.FindPropertyRelative("Prefab").objectReferenceValue = variantList[i].prefab;
+                }
+                setSo.ApplyModifiedPropertiesWithoutUndo();
+                EditorUtility.SetDirty(vfxSet);
+                Debug.Log($"[VfxAndCharacterAssetBuilder] Auto-bound ElementalVfxSetSO '{soPath}' with {variantList.Count} elemental variants.");
             }
         }
 

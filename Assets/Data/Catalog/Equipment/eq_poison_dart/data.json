@@ -1,0 +1,54 @@
+{
+  "assetName": "Eq_PoisonDart",
+  "equipmentId": "eq_poison_dart",
+  "equipmentName": "Phi Tiêu Độc Dược",
+  "description": "Mục tiêu: Ưu tiên 1 kẻ địch ở tầng Cao nhất & Xa nhất.\nĐòn đánh: 1 hit, gây 70% Công Vật Lý + gây Trúng Độc (4s).",
+  "category": "Ranged",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 1,
+  "requiredLevel": 1,
+  "primaryStatType": "PhysicalAttack",
+  "primaryBase": 18,
+  "primaryPerLevel": 3.2,
+  "iconPath": "Assets/Sprites/UI/Items/spear.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_PoisonDartDmg",
+      "kind": "Damage",
+      "multiplier": 0.7,
+      "damageType": "Physical",
+      "element": "None"
+    },
+    {
+      "assetName": "Impact_PoisonDartDot",
+      "kind": "ApplyState",
+      "stateAsset": "State_PoisonDoT",
+      "duration": 4,
+      "magnitude": 15,
+      "chance": 100,
+      "isPercentage": false
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_PoisonDart",
+    "skillId": "sk_poison_dart",
+    "skillName": "Phi Tiêu Độc",
+    "description": "Phóng phi tiêu 70% Công VL + Trúng Độc 4s.",
+    "category": "Ranged",
+    "weight": 1,
+    "castDuration": 0.45,
+    "cooldown": 5,
+    "hitCount": 1,
+    "filterAsset": "Filter_HighestFarthest",
+    "deliveryAsset": "Delivery_ProjectileFlight",
+    "impactAssets": [
+      "Impact_PoisonDartDmg",
+      "Impact_PoisonDartDot"
+    ],
+    "vabAsset": "VAB_PoisonSplash",
+    "iconPath": "Assets/Sprites/UI/Items/spear.png"
+  }
+}

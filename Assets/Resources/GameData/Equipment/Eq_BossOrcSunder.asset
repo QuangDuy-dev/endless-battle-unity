@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_BossOrcSunder
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_boss_orc_sunder
+  equipmentName: "\u0110\u1ECBa Li\u1EC7t Cu\u1ED3ng N\u1ED9"
+  description: "[\u0110\u1ED9c quy\u1EC1n Boss Orc Warlord - Tuy\u1EC7t K\u1EF9] 2 pha: Pha 1 b\u1ED5 r\xECu (150% PAtk), Pha 2 ch\u1EA5n \u0111\u1ED9ng (130% PAtk) + g\xE2y Cho\xE1ng (kh\u1EF1ng + +2s CD v\u0169 kh\xED Hero)."
+  icon: {fileID: 21300000, guid: 426dd505e2d59d14db3658991cbdccaf, type: 3}
+  ownerScope: 0
+  category: 2
+  elementalType: 3
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 4
+  requiredLevel: 1
+  primaryStat:
+    statType: 1
+    baseValue: 15
+    growthPerLevel: 3
+  grantedSkill: {fileID: 11400000, guid: 5dc013184639c7f4ca9599193ee1dbac, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

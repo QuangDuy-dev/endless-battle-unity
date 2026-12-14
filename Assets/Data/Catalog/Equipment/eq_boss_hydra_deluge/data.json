@@ -1,0 +1,60 @@
+{
+  "assetName": "Eq_BossHydraDeluge",
+  "equipmentId": "eq_boss_hydra_deluge",
+  "equipmentName": "Đại Hồng Thủy Cổ Xà",
+  "category": "Special",
+  "rarity": "Legendary",
+  "weight": 4,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Water",
+  "elements": [
+    "Water"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/orb3.png",
+  "description": "[Độc quyền Boss Ancient Hydra - Tuyệt Kỹ] 2 pha: Pha 1 sóng thần (120% MAtk), Pha 2 nổ độc vực sâu (140% MAtk) + gây Trúng Độc cộng dồn độc lập.",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossHydraDeluge",
+    "skillId": "eq_boss_hydra_deluge_skill",
+    "skillName": "Đại Hồng Thủy Cổ Xà",
+    "element": "Water",
+    "castDuration": 0.9,
+    "cooldownDuration": 30,
+    "hitCount": 2,
+    "targetFilterAsset": "Filter_FrontmostEnemy",
+    "deliveryAsset": "Delivery_OverheadDrop",
+    "visualAudioAsset": "VAB_BossHydraDeluge",
+    "impacts": [
+      {
+        "assetName": "Imp_BossHydraDeluge_H1",
+        "kind": "Damage",
+        "multiplier": 1.2,
+        "damageType": "Magic",
+        "element": "Water",
+        "onlyOnHitIndex": 0
+      },
+      {
+        "assetName": "Imp_BossHydraDeluge_H2",
+        "kind": "Damage",
+        "multiplier": 1.4,
+        "damageType": "Magic",
+        "element": "Water",
+        "onlyOnHitIndex": 1
+      },
+      {
+        "assetName": "Imp_BossHydraDeluge_Poi",
+        "kind": "IndependentDot",
+        "stateAsset": "Poison",
+        "duration": 0,
+        "magnitude": 0
+      }
+    ]
+  }
+}

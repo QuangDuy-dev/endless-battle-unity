@@ -2,6 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using EndlessBattle.Combat.Entities;
+using EndlessBattle.Core;
 using EndlessBattle.Core.Events;
 using EndlessBattle.UI.Windows;
 
@@ -24,8 +25,14 @@ namespace EndlessBattle.UI.HUD
         [SerializeField] private CastProgressBar castProgressBar;
         [SerializeField] private QueueViewerUI queueViewer;
 
+        [Header("Event Banner (Wave Clear / Loot / Revive)")]
+        [SerializeField] private GameObject statusBannerRoot;
+        [SerializeField] private TextMeshProUGUI statusBannerText;
+
         private CombatEntity boundHero;
         private bool hasSubWaveLabel;
+        private float statusBannerTimer;
+        private int lastGold;
 
         public CastProgressBar CastBar => castProgressBar;
         public QueueViewerUI QueueViewer => queueViewer;
@@ -35,13 +42,20 @@ namespace EndlessBattle.UI.HUD
         private void OnEnable()
         {
             CombatEventBus.WaveStarted += OnWaveStarted;
+            LocalizationManager.OnLanguageChanged += OnLanguageChanged;
         }
 
         private void OnDisable()
         {
             CombatEventBus.WaveStarted -= OnWaveStarted;
+            LocalizationManager.OnLanguageChanged -= OnLanguageChanged;
             UnbindHero();
             hasSubWaveLabel = false;
+        }
+
+        private void OnLanguageChanged()
+        {
+            UpdateGold(lastGold);
         }
 
         public void BindHero(CombatEntity hero)
@@ -110,9 +124,32 @@ namespace EndlessBattle.UI.HUD
 
         public void UpdateGold(int currentGold)
         {
+            lastGold = currentGold;
             if (goldText != null)
             {
-                goldText.text = $"Vàng: {currentGold:N0}";
+                string goldLabel = LocalizationManager.Get("hud.gold", "Vàng");
+                goldText.text = $"{goldLabel}: {currentGold:N0}";
+            }
+        }
+
+        public void ShowStatusBanner(string message, Color color, float duration = 2.0f)
+        {
+            if (statusBannerRoot == null || statusBannerText == null) return;
+            statusBannerText.text = message;
+            statusBannerText.color = color;
+            statusBannerRoot.SetActive(true);
+            statusBannerTimer = Mathf.Max(0.5f, duration);
+        }
+
+        private void Update()
+        {
+            if (statusBannerTimer > 0f)
+            {
+                statusBannerTimer -= Time.unscaledDeltaTime;
+                if (statusBannerTimer <= 0f && statusBannerRoot != null)
+                {
+                    statusBannerRoot.SetActive(false);
+                }
             }
         }
 

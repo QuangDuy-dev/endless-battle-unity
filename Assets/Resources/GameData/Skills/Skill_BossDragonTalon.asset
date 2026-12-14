@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_BossDragonTalon
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_boss_dragon_talon
+  skillName: "L\xF4i Tr\u1EA3o Qu\xE9t M\xE2y"
+  description: "Qu\xE9t tia s\xE9t 100% C\xF4ng Ph\xE9p + 20% Cho\xE1ng."
+  icon: {fileID: 21300000, guid: 89f4930b535fb09479ae9dd51914fc5d, type: 3}
+  category: 1
+  weight: 2
+  castDuration: 0.75
+  cooldownDuration: 5
+  hitCount: 1
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 3b97817d689ae864f80b34431489e719, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 61a17a574e7ac0548ad14f70e041695c, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: bffe5d3cfae971c4c8a8b9556e686b25, type: 2}
+  - {fileID: 11400000, guid: bc2f8a9fc516f3449a9c5b10559d3aeb, type: 2}
+  visualAudio: {fileID: 11400000, guid: 07d76cea3323b4d4190c7ab6bbd8b2c2, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

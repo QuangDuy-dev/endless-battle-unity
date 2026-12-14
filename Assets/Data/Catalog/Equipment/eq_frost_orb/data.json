@@ -1,0 +1,54 @@
+{
+  "assetName": "Eq_FrostOrb",
+  "equipmentId": "eq_frost_orb",
+  "equipmentName": "Cầu Băng Nổ Lan",
+  "description": "Mục tiêu: Kẻ địch gần nhất ở Ground/High + nổ lan các ô kề bên.\nĐòn đánh: 1 hit, gây 75% Công Phép và có 35% tỉ lệ Đóng Băng (1.2s).",
+  "category": "Ranged",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 2,
+  "requiredLevel": 1,
+  "primaryStatType": "MagicAttack",
+  "primaryBase": 29,
+  "primaryPerLevel": 5.2,
+  "iconPath": "Assets/Sprites/UI/Items/orb3.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_FrostOrbDmg",
+      "kind": "Damage",
+      "multiplier": 0.75,
+      "damageType": "Magic",
+      "element": "None"
+    },
+    {
+      "assetName": "Impact_FrostOrbFreeze",
+      "kind": "ApplyState",
+      "stateAsset": "State_Freeze",
+      "duration": 1.2,
+      "magnitude": 1,
+      "chance": 35,
+      "isPercentage": false
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_FrostOrbNova",
+    "skillId": "sk_frost_orb",
+    "skillName": "Băng Cầu Nổ Lan",
+    "description": "Gây 75% Công Phép nổ lan + 35% Đóng Băng 1.2s.",
+    "category": "Ranged",
+    "weight": 2,
+    "castDuration": 0.65,
+    "cooldown": 6,
+    "hitCount": 1,
+    "filterAsset": "Filter_GroundHighSplash",
+    "deliveryAsset": "Delivery_RadialBlast",
+    "impactAssets": [
+      "Impact_FrostOrbDmg",
+      "Impact_FrostOrbFreeze"
+    ],
+    "vabAsset": "VAB_FrostBurst",
+    "iconPath": "Assets/Sprites/UI/Items/orb3.png"
+  }
+}

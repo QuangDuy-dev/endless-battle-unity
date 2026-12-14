@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_BossGolemCore",
+  "equipmentId": "eq_boss_golem_core",
+  "equipmentName": "Lõi Hỏa Diệm",
+  "category": "Accessory",
+  "rarity": "Legendary",
+  "weight": 2,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Fire",
+  "elements": [
+    "Fire"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/orb2.png",
+  "description": "[Độc quyền Boss Magma Golem] Bùa chú cường hóa +20% PAtk & MAtk (6s) kèm giáp lửa 6% MaxHP.",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossGolemCore",
+    "skillId": "eq_boss_golem_core_skill",
+    "skillName": "Lõi Hỏa Diệm",
+    "element": "Fire",
+    "castDuration": 0.5,
+    "cooldownDuration": 12,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "visualAudioAsset": "VAB_BossGolemCore",
+    "impacts": [
+      {
+        "assetName": "Imp_BossGolemCore_Sh",
+        "kind": "ApplyState",
+        "stateAsset": "State_Shield",
+        "duration": 6,
+        "magnitude": 0.06,
+        "chance": 1,
+        "isPercentage": true
+      }
+    ]
+  }
+}

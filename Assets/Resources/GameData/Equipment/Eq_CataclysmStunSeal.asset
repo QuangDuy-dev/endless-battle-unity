@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_CataclysmStunSeal
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_cataclysm_stun_seal
+  equipmentName: "\u1EA4n Ch\u1EA5n Khung Th\u1EDDi Gian"
+  description: "[Trang b\u1ECB Hi\u1EBFm 3W] K\xEDch n\u1ED5 Impact Frame to\xE0n s\xE2n (80% MAtk) g\xE2y Cho\xE1ng 2.5s cho to\xE0n b\u1ED9 k\u1EBB \u0111\u1ECBch (kh\u1EF1ng + c\u1ED9ng +2.0s h\u1ED3i chi\xEAu v\u0169 kh\xED c\u1EE7a to\xE0n b\u1ED9 Boss & Qu\xE1i)."
+  icon: {fileID: 0}
+  ownerScope: 0
+  category: 2
+  elementalType: 4
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 3
+  requiredLevel: 1
+  primaryStat:
+    statType: 1
+    baseValue: 15
+    growthPerLevel: 3
+  grantedSkill: {fileID: 11400000, guid: 2459805bd0ecf244e8685a152007ab5f, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

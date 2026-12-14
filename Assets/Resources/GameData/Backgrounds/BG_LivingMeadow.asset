@@ -1,0 +1,195 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1b1b82565deca543ba67e8c40f98b3e, type: 3}
+  m_Name: BG_LivingMeadow
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.BackgroundThemeSO
+  themeId: bg_living_meadow
+  themeName: "Th\u1EA3o Nguy\xEAn S\u1ED1ng \u0110\u1ED9ng"
+  description: "N\u1EC1n th\u1EA3o nguy\xEAn 10 l\u1EDBp h\u1ED9i h\u1ECDa 464x396 @ PPU=16 chu\u1EA9n pixelcore WebGL2 v\u1EDBi m\xE2y 3D tr\xF4i, n\xFAi cliffFace, \u0111\u1ED3i c\u1ECF hoa d\u1EA1i, c\xE2y \u0111a s\u1EAFc treeTrunk+crownMass, c\u1ED1i xay gi\xF3 quay c\xE1nh, c\u1EA7u \u0111\xE1, gu\u1ED3ng n\u01B0\u1EDBc v\xE0 s\xF4ng ph\u1EA3n chi\u1EBFu reflectBand."
+  previewThumbnail: {fileID: 21300000, guid: d6575cca3d5c5a34c961c4bcd5c5cc7e, type: 3}
+  isVerified: 1
+  isDefaultTheme: 1
+  createdWithPixelcore: 1
+  cameraBackgroundColor: {r: 0.1764706, g: 0.4117647, b: 0.67058825, a: 1}
+  floorFillColor: {r: 0.18039216, g: 0.12941177, b: 0.09411765, a: 1}
+  floorFillSortingOrder: 0
+  layers:
+  - LayerName: Layer_00_SkyGolden
+    Sprite: {fileID: 21300000, guid: 16233c964e89faf44b0427344b9a373b, type: 3}
+    SortingOrder: -120
+    SpeedFactor: 0.02
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_01_DriftingClouds
+    Sprite: {fileID: 21300000, guid: 116e8d829e87d9644bf6e10d801dc158, type: 3}
+    SortingOrder: -110
+    SpeedFactor: 0.05
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0.22
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_02_FarMountains
+    Sprite: {fileID: 21300000, guid: 5a561862e665a0048bbdccbd4e0ff9ea, type: 3}
+    SortingOrder: -100
+    SpeedFactor: 0.1
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_03_RollingHills
+    Sprite: {fileID: 21300000, guid: 56b51e33c3788aa439cf3cf927c4a35a, type: 3}
+    SortingOrder: -90
+    SpeedFactor: 0.18
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_05_WindmillTower
+    Sprite: {fileID: 21300000, guid: d6575cca3d5c5a34c961c4bcd5c5cc7e, type: 3}
+    SortingOrder: -70
+    SpeedFactor: 0.34
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_06_MidTrees
+    Sprite: {fileID: 21300000, guid: 040815beaa8eb0c45bd287d381f5c6c8, type: 3}
+    SortingOrder: -60
+    SpeedFactor: 0.44
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0.04
+    SwayFrequency: 1.4
+  - LayerName: Layer_07_StoneBridge
+    Sprite: {fileID: 21300000, guid: 1a8335ea6eaae884ba173e4b5b5c60f7, type: 3}
+    SortingOrder: -50
+    SpeedFactor: 0.56
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_08_BrookWater
+    Sprite: {fileID: 21300000, guid: c7f917fb63f946844aa2ef19aa070cd7, type: 3}
+    SortingOrder: -40
+    SpeedFactor: 0.72
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0.16
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  - LayerName: Layer_09_Wildflowers
+    Sprite: {fileID: 21300000, guid: 3e6102d03382c3f48843310fbd4c67e4, type: 3}
+    SortingOrder: -25
+    SpeedFactor: 0.86
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0.02
+    SwayFrequency: 2.2
+  - LayerName: Layer_10_PlayMeadow
+    Sprite: {fileID: 21300000, guid: 5df8cab2448a7094caa2cd749b50689f, type: 3}
+    SortingOrder: -10
+    SpeedFactor: 0.96
+    BaseAlpha: 1
+    YOffset: 0
+    AmbientDriftSpeed: 0
+    SwayAmplitude: 0
+    SwayFrequency: 1.6
+  livingProps:
+  - PropName: WindmillSails_Main
+    MotionType: 0
+    Frames:
+    - {fileID: 21300000, guid: 433146d52e5fab244b2be79bd400b68f, type: 3}
+    SortingOrder: -65
+    LocalPosition: {x: 5.2, y: -0.3}
+    Scale: 0.92
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: 22
+    BobAmplitude: 0.12
+    BobFrequency: 2
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.34
+    WrapHalfWidth: 13.34
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.45
+  - PropName: Waterwheel_Main
+    MotionType: 0
+    Frames:
+    - {fileID: 21300000, guid: 6d03fc9703d4dd44d890fce4eeabf989, type: 3}
+    SortingOrder: -45
+    LocalPosition: {x: -6.7, y: -6.9}
+    Scale: 0.92
+    MoveSpeed: {x: 0.5, y: 0}
+    SpinSpeed: -28
+    BobAmplitude: 0.12
+    BobFrequency: 2
+    FrameInterval: 0.24
+    ParallaxSpeedFactor: 0.56
+    WrapHalfWidth: 13.34
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.45
+  - PropName: Butterfly_Gold
+    MotionType: 1
+    Frames:
+    - {fileID: 21300000, guid: c434a5bb4b10b6e4e8f27d3241ddcd7b, type: 3}
+    - {fileID: 21300000, guid: 6012ad661625a6645a90a1941c1ce887, type: 3}
+    SortingOrder: -15
+    LocalPosition: {x: -2.2, y: -5.8}
+    Scale: 1
+    MoveSpeed: {x: 0.65, y: 0}
+    SpinSpeed: 0
+    BobAmplitude: 0.28
+    BobFrequency: 2.8
+    FrameInterval: 0.14
+    ParallaxSpeedFactor: 0.72
+    WrapHalfWidth: 8
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.45
+  - PropName: Butterfly_Red
+    MotionType: 1
+    Frames:
+    - {fileID: 21300000, guid: a8cfdfd43f181d74da0799af0e65b272, type: 3}
+    - {fileID: 21300000, guid: d320102c4592b2a4282e67318ae20ea7, type: 3}
+    SortingOrder: -15
+    LocalPosition: {x: 2.4, y: -5.3}
+    Scale: 1
+    MoveSpeed: {x: -0.55, y: 0}
+    SpinSpeed: 0
+    BobAmplitude: 0.24
+    BobFrequency: 3.2
+    FrameInterval: 0.14
+    ParallaxSpeedFactor: 0.72
+    WrapHalfWidth: 8
+    FlipXWithDirection: 1
+    SwingAngle: 15
+    SwingPivotOffset: {x: 0, y: 0}
+    MinAlpha: 0.45
+  customBehaviorType: 
+  bgmClip: {fileID: 8300000, guid: 8dd9b78abb3763f40be2791aed8c3dcc, type: 3}
+  bgmVolume: 1
+  ambientClip: {fileID: 8300000, guid: 3050e2baadd5f3c4f9d3e1feed96c879, type: 3}
+  ambientVolume: 1

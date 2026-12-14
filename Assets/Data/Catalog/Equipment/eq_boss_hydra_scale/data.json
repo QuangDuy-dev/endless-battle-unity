@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_BossHydraScale",
+  "equipmentId": "eq_boss_hydra_scale",
+  "equipmentName": "Vảy Thủy Ngục",
+  "category": "Defense",
+  "rarity": "Legendary",
+  "weight": 2,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Water",
+  "elements": [
+    "Water"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/steel_chest.png",
+  "description": "[Độc quyền Boss Ancient Hydra] Giáp nước 9% MaxHP (5s) + Debuff làm chậm tốc độ hồi chiêu Hero.",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossHydraScale",
+    "skillId": "eq_boss_hydra_scale_skill",
+    "skillName": "Vảy Thủy Ngục",
+    "element": "Water",
+    "castDuration": 0.5,
+    "cooldownDuration": 7,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "visualAudioAsset": "VAB_BossHydraScale",
+    "impacts": [
+      {
+        "assetName": "Imp_BossHydraScale_Sh",
+        "kind": "ApplyState",
+        "stateAsset": "State_Shield",
+        "duration": 5,
+        "magnitude": 0.09,
+        "chance": 1,
+        "isPercentage": true
+      }
+    ]
+  }
+}

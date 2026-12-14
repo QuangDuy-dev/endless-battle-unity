@@ -1,0 +1,7347 @@
+fileFormatVersion: 2
+guid: f50626f320c77594c8fbfcff601aa8fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8437104699175406163
+    second: Layer_05_Mainsprings_0
+  - first:
+      213: 1011774395700926427
+    second: Layer_05_Mainsprings_1
+  - first:
+      213: 1344989462760453218
+    second: Layer_05_Mainsprings_2
+  - first:
+      213: -2887795232858847486
+    second: Layer_05_Mainsprings_3
+  - first:
+      213: -4493547198618826934
+    second: Layer_05_Mainsprings_4
+  - first:
+      213: 6987965772193042653
+    second: Layer_05_Mainsprings_5
+  - first:
+      213: 5519393867590945879
+    second: Layer_05_Mainsprings_6
+  - first:
+      213: -4412879286261062026
+    second: Layer_05_Mainsprings_7
+  - first:
+      213: 6739741941358265897
+    second: Layer_05_Mainsprings_8
+  - first:
+      213: 2073407553803972506
+    second: Layer_05_Mainsprings_9
+  - first:
+      213: -774600312947388021
+    second: Layer_05_Mainsprings_10
+  - first:
+      213: -8564658182637910120
+    second: Layer_05_Mainsprings_11
+  - first:
+      213: -222338484608752259
+    second: Layer_05_Mainsprings_12
+  - first:
+      213: 6776929272892133164
+    second: Layer_05_Mainsprings_13
+  - first:
+      213: 7195222024925133806
+    second: Layer_05_Mainsprings_14
+  - first:
+      213: 2734460907540293003
+    second: Layer_05_Mainsprings_15
+  - first:
+      213: 7515975969807794012
+    second: Layer_05_Mainsprings_16
+  - first:
+      213: 1474613237725729781
+    second: Layer_05_Mainsprings_17
+  - first:
+      213: -7470719400202088501
+    second: Layer_05_Mainsprings_18
+  - first:
+      213: -8222546069364224205
+    second: Layer_05_Mainsprings_19
+  - first:
+      213: -5096223141830553144
+    second: Layer_05_Mainsprings_20
+  - first:
+      213: 7622526525287648306
+    second: Layer_05_Mainsprings_21
+  - first:
+      213: 2794689290749013469
+    second: Layer_05_Mainsprings_22
+  - first:
+      213: -4733835948229981390
+    second: Layer_05_Mainsprings_23
+  - first:
+      213: 8174018814060284525
+    second: Layer_05_Mainsprings_24
+  - first:
+      213: 3400835663035300586
+    second: Layer_05_Mainsprings_25
+  - first:
+      213: -8262044676574583939
+    second: Layer_05_Mainsprings_26
+  - first:
+      213: -8817920484718270969
+    second: Layer_05_Mainsprings_27
+  - first:
+      213: -3162621252879963775
+    second: Layer_05_Mainsprings_28
+  - first:
+      213: 1523543302260542871
+    second: Layer_05_Mainsprings_29
+  - first:
+      213: 6864558578109973343
+    second: Layer_05_Mainsprings_30
+  - first:
+      213: -5846514195292389305
+    second: Layer_05_Mainsprings_31
+  - first:
+      213: -3043577409461276053
+    second: Layer_05_Mainsprings_32
+  - first:
+      213: -8133385472626579571
+    second: Layer_05_Mainsprings_33
+  - first:
+      213: -7938045101143255858
+    second: Layer_05_Mainsprings_34
+  - first:
+      213: 3273435531331006558
+    second: Layer_05_Mainsprings_35
+  - first:
+      213: 5362933493462687673
+    second: Layer_05_Mainsprings_36
+  - first:
+      213: -6423072836907248419
+    second: Layer_05_Mainsprings_37
+  - first:
+      213: 6495495041509502680
+    second: Layer_05_Mainsprings_38
+  - first:
+      213: -4472412705191383132
+    second: Layer_05_Mainsprings_39
+  - first:
+      213: -2993291948903917140
+    second: Layer_05_Mainsprings_40
+  - first:
+      213: -7289168302635058508
+    second: Layer_05_Mainsprings_41
+  - first:
+      213: -5211506481632511733
+    second: Layer_05_Mainsprings_42
+  - first:
+      213: 5551918450306412406
+    second: Layer_05_Mainsprings_43
+  - first:
+      213: 216480737230326861
+    second: Layer_05_Mainsprings_44
+  - first:
+      213: 3967518486325947163
+    second: Layer_05_Mainsprings_45
+  - first:
+      213: -891817002966521769
+    second: Layer_05_Mainsprings_46
+  - first:
+      213: -3484875665880737091
+    second: Layer_05_Mainsprings_47
+  - first:
+      213: -6159433787405283708
+    second: Layer_05_Mainsprings_48
+  - first:
+      213: 3925753126597744868
+    second: Layer_05_Mainsprings_49
+  - first:
+      213: -840299787475238170
+    second: Layer_05_Mainsprings_50
+  - first:
+      213: 1990760153428082260
+    second: Layer_05_Mainsprings_51
+  - first:
+      213: 5683080332020046690
+    second: Layer_05_Mainsprings_52
+  - first:
+      213: -2611971828229229352
+    second: Layer_05_Mainsprings_53
+  - first:
+      213: -2766227840135407802
+    second: Layer_05_Mainsprings_54
+  - first:
+      213: -7375964307049721963
+    second: Layer_05_Mainsprings_55
+  - first:
+      213: 4471469648173057208
+    second: Layer_05_Mainsprings_56
+  - first:
+      213: 2990526839453421301
+    second: Layer_05_Mainsprings_57
+  - first:
+      213: 7126924051854806813
+    second: Layer_05_Mainsprings_58
+  - first:
+      213: -7792708462314527675
+    second: Layer_05_Mainsprings_59
+  - first:
+      213: -2449582185994019955
+    second: Layer_05_Mainsprings_60
+  - first:
+      213: -8457122220776069964
+    second: Layer_05_Mainsprings_61
+  - first:
+      213: -3496205101062676614
+    second: Layer_05_Mainsprings_62
+  - first:
+      213: -6773081451752357132
+    second: Layer_05_Mainsprings_63
+  - first:
+      213: 2307288972761289893
+    second: Layer_05_Mainsprings_64
+  - first:
+      213: -7206018981173684205
+    second: Layer_05_Mainsprings_65
+  - first:
+      213: 6884327057487391673
+    second: Layer_05_Mainsprings_66
+  - first:
+      213: -7049260840914096992
+    second: Layer_05_Mainsprings_67
+  - first:
+      213: 6299884591895342954
+    second: Layer_05_Mainsprings_68
+  - first:
+      213: -583549926856808359
+    second: Layer_05_Mainsprings_69
+  - first:
+      213: 2137546505365911545
+    second: Layer_05_Mainsprings_70
+  - first:
+      213: -343369985551890498
+    second: Layer_05_Mainsprings_71
+  - first:
+      213: 2007154286258845666
+    second: Layer_05_Mainsprings_72
+  - first:
+      213: -6605679982205681588
+    second: Layer_05_Mainsprings_73
+  - first:
+      213: 1033344241849833412
+    second: Layer_05_Mainsprings_74
+  - first:
+      213: -2859504671775178821
+    second: Layer_05_Mainsprings_75
+  - first:
+      213: 1153007575768190693
+    second: Layer_05_Mainsprings_76
+  - first:
+      213: -5448019577452989705
+    second: Layer_05_Mainsprings_77
+  - first:
+      213: -424102783518246227
+    second: Layer_05_Mainsprings_78
+  - first:
+      213: 7570978316151796604
+    second: Layer_05_Mainsprings_79
+  - first:
+      213: 966346896609957262
+    second: Layer_05_Mainsprings_80
+  - first:
+      213: 7648259098201369711
+    second: Layer_05_Mainsprings_81
+  - first:
+      213: -8601912286436134991
+    second: Layer_05_Mainsprings_82
+  - first:
+      213: 5547710643606113538
+    second: Layer_05_Mainsprings_83
+  - first:
+      213: -6287763353835775861
+    second: Layer_05_Mainsprings_84
+  - first:
+      213: 8335626959074549088
+    second: Layer_05_Mainsprings_85
+  - first:
+      213: -9086820805941024073
+    second: Layer_05_Mainsprings_86
+  - first:
+      213: 5921680041866730570
+    second: Layer_05_Mainsprings_87
+  - first:
+      213: 4961371514241208014
+    second: Layer_05_Mainsprings_88
+  - first:
+      213: -2442794040924267205
+    second: Layer_05_Mainsprings_89
+  - first:
+      213: 718842243780396050
+    second: Layer_05_Mainsprings_90
+  - first:
+      213: -4082661759483863824
+    second: Layer_05_Mainsprings_91
+  - first:
+      213: 2782299428413642264
+    second: Layer_05_Mainsprings_92
+  - first:
+      213: 1571389604473114628
+    second: Layer_05_Mainsprings_93
+  - first:
+      213: -1418343041696214153
+    second: Layer_05_Mainsprings_94
+  - first:
+      213: 348777438531983738
+    second: Layer_05_Mainsprings_95
+  - first:
+      213: -4219039038515198560
+    second: Layer_05_Mainsprings_96
+  - first:
+      213: -2601662520664004864
+    second: Layer_05_Mainsprings_97
+  - first:
+      213: -6356013028327420449
+    second: Layer_05_Mainsprings_98
+  - first:
+      213: -175694962110023342
+    second: Layer_05_Mainsprings_99
+  - first:
+      213: 2070516161239387219
+    second: Layer_05_Mainsprings_100
+  - first:
+      213: -2445605719314899178
+    second: Layer_05_Mainsprings_101
+  - first:
+      213: -6591084661153863297
+    second: Layer_05_Mainsprings_102
+  - first:
+      213: 6028960893773108017
+    second: Layer_05_Mainsprings_103
+  - first:
+      213: 4378153850505379137
+    second: Layer_05_Mainsprings_104
+  - first:
+      213: 8102919000164968880
+    second: Layer_05_Mainsprings_105
+  - first:
+      213: 3132399423822736968
+    second: Layer_05_Mainsprings_106
+  - first:
+      213: -8586207737814248065
+    second: Layer_05_Mainsprings_107
+  - first:
+      213: 7554572641311982988
+    second: Layer_05_Mainsprings_108
+  - first:
+      213: -7532350844004070660
+    second: Layer_05_Mainsprings_109
+  - first:
+      213: -6651770998811353428
+    second: Layer_05_Mainsprings_110
+  - first:
+      213: 634952363219119222
+    second: Layer_05_Mainsprings_111
+  - first:
+      213: 7913224863952563918
+    second: Layer_05_Mainsprings_112
+  - first:
+      213: 1618073297357948222
+    second: Layer_05_Mainsprings_113
+  - first:
+      213: -6322434255660780230
+    second: Layer_05_Mainsprings_114
+  - first:
+      213: 9214172007205697767
+    second: Layer_05_Mainsprings_115
+  - first:
+      213: -5759708111157563667
+    second: Layer_05_Mainsprings_116
+  - first:
+      213: -1997719939300240064
+    second: Layer_05_Mainsprings_117
+  - first:
+      213: 3680661124003214452
+    second: Layer_05_Mainsprings_118
+  - first:
+      213: 8454042720772220040
+    second: Layer_05_Mainsprings_119
+  - first:
+      213: 37392437629470953
+    second: Layer_05_Mainsprings_120
+  - first:
+      213: 7792771512811934391
+    second: Layer_05_Mainsprings_121
+  - first:
+      213: 1612141347662764459
+    second: Layer_05_Mainsprings_122
+  - first:
+      213: -2716715083193685643
+    second: Layer_05_Mainsprings_123
+  - first:
+      213: -8817451183894380690
+    second: Layer_05_Mainsprings_124
+  - first:
+      213: -1087056588641585078
+    second: Layer_05_Mainsprings_125
+  - first:
+      213: 5837671651167682942
+    second: Layer_05_Mainsprings_126
+  - first:
+      213: -8601422738040406372
+    second: Layer_05_Mainsprings_127
+  - first:
+      213: -4524025106277008176
+    second: Layer_05_Mainsprings_128
+  - first:
+      213: -1530813981390787803
+    second: Layer_05_Mainsprings_129
+  - first:
+      213: 9211155847936667892
+    second: Layer_05_Mainsprings_130
+  - first:
+      213: -7193813258459861529
+    second: Layer_05_Mainsprings_131
+  - first:
+      213: 3496003753532870041
+    second: Layer_05_Mainsprings_132
+  - first:
+      213: 1865377043345743914
+    second: Layer_05_Mainsprings_133
+  - first:
+      213: -3992536327628588368
+    second: Layer_05_Mainsprings_134
+  - first:
+      213: -7904933645086123513
+    second: Layer_05_Mainsprings_135
+  - first:
+      213: 4788021141745104693
+    second: Layer_05_Mainsprings_136
+  - first:
+      213: -1654194813887904109
+    second: Layer_05_Mainsprings_137
+  - first:
+      213: -2853285756546535220
+    second: Layer_05_Mainsprings_138
+  - first:
+      213: 1952509350432304492
+    second: Layer_05_Mainsprings_139
+  - first:
+      213: 3895276823596291916
+    second: Layer_05_Mainsprings_140
+  - first:
+      213: -1351808116142510760
+    second: Layer_05_Mainsprings_141
+  - first:
+      213: -5132452860291694371
+    second: Layer_05_Mainsprings_142
+  - first:
+      213: 8053583395406273042
+    second: Layer_05_Mainsprings_143
+  - first:
+      213: -7014725506860284670
+    second: Layer_05_Mainsprings_144
+  - first:
+      213: -4367694224343966613
+    second: Layer_05_Mainsprings_145
+  - first:
+      213: -2700435351344881084
+    second: Layer_05_Mainsprings_146
+  - first:
+      213: 4513708773885590195
+    second: Layer_05_Mainsprings_147
+  - first:
+      213: 7286693272719102605
+    second: Layer_05_Mainsprings_148
+  - first:
+      213: 5180209363566880007
+    second: Layer_05_Mainsprings_149
+  - first:
+      213: -3089269884714695127
+    second: Layer_05_Mainsprings_150
+  - first:
+      213: 4789689071782942504
+    second: Layer_05_Mainsprings_151
+  - first:
+      213: -8621482373789306183
+    second: Layer_05_Mainsprings_152
+  - first:
+      213: 1294076813935294904
+    second: Layer_05_Mainsprings_153
+  - first:
+      213: -7067968558429968402
+    second: Layer_05_Mainsprings_154
+  - first:
+      213: 9066737040394946938
+    second: Layer_05_Mainsprings_155
+  - first:
+      213: 2240201006993994589
+    second: Layer_05_Mainsprings_156
+  - first:
+      213: 6422262309781819511
+    second: Layer_05_Mainsprings_157
+  - first:
+      213: 4027634094345449568
+    second: Layer_05_Mainsprings_158
+  - first:
+      213: -186971679728761127
+    second: Layer_05_Mainsprings_159
+  - first:
+      213: -2565375657666785173
+    second: Layer_05_Mainsprings_160
+  - first:
+      213: 6421036365718128780
+    second: Layer_05_Mainsprings_161
+  - first:
+      213: 8732033735856224953
+    second: Layer_05_Mainsprings_162
+  - first:
+      213: 6283669828620334536
+    second: Layer_05_Mainsprings_163
+  - first:
+      213: 7841652907203078032
+    second: Layer_05_Mainsprings_164
+  - first:
+      213: 5567180881632689626
+    second: Layer_05_Mainsprings_165
+  - first:
+      213: 7472243593886896009
+    second: Layer_05_Mainsprings_166
+  - first:
+      213: -7302082656287109491
+    second: Layer_05_Mainsprings_167
+  - first:
+      213: -3746882593680696035
+    second: Layer_05_Mainsprings_168
+  - first:
+      213: 8843021246953920504
+    second: Layer_05_Mainsprings_169
+  - first:
+      213: -867095704876361933
+    second: Layer_05_Mainsprings_170
+  - first:
+      213: -4523985802521501401
+    second: Layer_05_Mainsprings_171
+  - first:
+      213: -8247650609372177722
+    second: Layer_05_Mainsprings_172
+  - first:
+      213: -8541558480204499000
+    second: Layer_05_Mainsprings_173
+  - first:
+      213: 4609138346922417238
+    second: Layer_05_Mainsprings_174
+  - first:
+      213: -7973971404436215547
+    second: Layer_05_Mainsprings_175
+  - first:
+      213: -1107942131939344242
+    second: Layer_05_Mainsprings_176
+  - first:
+      213: -4455206041610982391
+    second: Layer_05_Mainsprings_177
+  - first:
+      213: 3629931685719931176
+    second: Layer_05_Mainsprings_178
+  - first:
+      213: 1599058629074157968
+    second: Layer_05_Mainsprings_179
+  - first:
+      213: -1881464924734725946
+    second: Layer_05_Mainsprings_180
+  - first:
+      213: 4457425056008679562
+    second: Layer_05_Mainsprings_181
+  - first:
+      213: -4172026029793381819
+    second: Layer_05_Mainsprings_182
+  - first:
+      213: 7768581377556963365
+    second: Layer_05_Mainsprings_183
+  - first:
+      213: 721590372271577882
+    second: Layer_05_Mainsprings_184
+  - first:
+      213: -6797178046400350742
+    second: Layer_05_Mainsprings_185
+  - first:
+      213: -1393792204332999534
+    second: Layer_05_Mainsprings_186
+  - first:
+      213: 3094885133330583417
+    second: Layer_05_Mainsprings_187
+  - first:
+      213: 4095069752231520238
+    second: Layer_05_Mainsprings_188
+  - first:
+      213: -6952896917483386775
+    second: Layer_05_Mainsprings_189
+  - first:
+      213: 1192347713435571705
+    second: Layer_05_Mainsprings_190
+  - first:
+      213: 6022188592741922836
+    second: Layer_05_Mainsprings_191
+  - first:
+      213: -7546191943529160633
+    second: Layer_05_Mainsprings_192
+  - first:
+      213: 6470685126538204884
+    second: Layer_05_Mainsprings_193
+  - first:
+      213: -8978475268292249124
+    second: Layer_05_Mainsprings_194
+  - first:
+      213: -7350209661473692790
+    second: Layer_05_Mainsprings_195
+  - first:
+      213: 1972908087938324684
+    second: Layer_05_Mainsprings_196
+  - first:
+      213: -2984895651686492885
+    second: Layer_05_Mainsprings_197
+  - first:
+      213: -8431921829417209722
+    second: Layer_05_Mainsprings_198
+  - first:
+      213: 6976350074832697272
+    second: Layer_05_Mainsprings_199
+  - first:
+      213: -4873245824436158861
+    second: Layer_05_Mainsprings_200
+  - first:
+      213: -7139762041348471712
+    second: Layer_05_Mainsprings_201
+  - first:
+      213: -450168820056438276
+    second: Layer_05_Mainsprings_202
+  - first:
+      213: 4824080234549320044
+    second: Layer_05_Mainsprings_203
+  - first:
+      213: -3541951863664989324
+    second: Layer_05_Mainsprings_204
+  - first:
+      213: 774973775861265872
+    second: Layer_05_Mainsprings_205
+  - first:
+      213: 8634962001950131373
+    second: Layer_05_Mainsprings_206
+  - first:
+      213: -683528922979466977
+    second: Layer_05_Mainsprings_207
+  - first:
+      213: -2307171243352245572
+    second: Layer_05_Mainsprings_208
+  - first:
+      213: -6410028564081756791
+    second: Layer_05_Mainsprings_209
+  - first:
+      213: 504618352062742750
+    second: Layer_05_Mainsprings_210
+  - first:
+      213: 6676793590176814319
+    second: Layer_05_Mainsprings_211
+  - first:
+      213: -677066499934789158
+    second: Layer_05_Mainsprings_212
+  - first:
+      213: 6197239876789523128
+    second: Layer_05_Mainsprings_213
+  - first:
+      213: -7505362225217168445
+    second: Layer_05_Mainsprings_214
+  - first:
+      213: -8322277467415941253
+    second: Layer_05_Mainsprings_215
+  - first:
+      213: -5580477928151150996
+    second: Layer_05_Mainsprings_216
+  - first:
+      213: -4188755082267776469
+    second: Layer_05_Mainsprings_217
+  - first:
+      213: 5173903507370711845
+    second: Layer_05_Mainsprings_218
+  - first:
+      213: 1477615738985389257
+    second: Layer_05_Mainsprings_219
+  - first:
+      213: -3188012576723536533
+    second: Layer_05_Mainsprings_220
+  - first:
+      213: 3413747802983161653
+    second: Layer_05_Mainsprings_221
+  - first:
+      213: -698695939660631415
+    second: Layer_05_Mainsprings_222
+  - first:
+      213: 6398662334352352962
+    second: Layer_05_Mainsprings_223
+  - first:
+      213: -8221353649294520274
+    second: Layer_05_Mainsprings_224
+  - first:
+      213: 3938259663576949999
+    second: Layer_05_Mainsprings_225
+  - first:
+      213: -7791509038043639728
+    second: Layer_05_Mainsprings_226
+  - first:
+      213: 7758316863017686447
+    second: Layer_05_Mainsprings_227
+  - first:
+      213: -2831876525057809059
+    second: Layer_05_Mainsprings_228
+  - first:
+      213: 7464129534255795264
+    second: Layer_05_Mainsprings_229
+  - first:
+      213: 6409235606708999552
+    second: Layer_05_Mainsprings_230
+  - first:
+      213: -8352810115326599998
+    second: Layer_05_Mainsprings_231
+  - first:
+      213: 5324743872524511529
+    second: Layer_05_Mainsprings_232
+  - first:
+      213: -8277381083218810020
+    second: Layer_05_Mainsprings_233
+  - first:
+      213: -87246695005498330
+    second: Layer_05_Mainsprings_234
+  - first:
+      213: 6141317511553509844
+    second: Layer_05_Mainsprings_235
+  - first:
+      213: 1886279674698013535
+    second: Layer_05_Mainsprings_236
+  - first:
+      213: -234944547125338885
+    second: Layer_05_Mainsprings_237
+  - first:
+      213: -4408231018304062875
+    second: Layer_05_Mainsprings_238
+  - first:
+      213: 558103285240319334
+    second: Layer_05_Mainsprings_239
+  - first:
+      213: -6242746364480032221
+    second: Layer_05_Mainsprings_240
+  - first:
+      213: -5839840017996495617
+    second: Layer_05_Mainsprings_241
+  - first:
+      213: -1716372139759631387
+    second: Layer_05_Mainsprings_242
+  - first:
+      213: -4402638404762887110
+    second: Layer_05_Mainsprings_243
+  - first:
+      213: 1192132810043461568
+    second: Layer_05_Mainsprings_244
+  - first:
+      213: -3440440328414590105
+    second: Layer_05_Mainsprings_245
+  - first:
+      213: 1863872848655688200
+    second: Layer_05_Mainsprings_246
+  - first:
+      213: -7475405031641146013
+    second: Layer_05_Mainsprings_247
+  - first:
+      213: -8823876811554464627
+    second: Layer_05_Mainsprings_248
+  - first:
+      213: 3698670702672047295
+    second: Layer_05_Mainsprings_249
+  - first:
+      213: 5374524378958455603
+    second: Layer_05_Mainsprings_250
+  - first:
+      213: -6176085748389634653
+    second: Layer_05_Mainsprings_251
+  - first:
+      213: 3070470042532145498
+    second: Layer_05_Mainsprings_252
+  - first:
+      213: -2417047015558981609
+    second: Layer_05_Mainsprings_253
+  - first:
+      213: 4166956391023792078
+    second: Layer_05_Mainsprings_254
+  - first:
+      213: 5313391104643915673
+    second: Layer_05_Mainsprings_255
+  - first:
+      213: 80573297020800399
+    second: Layer_05_Mainsprings_256
+  - first:
+      213: -2961744711243697464
+    second: Layer_05_Mainsprings_257
+  - first:
+      213: 8491014850010791756
+    second: Layer_05_Mainsprings_258
+  - first:
+      213: 6817832063987987651
+    second: Layer_05_Mainsprings_259
+  - first:
+      213: 4350890585237155197
+    second: Layer_05_Mainsprings_260
+  - first:
+      213: 9010300345554138618
+    second: Layer_05_Mainsprings_261
+  - first:
+      213: 285898631367855472
+    second: Layer_05_Mainsprings_262
+  - first:
+      213: 319484427625668861
+    second: Layer_05_Mainsprings_263
+  - first:
+      213: -1646558736249983302
+    second: Layer_05_Mainsprings_264
+  - first:
+      213: -1845131774873272900
+    second: Layer_05_Mainsprings_265
+  - first:
+      213: -8211665054455180050
+    second: Layer_05_Mainsprings_266
+  - first:
+      213: -5303022654269708585
+    second: Layer_05_Mainsprings_267
+  - first:
+      213: 1180469843608936603
+    second: Layer_05_Mainsprings_268
+  - first:
+      213: -7878674219888220198
+    second: Layer_05_Mainsprings_269
+  - first:
+      213: 8433990945834444873
+    second: Layer_05_Mainsprings_270
+  - first:
+      213: -5949570985742227283
+    second: Layer_05_Mainsprings_271
+  - first:
+      213: 2753087900005832490
+    second: Layer_05_Mainsprings_272
+  - first:
+      213: 7039016398760729265
+    second: Layer_05_Mainsprings_273
+  - first:
+      213: 476445682883676209
+    second: Layer_05_Mainsprings_274
+  - first:
+      213: -921792545005177124
+    second: Layer_05_Mainsprings_275
+  - first:
+      213: -6904709590583623501
+    second: Layer_05_Mainsprings_276
+  - first:
+      213: -3079318158187151853
+    second: Layer_05_Mainsprings_277
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_0
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 417
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5fed05af169ea80800000000000000
+      internalID: -8437104699175406163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_1
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 411
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7d698c37b8a0e00800000000000000
+      internalID: 1011774395700926427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_2
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 417
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264fa725acc5aa210800000000000000
+      internalID: 1344989462760453218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_3
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 411
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207c161398d7ce7d0800000000000000
+      internalID: -2887795232858847486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_4
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 417
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a478fd471a6b3a1c0800000000000000
+      internalID: -4493547198618826934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_5
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 411
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0972298dd3af060800000000000000
+      internalID: 6987965772193042653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_6
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 417
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c4a35ca73d89c40800000000000000
+      internalID: 5519393867590945879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_7
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 411
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676eab96bad42c2c0800000000000000
+      internalID: -4412879286261062026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_8
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 405
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9260674469f588d50800000000000000
+      internalID: 6739741941358265897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_9
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 399
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fe81f4f2936cc10800000000000000
+      internalID: 2073407553803972506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_10
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 405
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b815ddf8e111045f0800000000000000
+      internalID: -774600312947388021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_11
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 399
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8978939a2c8342980800000000000000
+      internalID: -8564658182637910120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_12
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 405
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d752ff483581aecf0800000000000000
+      internalID: -222338484608752259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_13
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 399
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f8eaa944d7c0e50800000000000000
+      internalID: 6776929272892133164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_14
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 405
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebbabb4f409ad360800000000000000
+      internalID: 7195222024925133806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_15
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 399
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85a12625b1c2f520800000000000000
+      internalID: 2734460907540293003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_16
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 393
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ff3ccb25c1e4860800000000000000
+      internalID: 7515975969807794012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_17
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 387
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f31bb74de0e67410800000000000000
+      internalID: 1474613237725729781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_18
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 393
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfc55e794ca25890800000000000000
+      internalID: -7470719400202088501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_19
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 387
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33fc2423ae5a3ed80800000000000000
+      internalID: -8222546069364224205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_20
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 393
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1901fad049649b0800000000000000
+      internalID: -5096223141830553144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_21
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 387
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c43c62d77a8c960800000000000000
+      internalID: 7622526525287648306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_22
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 393
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dddeea06a1bb8c620800000000000000
+      internalID: 2794689290749013469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_23
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 387
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b07c839490e4eb0800000000000000
+      internalID: -4733835948229981390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_24
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 381
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a4c67bdc2ff6170800000000000000
+      internalID: 8174018814060284525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_25
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 375
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeaf2b26402323f20800000000000000
+      internalID: 3400835663035300586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_26
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 381
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d736d5e0422575d80800000000000000
+      internalID: -8262044676574583939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_27
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 375
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7062abad90470a580800000000000000
+      internalID: -8817920484718270969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_28
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 381
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1892dfe0abc1c14d0800000000000000
+      internalID: -3162621252879963775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_29
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 375
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d4a23bf86b42510800000000000000
+      internalID: 1523543302260542871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_30
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 381
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f530b1428afc34f50800000000000000
+      internalID: 6864558578109973343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_31
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 375
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7408157c0520ddea0800000000000000
+      internalID: -5846514195292389305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_32
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 369
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6238aeb87a03c5d0800000000000000
+      internalID: -3043577409461276053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_33
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 363
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8725c25109602f80800000000000000
+      internalID: -8133385472626579571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_34
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 369
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4935fb90666d190800000000000000
+      internalID: -7938045101143255858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_35
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 363
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e507028b5449d6d20800000000000000
+      internalID: 3273435531331006558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_36
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 369
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf53e72997fc6a40800000000000000
+      internalID: 5362933493462687673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_37
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 363
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4dea52949acd6a0800000000000000
+      internalID: -6423072836907248419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_38
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 369
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de2c7d5352a42a50800000000000000
+      internalID: 6495495041509502680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_39
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 363
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4afaf1a275ccee1c0800000000000000
+      internalID: -4472412705191383132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_40
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 357
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca99b84e4d0b576d0800000000000000
+      internalID: -2993291948903917140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_41
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba76656c0ca7da90800000000000000
+      internalID: -7289168302635058508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_42
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 357
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09f5a977720da7b0800000000000000
+      internalID: -5211506481632511733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_43
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f637c4a606c0d40800000000000000
+      internalID: 5551918450306412406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_44
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 357
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c04536518110300800000000000000
+      internalID: 216480737230326861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_45
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1be041ea057f0730800000000000000
+      internalID: 3967518486325947163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_46
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 357
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758e68d2921af93f0800000000000000
+      internalID: -891817002966521769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_47
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba96c8ab0c33afc0800000000000000
+      internalID: -3484875665880737091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_48
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 345
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e4b2cba9b458aa0800000000000000
+      internalID: -6159433787405283708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_49
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8dcba4ba31b7630800000000000000
+      internalID: 3925753126597744868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_50
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 345
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2c3be9bc7a654f0800000000000000
+      internalID: -840299787475238170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_51
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e3512efc990ab10800000000000000
+      internalID: 1990760153428082260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_52
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 345
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b5014a37b5ede40800000000000000
+      internalID: 5683080332020046690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_53
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4b117067960cbd0800000000000000
+      internalID: -2611971828229229352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_54
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 345
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647deec7f626c99d0800000000000000
+      internalID: -2766227840135407802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_55
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f4752da8f43a990800000000000000
+      internalID: -7375964307049721963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_56
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 333
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4cb4344f9dd0e30800000000000000
+      internalID: 4471469648173057208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_57
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe84e4e05c708920800000000000000
+      internalID: 2990526839453421301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_58
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 333
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f4ef34aabe7e260800000000000000
+      internalID: 7126924051854806813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_59
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544ef89e0fcbad390800000000000000
+      internalID: -7792708462314527675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_60
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 333
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b93b3faf5510ed0800000000000000
+      internalID: -2449582185994019955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_61
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b46490e52442aa80800000000000000
+      internalID: -8457122220776069964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_62
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 333
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f1049fbfbfa7fc0800000000000000
+      internalID: -3496205101062676614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_63
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f283811e4e2102a0800000000000000
+      internalID: -6773081451752357132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_64
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 321
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4dc9f9813250020800000000000000
+      internalID: 2307288972761289893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_65
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3189b6e6ae31ffb90800000000000000
+      internalID: -7206018981173684205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_66
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 321
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb652bebfa0a8f50800000000000000
+      internalID: 6884327057487391673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_67
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac6e302d9efb2e90800000000000000
+      internalID: -7049260840914096992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_68
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 321
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fe0e978afad6750800000000000000
+      internalID: 6299884591895342954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_69
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958aefcee60d6e7f0800000000000000
+      internalID: -583549926856808359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_70
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 321
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7763fa8371aad10800000000000000
+      internalID: 2137546505365911545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_71
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb706a041da1c3bf0800000000000000
+      internalID: -343369985551890498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_72
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 309
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e77cd16038dadb10800000000000000
+      internalID: 2007154286258845666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_73
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40c8b8fd09e354a0800000000000000
+      internalID: -6605679982205681588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_74
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 309
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c79722fc1d275e00800000000000000
+      internalID: 1033344241849833412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_75
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf354db6aff058d0800000000000000
+      internalID: -2859504671775178821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_76
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 309
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee4ff0084e400010800000000000000
+      internalID: 1153007575768190693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_77
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f27a842f0fb464b0800000000000000
+      internalID: -5448019577452989705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_78
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 309
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daaf320f3c84d1af0800000000000000
+      internalID: -424102783518246227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_79
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73b9607aa4811960800000000000000
+      internalID: 7570978316151796604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_80
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 297
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85dc3ee167296d00800000000000000
+      internalID: 966346896609957262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_81
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c217aa023142a60800000000000000
+      internalID: 7648259098201369711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_82
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 297
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfe7e1b95edf9880800000000000000
+      internalID: -8601912286436134991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_83
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20dcbc4ff6d6dfc40800000000000000
+      internalID: 5547710643606113538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_84
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 297
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8856ee2b806db8a0800000000000000
+      internalID: -6287763353835775861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_85
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ddec32e881ea370800000000000000
+      internalID: 8335626959074549088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_86
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 297
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7baa14cfe9025e180800000000000000
+      internalID: -9086820805941024073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_87
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c9cf8af980e2250800000000000000
+      internalID: 5921680041866730570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_88
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 285
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecec6111b155ad440800000000000000
+      internalID: 4961371514241208014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_89
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 279
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d944323c3791ed0800000000000000
+      internalID: -2442794040924267205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_90
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 285
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214431e4637d9f900800000000000000
+      internalID: 718842243780396050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_91
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 279
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc94e7b2c87757c0800000000000000
+      internalID: -4082661759483863824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_92
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 285
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8161e51c696bc9620800000000000000
+      internalID: 2782299428413642264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_93
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 279
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4009c5a0582bec510800000000000000
+      internalID: 1571389604473114628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_94
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 285
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773dc0ea488015ce0800000000000000
+      internalID: -1418343041696214153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_95
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 279
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a799e518b3b17d400800000000000000
+      internalID: 348777438531983738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_96
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 273
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5cbcf0956f275c0800000000000000
+      internalID: -4219039038515198560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_97
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 267
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007ef5eb8b905ebd0800000000000000
+      internalID: -2601662520664004864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_98
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 273
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd0aca83d7eac7a0800000000000000
+      internalID: -6356013028327420449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_99
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 267
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2593b92ec5ecf8df0800000000000000
+      internalID: -175694962110023342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_100
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 273
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c01648a73fbbc10800000000000000
+      internalID: 2070516161239387219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_101
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 267
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f529f3e867f0ed0800000000000000
+      internalID: -2445605719314899178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_102
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 273
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79e567fb63c784a0800000000000000
+      internalID: -6591084661153863297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_103
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 267
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13351167dfb2ba350800000000000000
+      internalID: 6028960893773108017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_104
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 261
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14db1670bb352cc30800000000000000
+      internalID: 4378153850505379137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_105
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 255
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9a89846e9537070800000000000000
+      internalID: 8102919000164968880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_106
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 261
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ea7970ea4887b20800000000000000
+      internalID: 3132399423822736968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_107
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 255
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f751fdbdd89a7d880800000000000000
+      internalID: -8586207737814248065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_108
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 261
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85094b9acb37d860800000000000000
+      internalID: 7554572641311982988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_109
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 255
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa0683c0d6b77790800000000000000
+      internalID: -7532350844004070660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_110
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 261
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae9a98e48920b3a0800000000000000
+      internalID: -6651770998811353428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_111
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 255
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c68fa6fcdcfc800800000000000000
+      internalID: 634952363219119222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_112
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 249
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece6ea3761c61dd60800000000000000
+      internalID: 7913224863952563918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_113
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 243
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35c09d471d847610800000000000000
+      internalID: 1618073297357948222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_114
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 249
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35f39bca833248a0800000000000000
+      internalID: -6322434255660780230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_115
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 243
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8f7dc2f905fdf70800000000000000
+      internalID: 9214172007205697767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_116
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 249
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee64883df76110b0800000000000000
+      internalID: -5759708111157563667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_117
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 243
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0455b41bc4ca644e0800000000000000
+      internalID: -1997719939300240064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_118
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 249
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4743dc29ac5541330800000000000000
+      internalID: 3680661124003214452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_119
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 243
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884ea97201bc25570800000000000000
+      internalID: 8454042720772220040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_120
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 237
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8c0325938d48000800000000000000
+      internalID: 37392437629470953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_121
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 231
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b250fc276c752c60800000000000000
+      internalID: 7792771512811934391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_122
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 237
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba99823a30a7f5610800000000000000
+      internalID: 1612141347662764459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_123
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 231
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5796b4e860a4c4ad0800000000000000
+      internalID: -2716715083193685643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_124
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 237
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fb0a77dde12a580800000000000000
+      internalID: -8817451183894380690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_125
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 231
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a483547cacff9e0f0800000000000000
+      internalID: -1087056588641585078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_126
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 237
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71c73bff63930150800000000000000
+      internalID: 5837671651167682942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_127
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 231
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e3220979b91a880800000000000000
+      internalID: -8601422738040406372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_128
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 225
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcf869922f6731c0800000000000000
+      internalID: -4524025106277008176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_129
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 219
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b20066bc471cae0800000000000000
+      internalID: -1530813981390787803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_130
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 225
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0f60fd07994df70800000000000000
+      internalID: 9211155847936667892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_131
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 219
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed2105b4f07a2c90800000000000000
+      internalID: -7193813258459861529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_132
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 225
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d42c624ec448030800000000000000
+      internalID: 3496003753532870041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_133
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 219
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20aac8a98623e910800000000000000
+      internalID: 1865377043345743914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_134
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 225
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bafad60d59a798c0800000000000000
+      internalID: -3992536327628588368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_135
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 219
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a9b9f5bb80c4290800000000000000
+      internalID: -7904933645086123513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_136
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 213
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537f6c24cd7727240800000000000000
+      internalID: 4788021141745104693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_137
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 207
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3960be0c49e1b09e0800000000000000
+      internalID: -1654194813887904109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_138
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 213
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0bc56c8b71768d0800000000000000
+      internalID: -2853285756546535220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_139
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 207
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d652dc8e4b81b10800000000000000
+      internalID: 1952509350432304492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_140
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 213
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47d44c02adce0630800000000000000
+      internalID: 3895276823596291916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_141
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 207
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85de5d83ea96d3de0800000000000000
+      internalID: -1351808116142510760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_142
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 213
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd040e3015dd5c8b0800000000000000
+      internalID: -5132452860291694371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_143
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 207
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21adc2cad6314cf60800000000000000
+      internalID: 8053583395406273042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_144
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 201
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20588be2150b6ae90800000000000000
+      internalID: -7014725506860284670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_145
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 195
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cd3767e35d263c0800000000000000
+      internalID: -4367694224343966613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_146
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 201
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4426e200b50268ad0800000000000000
+      internalID: -2700435351344881084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_147
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 195
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bab307173ae3ae30800000000000000
+      internalID: 4513708773885590195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_148
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 201
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8296abcce88f1560800000000000000
+      internalID: 7286693272719102605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_149
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 195
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7056e8168fcc3e740800000000000000
+      internalID: 5180209363566880007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_150
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 201
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926c4425865b025d0800000000000000
+      internalID: -3089269884714695127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_151
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 195
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827513c75d4687240800000000000000
+      internalID: 4789689071782942504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_152
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 189
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b23ff8a5775a5880800000000000000
+      internalID: -8621482373789306183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_153
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 187
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9bea6810c75f110800000000000000
+      internalID: 1294076813935294904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_154
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 191
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7e6273b0889ed90800000000000000
+      internalID: -7067968558429968402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_155
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 193
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a790e94fc4583dd70800000000000000
+      internalID: 9066737040394946938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_156
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 193
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53795f52fac61f10800000000000000
+      internalID: 2240201006993994589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_157
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 191
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770dcec4b85702950800000000000000
+      internalID: 6422262309781819511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_158
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 187
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06076b69ed705e730800000000000000
+      internalID: 4027634094345449568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_159
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 189
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d685b67f3eb76df0800000000000000
+      internalID: -186971679728761127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_160
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 189
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6056596e64f56cd0800000000000000
+      internalID: -2565375657666785173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_161
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 187
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c888e74fd8a1c1950800000000000000
+      internalID: 6421036365718128780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_162
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 191
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9baff602b6a6e2970800000000000000
+      internalID: 8732033735856224953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_163
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 193
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c531c4ba64143750800000000000000
+      internalID: 6283669828620334536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_164
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 193
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097afb1b5c523dc60800000000000000
+      internalID: 7841652907203078032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_165
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 191
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addff020489924d40800000000000000
+      internalID: 5567180881632689626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_166
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 187
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f01d085fdb2b760800000000000000
+      internalID: 7472243593886896009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_167
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 189
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e477f138ac9aa90800000000000000
+      internalID: -7302082656287109491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_168
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 183
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d51940226600cc0800000000000000
+      internalID: -3746882593680696035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_169
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 179
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f79be5c8f8b8ba70800000000000000
+      internalID: 8843021246953920504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_170
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 173
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337d39cec0577f3f0800000000000000
+      internalID: -867095704876361933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_171
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 185
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721abc7b1e29731c0800000000000000
+      internalID: -4523985802521501401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_172
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 185
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca56dcf7757a8d80800000000000000
+      internalID: -8247650609372177722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_173
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 173
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c77f2f31d9467980800000000000000
+      internalID: -8541558480204499000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_174
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 179
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c11f008e2f6ff30800000000000000
+      internalID: 4609138346922417238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_175
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 183
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509e47d6143c65190800000000000000
+      internalID: -7973971404436215547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_176
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 183
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80011a408ccf90f0800000000000000
+      internalID: -1107942131939344242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_177
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 179
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c6a98b5bdeb22c0800000000000000
+      internalID: -4455206041610982391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_178
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 173
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829754ec2ab106230800000000000000
+      internalID: 3629931685719931176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_179
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 185
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0910df8d95ff03610800000000000000
+      internalID: 1599058629074157968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_180
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 185
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c064df8e91b3e5e0800000000000000
+      internalID: -1881464924734725946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_181
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 173
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80b254d874fbdd30800000000000000
+      internalID: 4457425056008679562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_182
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 179
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5427b742e6cf916c0800000000000000
+      internalID: -4172026029793381819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_183
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 183
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5206ff96a9b8fcb60800000000000000
+      internalID: 7768581377556963365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_184
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 177
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bd694de9a930a00800000000000000
+      internalID: 721590372271577882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_185
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 171
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5393d64929ba1a0800000000000000
+      internalID: -6797178046400350742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_186
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 173
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29cd502ff5148ace0800000000000000
+      internalID: -1393792204332999534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_187
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 139
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f8ec0a1ad33fa20800000000000000
+      internalID: 3094885133330583417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_188
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 173
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7e4383e3c94d830800000000000000
+      internalID: 4095069752231520238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_189
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 177
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9688e717719528f90800000000000000
+      internalID: -6952896917483386775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_190
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 171
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f593149de11c8010800000000000000
+      internalID: 1192347713435571705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_191
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 177
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418bac04e9c139350800000000000000
+      internalID: 6022188592741922836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_192
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 171
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740a707a86a864790800000000000000
+      internalID: -7546191943529160633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_193
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 173
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d696b4e6dd7cc950800000000000000
+      internalID: 6470685126538204884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_194
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 139
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd97fc0405c066380800000000000000
+      internalID: -8978475268292249124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_195
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 173
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a836737814fcef990800000000000000
+      internalID: -7350209661473692790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_196
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 177
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc81f0cf37d216b10800000000000000
+      internalID: 1972908087938324684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_197
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 171
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b255e9d28358396d0800000000000000
+      internalID: -2984895651686492885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_198
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 165
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680b9b735cbcbfa80800000000000000
+      internalID: -8431921829417209722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_199
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 159
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b73c274e69f0d060800000000000000
+      internalID: 6976350074832697272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_200
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37eb3530eb0ce5cb0800000000000000
+      internalID: -4873245824436158861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_201
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 159
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0644b9060487aec90800000000000000
+      internalID: -7139762041348471712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_202
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 149
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9449fd7dda0c9f0800000000000000
+      internalID: -450168820056438276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_203
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 165
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c699b4c0a6392f240800000000000000
+      internalID: 4824080234549320044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_204
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 149
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b27bacb8578dec0800000000000000
+      internalID: -3541951863664989324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_205
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 165
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5347c0b8241ca00800000000000000
+      internalID: 774973775861265872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_206
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 149
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4cb37d03c85d770800000000000000
+      internalID: 8634962001950131373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_207
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 159
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f118a18e01e9386f0800000000000000
+      internalID: -683528922979466977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_208
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 149
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba3ef36af74bffd0800000000000000
+      internalID: -2307171243352245572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_209
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 165
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985bcc59bf00b07a0800000000000000
+      internalID: -6410028564081756791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_210
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 159
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0c7d5b7b3c00700800000000000000
+      internalID: 504618352062742750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_211
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe41815256cb8ac50800000000000000
+      internalID: 6676793590176814319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_212
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 165
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1e1160b939a96f0800000000000000
+      internalID: -677066499934789158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_213
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 159
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2dce365d4010650800000000000000
+      internalID: 6197239876789523128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_214
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb9b4f32d897d790800000000000000
+      internalID: -7505362225217168445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_215
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 159
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f6f689cb4518c80800000000000000
+      internalID: -8322277467415941253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_216
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 149
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e84a714e82e82b0800000000000000
+      internalID: -5580477928151150996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_217
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 165
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a2156127d8ed5c0800000000000000
+      internalID: -4188755082267776469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_218
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 149
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b9af2d3d56dc740800000000000000
+      internalID: 5173903507370711845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_219
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 165
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc10c49fab818410800000000000000
+      internalID: 1477615738985389257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_220
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 149
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b657ae8c377e1c3d0800000000000000
+      internalID: -3188012576723536533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_221
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 159
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fd49d3a81106f20800000000000000
+      internalID: 3413747802983161653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_222
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 149
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9823586aebbbd46f0800000000000000
+      internalID: -698695939660631415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_223
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 165
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c66eb4dd7d9cc850800000000000000
+      internalID: 6398662334352352962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_224
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 159
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2050f02a62e7ed80800000000000000
+      internalID: -8221353649294520274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_225
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4e0c85c4287a630800000000000000
+      internalID: 3938259663576949999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_226
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 147
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050d923afcffed390800000000000000
+      internalID: -7791509038043639728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_227
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 141
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa59713e4141bab60800000000000000
+      internalID: 7758316863017686447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_228
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 143
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55692ced4723b8d0800000000000000
+      internalID: -2831876525057809059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_229
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 133
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c81d6c34ae59760800000000000000
+      internalID: 7464129534255795264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_230
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 133
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085dca3a3dd22f850800000000000000
+      internalID: 6409235606708999552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_231
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 143
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc1ba7847bd41c80800000000000000
+      internalID: -8352810115326599998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_232
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 147
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929e2c1275a45e940800000000000000
+      internalID: 5324743872524511529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_233
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 141
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b6430a2c5d02d80800000000000000
+      internalID: -8277381083218810020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_234
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 147
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624de58d7990acef0800000000000000
+      internalID: -87246695005498330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_235
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 141
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d968091db75a3550800000000000000
+      internalID: 6141317511553509844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_236
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 143
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b1a65ce596d2a10800000000000000
+      internalID: 1886279674698013535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_237
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 133
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcddaedd2f4dbcf0800000000000000
+      internalID: -234944547125338885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_238
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 133
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ab022ae31d2d2c0800000000000000
+      internalID: -4408231018304062875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_239
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 143
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d4ab02bf7ceb700800000000000000
+      internalID: 558103285240319334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_240
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 147
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3227e4ac14f4d59a0800000000000000
+      internalID: -6242746364480032221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_241
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 141
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff44536c178b4fea0800000000000000
+      internalID: -5839840017996495617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_242
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 135
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e30043f1a83e28e0800000000000000
+      internalID: -1716372139759631387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_243
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 137
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c9d9172bfa6e2c0800000000000000
+      internalID: -4402638404762887110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_244
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 131
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf8abb797e4b8010800000000000000
+      internalID: 1192132810043461568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_245
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 131
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b8be1efb91140d0800000000000000
+      internalID: -3440440328414590105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_246
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 137
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8022e9a0b7ecdd910800000000000000
+      internalID: 1863872848655688200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_247
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 135
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d9cd8eab6024890800000000000000
+      internalID: -7475405031641146013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_248
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 135
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c5d717aca4b8580800000000000000
+      internalID: -8823876811554464627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_249
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 137
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc69ed5861545330800000000000000
+      internalID: 3698670702672047295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_250
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 131
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333ee7c7275269a40800000000000000
+      internalID: 5374524378958455603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_251
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 131
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad12e0fbb22a4aa0800000000000000
+      internalID: -6176085748389634653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_252
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 137
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a596b925c308c9a20800000000000000
+      internalID: 3070470042532145498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_253
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 135
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7185030ab8ce47ed0800000000000000
+      internalID: -2417047015558981609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_254
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 129
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf448992c004d930800000000000000
+      internalID: 4166956391023792078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_255
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 123
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f5501ee05fcb940800000000000000
+      internalID: 5313391104643915673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_256
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 129
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d8e4b9cf04e1100800000000000000
+      internalID: 80573297020800399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_257
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 125
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c27dea80e4c5e6d0800000000000000
+      internalID: -2961744711243697464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_258
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 123
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fb57dc40526d570800000000000000
+      internalID: 8491014850010791756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_259
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 123
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4b548c32ecd9e50800000000000000
+      internalID: 6817832063987987651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_260
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 125
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7de6ad6fe7716c30800000000000000
+      internalID: 4350890585237155197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_261
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 129
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af57558fc640b0d70800000000000000
+      internalID: 9010300345554138618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_262
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 129
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d837c5a47b7f300800000000000000
+      internalID: 285898631367855472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_263
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 123
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0a5ebe4690f6400800000000000000
+      internalID: 319484427625668861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_264
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 129
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abee000ad8f3629e0800000000000000
+      internalID: -1646558736249983302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_265
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 123
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd74ea3d66c466e0800000000000000
+      internalID: -1845131774873272900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_266
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 129
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4d5b6e32e4a0e80800000000000000
+      internalID: -8211665054455180050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_267
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 125
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6a7681ef0e766b0800000000000000
+      internalID: -5303022654269708585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_268
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 123
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b902f50811fd16010800000000000000
+      internalID: 1180469843608936603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_269
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 123
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7e88e3a8359a290800000000000000
+      internalID: -7878674219888220198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_270
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 125
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948a25d741e8b0570800000000000000
+      internalID: 8433990945834444873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_271
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 129
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da82ddce5b0ee6da0800000000000000
+      internalID: -5949570985742227283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_272
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 129
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27164bcbdee43620800000000000000
+      internalID: 2753087900005832490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_273
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 123
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba5840de1c9fa160800000000000000
+      internalID: 7039016398760729265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_274
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 95
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138cc0303dcac9600800000000000000
+      internalID: 476445682883676209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_275
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 95
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6fc5e60922533f0800000000000000
+      internalID: -921792545005177124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_276
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 95
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0c708c53b8d20a0800000000000000
+      internalID: -6904709590583623501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_05_Mainsprings_277
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 95
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e38d633701445d0800000000000000
+      internalID: -3079318158187151853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Layer_05_Mainsprings_0: -8437104699175406163
+      Layer_05_Mainsprings_1: 1011774395700926427
+      Layer_05_Mainsprings_10: -774600312947388021
+      Layer_05_Mainsprings_100: 2070516161239387219
+      Layer_05_Mainsprings_101: -2445605719314899178
+      Layer_05_Mainsprings_102: -6591084661153863297
+      Layer_05_Mainsprings_103: 6028960893773108017
+      Layer_05_Mainsprings_104: 4378153850505379137
+      Layer_05_Mainsprings_105: 8102919000164968880
+      Layer_05_Mainsprings_106: 3132399423822736968
+      Layer_05_Mainsprings_107: -8586207737814248065
+      Layer_05_Mainsprings_108: 7554572641311982988
+      Layer_05_Mainsprings_109: -7532350844004070660
+      Layer_05_Mainsprings_11: -8564658182637910120
+      Layer_05_Mainsprings_110: -6651770998811353428
+      Layer_05_Mainsprings_111: 634952363219119222
+      Layer_05_Mainsprings_112: 7913224863952563918
+      Layer_05_Mainsprings_113: 1618073297357948222
+      Layer_05_Mainsprings_114: -6322434255660780230
+      Layer_05_Mainsprings_115: 9214172007205697767
+      Layer_05_Mainsprings_116: -5759708111157563667
+      Layer_05_Mainsprings_117: -1997719939300240064
+      Layer_05_Mainsprings_118: 3680661124003214452
+      Layer_05_Mainsprings_119: 8454042720772220040
+      Layer_05_Mainsprings_12: -222338484608752259
+      Layer_05_Mainsprings_120: 37392437629470953
+      Layer_05_Mainsprings_121: 7792771512811934391
+      Layer_05_Mainsprings_122: 1612141347662764459
+      Layer_05_Mainsprings_123: -2716715083193685643
+      Layer_05_Mainsprings_124: -8817451183894380690
+      Layer_05_Mainsprings_125: -1087056588641585078
+      Layer_05_Mainsprings_126: 5837671651167682942
+      Layer_05_Mainsprings_127: -8601422738040406372
+      Layer_05_Mainsprings_128: -4524025106277008176
+      Layer_05_Mainsprings_129: -1530813981390787803
+      Layer_05_Mainsprings_13: 6776929272892133164
+      Layer_05_Mainsprings_130: 9211155847936667892
+      Layer_05_Mainsprings_131: -7193813258459861529
+      Layer_05_Mainsprings_132: 3496003753532870041
+      Layer_05_Mainsprings_133: 1865377043345743914
+      Layer_05_Mainsprings_134: -3992536327628588368
+      Layer_05_Mainsprings_135: -7904933645086123513
+      Layer_05_Mainsprings_136: 4788021141745104693
+      Layer_05_Mainsprings_137: -1654194813887904109
+      Layer_05_Mainsprings_138: -2853285756546535220
+      Layer_05_Mainsprings_139: 1952509350432304492
+      Layer_05_Mainsprings_14: 7195222024925133806
+      Layer_05_Mainsprings_140: 3895276823596291916
+      Layer_05_Mainsprings_141: -1351808116142510760
+      Layer_05_Mainsprings_142: -5132452860291694371
+      Layer_05_Mainsprings_143: 8053583395406273042
+      Layer_05_Mainsprings_144: -7014725506860284670
+      Layer_05_Mainsprings_145: -4367694224343966613
+      Layer_05_Mainsprings_146: -2700435351344881084
+      Layer_05_Mainsprings_147: 4513708773885590195
+      Layer_05_Mainsprings_148: 7286693272719102605
+      Layer_05_Mainsprings_149: 5180209363566880007
+      Layer_05_Mainsprings_15: 2734460907540293003
+      Layer_05_Mainsprings_150: -3089269884714695127
+      Layer_05_Mainsprings_151: 4789689071782942504
+      Layer_05_Mainsprings_152: -8621482373789306183
+      Layer_05_Mainsprings_153: 1294076813935294904
+      Layer_05_Mainsprings_154: -7067968558429968402
+      Layer_05_Mainsprings_155: 9066737040394946938
+      Layer_05_Mainsprings_156: 2240201006993994589
+      Layer_05_Mainsprings_157: 6422262309781819511
+      Layer_05_Mainsprings_158: 4027634094345449568
+      Layer_05_Mainsprings_159: -186971679728761127
+      Layer_05_Mainsprings_16: 7515975969807794012
+      Layer_05_Mainsprings_160: -2565375657666785173
+      Layer_05_Mainsprings_161: 6421036365718128780
+      Layer_05_Mainsprings_162: 8732033735856224953
+      Layer_05_Mainsprings_163: 6283669828620334536
+      Layer_05_Mainsprings_164: 7841652907203078032
+      Layer_05_Mainsprings_165: 5567180881632689626
+      Layer_05_Mainsprings_166: 7472243593886896009
+      Layer_05_Mainsprings_167: -7302082656287109491
+      Layer_05_Mainsprings_168: -3746882593680696035
+      Layer_05_Mainsprings_169: 8843021246953920504
+      Layer_05_Mainsprings_17: 1474613237725729781
+      Layer_05_Mainsprings_170: -867095704876361933
+      Layer_05_Mainsprings_171: -4523985802521501401
+      Layer_05_Mainsprings_172: -8247650609372177722
+      Layer_05_Mainsprings_173: -8541558480204499000
+      Layer_05_Mainsprings_174: 4609138346922417238
+      Layer_05_Mainsprings_175: -7973971404436215547
+      Layer_05_Mainsprings_176: -1107942131939344242
+      Layer_05_Mainsprings_177: -4455206041610982391
+      Layer_05_Mainsprings_178: 3629931685719931176
+      Layer_05_Mainsprings_179: 1599058629074157968
+      Layer_05_Mainsprings_18: -7470719400202088501
+      Layer_05_Mainsprings_180: -1881464924734725946
+      Layer_05_Mainsprings_181: 4457425056008679562
+      Layer_05_Mainsprings_182: -4172026029793381819
+      Layer_05_Mainsprings_183: 7768581377556963365
+      Layer_05_Mainsprings_184: 721590372271577882
+      Layer_05_Mainsprings_185: -6797178046400350742
+      Layer_05_Mainsprings_186: -1393792204332999534
+      Layer_05_Mainsprings_187: 3094885133330583417
+      Layer_05_Mainsprings_188: 4095069752231520238
+      Layer_05_Mainsprings_189: -6952896917483386775
+      Layer_05_Mainsprings_19: -8222546069364224205
+      Layer_05_Mainsprings_190: 1192347713435571705
+      Layer_05_Mainsprings_191: 6022188592741922836
+      Layer_05_Mainsprings_192: -7546191943529160633
+      Layer_05_Mainsprings_193: 6470685126538204884
+      Layer_05_Mainsprings_194: -8978475268292249124
+      Layer_05_Mainsprings_195: -7350209661473692790
+      Layer_05_Mainsprings_196: 1972908087938324684
+      Layer_05_Mainsprings_197: -2984895651686492885
+      Layer_05_Mainsprings_198: -8431921829417209722
+      Layer_05_Mainsprings_199: 6976350074832697272
+      Layer_05_Mainsprings_2: 1344989462760453218
+      Layer_05_Mainsprings_20: -5096223141830553144
+      Layer_05_Mainsprings_200: -4873245824436158861
+      Layer_05_Mainsprings_201: -7139762041348471712
+      Layer_05_Mainsprings_202: -450168820056438276
+      Layer_05_Mainsprings_203: 4824080234549320044
+      Layer_05_Mainsprings_204: -3541951863664989324
+      Layer_05_Mainsprings_205: 774973775861265872
+      Layer_05_Mainsprings_206: 8634962001950131373
+      Layer_05_Mainsprings_207: -683528922979466977
+      Layer_05_Mainsprings_208: -2307171243352245572
+      Layer_05_Mainsprings_209: -6410028564081756791
+      Layer_05_Mainsprings_21: 7622526525287648306
+      Layer_05_Mainsprings_210: 504618352062742750
+      Layer_05_Mainsprings_211: 6676793590176814319
+      Layer_05_Mainsprings_212: -677066499934789158
+      Layer_05_Mainsprings_213: 6197239876789523128
+      Layer_05_Mainsprings_214: -7505362225217168445
+      Layer_05_Mainsprings_215: -8322277467415941253
+      Layer_05_Mainsprings_216: -5580477928151150996
+      Layer_05_Mainsprings_217: -4188755082267776469
+      Layer_05_Mainsprings_218: 5173903507370711845
+      Layer_05_Mainsprings_219: 1477615738985389257
+      Layer_05_Mainsprings_22: 2794689290749013469
+      Layer_05_Mainsprings_220: -3188012576723536533
+      Layer_05_Mainsprings_221: 3413747802983161653
+      Layer_05_Mainsprings_222: -698695939660631415
+      Layer_05_Mainsprings_223: 6398662334352352962
+      Layer_05_Mainsprings_224: -8221353649294520274
+      Layer_05_Mainsprings_225: 3938259663576949999
+      Layer_05_Mainsprings_226: -7791509038043639728
+      Layer_05_Mainsprings_227: 7758316863017686447
+      Layer_05_Mainsprings_228: -2831876525057809059
+      Layer_05_Mainsprings_229: 7464129534255795264
+      Layer_05_Mainsprings_23: -4733835948229981390
+      Layer_05_Mainsprings_230: 6409235606708999552
+      Layer_05_Mainsprings_231: -8352810115326599998
+      Layer_05_Mainsprings_232: 5324743872524511529
+      Layer_05_Mainsprings_233: -8277381083218810020
+      Layer_05_Mainsprings_234: -87246695005498330
+      Layer_05_Mainsprings_235: 6141317511553509844
+      Layer_05_Mainsprings_236: 1886279674698013535
+      Layer_05_Mainsprings_237: -234944547125338885
+      Layer_05_Mainsprings_238: -4408231018304062875
+      Layer_05_Mainsprings_239: 558103285240319334
+      Layer_05_Mainsprings_24: 8174018814060284525
+      Layer_05_Mainsprings_240: -6242746364480032221
+      Layer_05_Mainsprings_241: -5839840017996495617
+      Layer_05_Mainsprings_242: -1716372139759631387
+      Layer_05_Mainsprings_243: -4402638404762887110
+      Layer_05_Mainsprings_244: 1192132810043461568
+      Layer_05_Mainsprings_245: -3440440328414590105
+      Layer_05_Mainsprings_246: 1863872848655688200
+      Layer_05_Mainsprings_247: -7475405031641146013
+      Layer_05_Mainsprings_248: -8823876811554464627
+      Layer_05_Mainsprings_249: 3698670702672047295
+      Layer_05_Mainsprings_25: 3400835663035300586
+      Layer_05_Mainsprings_250: 5374524378958455603
+      Layer_05_Mainsprings_251: -6176085748389634653
+      Layer_05_Mainsprings_252: 3070470042532145498
+      Layer_05_Mainsprings_253: -2417047015558981609
+      Layer_05_Mainsprings_254: 4166956391023792078
+      Layer_05_Mainsprings_255: 5313391104643915673
+      Layer_05_Mainsprings_256: 80573297020800399
+      Layer_05_Mainsprings_257: -2961744711243697464
+      Layer_05_Mainsprings_258: 8491014850010791756
+      Layer_05_Mainsprings_259: 6817832063987987651
+      Layer_05_Mainsprings_26: -8262044676574583939
+      Layer_05_Mainsprings_260: 4350890585237155197
+      Layer_05_Mainsprings_261: 9010300345554138618
+      Layer_05_Mainsprings_262: 285898631367855472
+      Layer_05_Mainsprings_263: 319484427625668861
+      Layer_05_Mainsprings_264: -1646558736249983302
+      Layer_05_Mainsprings_265: -1845131774873272900
+      Layer_05_Mainsprings_266: -8211665054455180050
+      Layer_05_Mainsprings_267: -5303022654269708585
+      Layer_05_Mainsprings_268: 1180469843608936603
+      Layer_05_Mainsprings_269: -7878674219888220198
+      Layer_05_Mainsprings_27: -8817920484718270969
+      Layer_05_Mainsprings_270: 8433990945834444873
+      Layer_05_Mainsprings_271: -5949570985742227283
+      Layer_05_Mainsprings_272: 2753087900005832490
+      Layer_05_Mainsprings_273: 7039016398760729265
+      Layer_05_Mainsprings_274: 476445682883676209
+      Layer_05_Mainsprings_275: -921792545005177124
+      Layer_05_Mainsprings_276: -6904709590583623501
+      Layer_05_Mainsprings_277: -3079318158187151853
+      Layer_05_Mainsprings_28: -3162621252879963775
+      Layer_05_Mainsprings_29: 1523543302260542871
+      Layer_05_Mainsprings_3: -2887795232858847486
+      Layer_05_Mainsprings_30: 6864558578109973343
+      Layer_05_Mainsprings_31: -5846514195292389305
+      Layer_05_Mainsprings_32: -3043577409461276053
+      Layer_05_Mainsprings_33: -8133385472626579571
+      Layer_05_Mainsprings_34: -7938045101143255858
+      Layer_05_Mainsprings_35: 3273435531331006558
+      Layer_05_Mainsprings_36: 5362933493462687673
+      Layer_05_Mainsprings_37: -6423072836907248419
+      Layer_05_Mainsprings_38: 6495495041509502680
+      Layer_05_Mainsprings_39: -4472412705191383132
+      Layer_05_Mainsprings_4: -4493547198618826934
+      Layer_05_Mainsprings_40: -2993291948903917140
+      Layer_05_Mainsprings_41: -7289168302635058508
+      Layer_05_Mainsprings_42: -5211506481632511733
+      Layer_05_Mainsprings_43: 5551918450306412406
+      Layer_05_Mainsprings_44: 216480737230326861
+      Layer_05_Mainsprings_45: 3967518486325947163
+      Layer_05_Mainsprings_46: -891817002966521769
+      Layer_05_Mainsprings_47: -3484875665880737091
+      Layer_05_Mainsprings_48: -6159433787405283708
+      Layer_05_Mainsprings_49: 3925753126597744868
+      Layer_05_Mainsprings_5: 6987965772193042653
+      Layer_05_Mainsprings_50: -840299787475238170
+      Layer_05_Mainsprings_51: 1990760153428082260
+      Layer_05_Mainsprings_52: 5683080332020046690
+      Layer_05_Mainsprings_53: -2611971828229229352
+      Layer_05_Mainsprings_54: -2766227840135407802
+      Layer_05_Mainsprings_55: -7375964307049721963
+      Layer_05_Mainsprings_56: 4471469648173057208
+      Layer_05_Mainsprings_57: 2990526839453421301
+      Layer_05_Mainsprings_58: 7126924051854806813
+      Layer_05_Mainsprings_59: -7792708462314527675
+      Layer_05_Mainsprings_6: 5519393867590945879
+      Layer_05_Mainsprings_60: -2449582185994019955
+      Layer_05_Mainsprings_61: -8457122220776069964
+      Layer_05_Mainsprings_62: -3496205101062676614
+      Layer_05_Mainsprings_63: -6773081451752357132
+      Layer_05_Mainsprings_64: 2307288972761289893
+      Layer_05_Mainsprings_65: -7206018981173684205
+      Layer_05_Mainsprings_66: 6884327057487391673
+      Layer_05_Mainsprings_67: -7049260840914096992
+      Layer_05_Mainsprings_68: 6299884591895342954
+      Layer_05_Mainsprings_69: -583549926856808359
+      Layer_05_Mainsprings_7: -4412879286261062026
+      Layer_05_Mainsprings_70: 2137546505365911545
+      Layer_05_Mainsprings_71: -343369985551890498
+      Layer_05_Mainsprings_72: 2007154286258845666
+      Layer_05_Mainsprings_73: -6605679982205681588
+      Layer_05_Mainsprings_74: 1033344241849833412
+      Layer_05_Mainsprings_75: -2859504671775178821
+      Layer_05_Mainsprings_76: 1153007575768190693
+      Layer_05_Mainsprings_77: -5448019577452989705
+      Layer_05_Mainsprings_78: -424102783518246227
+      Layer_05_Mainsprings_79: 7570978316151796604
+      Layer_05_Mainsprings_8: 6739741941358265897
+      Layer_05_Mainsprings_80: 966346896609957262
+      Layer_05_Mainsprings_81: 7648259098201369711
+      Layer_05_Mainsprings_82: -8601912286436134991
+      Layer_05_Mainsprings_83: 5547710643606113538
+      Layer_05_Mainsprings_84: -6287763353835775861
+      Layer_05_Mainsprings_85: 8335626959074549088
+      Layer_05_Mainsprings_86: -9086820805941024073
+      Layer_05_Mainsprings_87: 5921680041866730570
+      Layer_05_Mainsprings_88: 4961371514241208014
+      Layer_05_Mainsprings_89: -2442794040924267205
+      Layer_05_Mainsprings_9: 2073407553803972506
+      Layer_05_Mainsprings_90: 718842243780396050
+      Layer_05_Mainsprings_91: -4082661759483863824
+      Layer_05_Mainsprings_92: 2782299428413642264
+      Layer_05_Mainsprings_93: 1571389604473114628
+      Layer_05_Mainsprings_94: -1418343041696214153
+      Layer_05_Mainsprings_95: 348777438531983738
+      Layer_05_Mainsprings_96: -4219039038515198560
+      Layer_05_Mainsprings_97: -2601662520664004864
+      Layer_05_Mainsprings_98: -6356013028327420449
+      Layer_05_Mainsprings_99: -175694962110023342
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

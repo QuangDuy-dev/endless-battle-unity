@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_BossLichGrasp
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: eq_boss_lich_grasp_skill
+  skillName: "B\xE0n Tay Vong H\u1ED3n"
+  description: 
+  icon: {fileID: 21300000, guid: 03e66f7160d22764c984fa2634188eca, type: 3}
+  category: 0
+  weight: 1
+  castDuration: 0.7
+  cooldownDuration: 15
+  hitCount: 2
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 3b97817d689ae864f80b34431489e719, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: dd452699dca7f0f45be72a78d032772f, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: 8ea042ab8783ba149bb6c73fb27c58df, type: 2}
+  - {fileID: 11400000, guid: 4ca8e4ca892bec4478b2b37c6afd21f4, type: 2}
+  visualAudio: {fileID: 11400000, guid: fe8eaa587d6e5814bb044baf1f9dfe3f, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_BossLichPhylactery",
+  "equipmentId": "eq_boss_lich_phylactery",
+  "equipmentName": "Phylactery Bất Tử",
+  "category": "Defense",
+  "rarity": "Legendary",
+  "weight": 3,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Nature",
+  "elements": [
+    "Nature"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/amulet.png",
+  "description": "[Độc quyền Boss Lich Lord] Giáp hồn 14% MaxHP (6s) + Buff +25% MAtk & giảm 15% sát thương nhận vào.",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossLichPhylactery",
+    "skillId": "eq_boss_lich_phylactery_skill",
+    "skillName": "Phylactery Bất Tử",
+    "element": "Nature",
+    "castDuration": 0.6,
+    "cooldownDuration": 14,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "visualAudioAsset": "VAB_BossLichPhylactery",
+    "impacts": [
+      {
+        "assetName": "Imp_BossLichPhylactery_Sh",
+        "kind": "ApplyState",
+        "stateAsset": "State_Shield",
+        "duration": 6,
+        "magnitude": 0.14,
+        "chance": 1,
+        "isPercentage": true
+      }
+    ]
+  }
+}

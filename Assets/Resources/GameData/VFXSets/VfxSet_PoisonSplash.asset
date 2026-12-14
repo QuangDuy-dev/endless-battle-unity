@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_PoisonSplash
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: PoisonSplash
+  defaultPrefab: {fileID: 5057038232375443853, guid: 461ef8d8c4bfe0c48a8cc1245459071d, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 8423805469258630177, guid: 497ca4d357ed7a946a9ed3b0d7bae41c, type: 3}
+  - Element: 1
+    Prefab: {fileID: 7025992394913891720, guid: d874ceef0ebd76245be9db4597d02263, type: 3}
+  - Element: 4
+    Prefab: {fileID: 8194537150863609966, guid: f5240c47e0af4384faabb4bd9fbd03fe, type: 3}
+  - Element: 5
+    Prefab: {fileID: 2659153842839353026, guid: 0033499b09c0b484cabb763e224d2110, type: 3}
+  - Element: 2
+    Prefab: {fileID: 8154251440509478594, guid: 595b2e0088cb90849a46a5b8909bf51d, type: 3}

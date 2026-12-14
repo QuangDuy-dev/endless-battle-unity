@@ -1,0 +1,50 @@
+{
+  "setId": "BossLichWard",
+  "size": [
+    176,
+    144
+  ],
+  "origin": [
+    88,
+    84
+  ],
+  "duration": 1,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.42
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Nature"
+  ],
+  "layers": [
+    {
+      "effect": "holy/divine-shield",
+      "startTime": 0,
+      "offset": [
+        0,
+        -8
+      ],
+      "seed": 509,
+      "light": 1,
+      "palettes": {
+        "Nature": "ice"
+      }
+    },
+    {
+      "effect": "explosions/smoke-bomb",
+      "startTime": 0.04,
+      "offset": [
+        0,
+        6
+      ],
+      "seed": 510,
+      "light": 0.85,
+      "palettes": {
+        "Nature": "shadow"
+      }
+    }
+  ]
+}

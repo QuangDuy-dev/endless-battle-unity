@@ -16,6 +16,7 @@ namespace EndlessBattle.Visuals
         private Camera cam;
         private int lastWidth;
         private int lastHeight;
+        private RenderTexture lastTargetTexture;
 
         private void OnEnable()
         {
@@ -25,7 +26,11 @@ namespace EndlessBattle.Visuals
 
         private void LateUpdate()
         {
-            if (Screen.width != lastWidth || Screen.height != lastHeight)
+            if (cam == null) cam = GetComponent<Camera>();
+            if (cam == null) return;
+            int vw = cam.targetTexture != null ? cam.targetTexture.width : Screen.width;
+            int vh = cam.targetTexture != null ? cam.targetTexture.height : Screen.height;
+            if (vw != lastWidth || vh != lastHeight || cam.targetTexture != lastTargetTexture)
             {
                 ApplyViewport();
             }
@@ -34,12 +39,17 @@ namespace EndlessBattle.Visuals
         public void ApplyViewport()
         {
             if (cam == null) cam = GetComponent<Camera>();
-            if (cam == null || Screen.height <= 0) return;
+            if (cam == null) return;
 
-            lastWidth = Screen.width;
-            lastHeight = Screen.height;
+            int vw = cam.targetTexture != null ? cam.targetTexture.width : Screen.width;
+            int vh = cam.targetTexture != null ? cam.targetTexture.height : Screen.height;
+            if (vw <= 0 || vh <= 0) return;
 
-            float windowAspect = (float)Screen.width / Screen.height;
+            lastWidth = vw;
+            lastHeight = vh;
+            lastTargetTexture = cam.targetTexture;
+
+            float windowAspect = (float)vw / vh;
             float scaleHeight = windowAspect / targetAspect;
 
             if (scaleHeight < 1.0f)

@@ -1,0 +1,434 @@
+{
+  "assetName": "Round_03",
+  "roundIndex": 3,
+  "bossAsset": "Monster_OrcWarlord",
+  "backgroundAsset": "BG_LivingMeadow",
+  "equipmentPoolAssets": [
+    "Eq_ShortSword",
+    "Eq_WoodenBuckler",
+    "Eq_HunterBow",
+    "Eq_TwinDaggers",
+    "Eq_ClothRobe",
+    "Eq_VitalityCharm",
+    "Eq_PoisonDart"
+  ],
+  "waves": [
+    {
+      "assetName": "Wave_R03_01",
+      "waveIndex": 1,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 1
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R03_02",
+      "waveIndex": 2,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 2
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R03_03",
+      "waveIndex": 3,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 2
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R03_04",
+      "waveIndex": 4,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R03_05",
+      "waveIndex": 5,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R03_06",
+      "waveIndex": 6,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R03_07",
+      "waveIndex": 7,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R03_08",
+      "waveIndex": 8,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R03_09",
+      "waveIndex": 9,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_GoblinBoarRider",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_OrcWarrior",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R03_10",
+      "waveIndex": 10,
+      "isBossWave": true,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_OrcWarlord",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_GoblinRaider",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_ForestBat",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "assetName": "BG_LivingMeadow",
+  "themeId": "bg_living_meadow",
+  "themeName": "Thảo Nguyên Sống Động",
+  "description": "Nền thảo nguyên 10 lớp hội họa 464x396 @ PPU=16 chuẩn pixelcore WebGL2 với mây 3D trôi, núi cliffFace, đồi cỏ hoa dại, cây đa sắc treeTrunk+crownMass, cối xay gió quay cánh, cầu đá, guồng nước và sông phản chiếu reflectBand.",
+  "spriteFolder": "Assets/Sprites/Background/LivingMeadow",
+  "spritePpu": 16,
+  "previewSprite": "Layer_05_WindmillTower.png",
+  "cameraColorHex": "#2D69AB",
+  "floorColorHex": "#2E2118",
+  "bgmPath": "Assets/Audio/BGM/bgm_living_meadow.wav",
+  "bgmVolume": 1.0,
+  "ambientPath": "Assets/Audio/Ambient/amb_living_meadow.wav",
+  "ambientVolume": 1.0,
+  "isVerified": true,
+  "isDefaultTheme": true,
+  "createdWithPixelcore": true,
+  "customBehaviorType": "",
+  "layers": [
+    { "fileName": "Layer_00_SkyGolden.png",      "sortingOrder": -120, "speedFactor": 0.02, "baseAlpha": 1.0 },
+    { "fileName": "Layer_01_DriftingClouds.png", "sortingOrder": -110, "speedFactor": 0.05, "baseAlpha": 1.0, "ambientDriftSpeed": 0.22 },
+    { "fileName": "Layer_02_FarMountains.png",   "sortingOrder": -100, "speedFactor": 0.10, "baseAlpha": 1.0 },
+    { "fileName": "Layer_03_RollingHills.png",   "sortingOrder": -90,  "speedFactor": 0.18, "baseAlpha": 1.0 },
+    { "fileName": "Layer_05_WindmillTower.png",  "sortingOrder": -70,  "speedFactor": 0.34, "baseAlpha": 1.0 },
+    { "fileName": "Layer_06_MidTrees.png",       "sortingOrder": -60,  "speedFactor": 0.44, "baseAlpha": 1.0, "swayAmplitude": 0.04, "swayFrequency": 1.4 },
+    { "fileName": "Layer_07_StoneBridge.png",    "sortingOrder": -50,  "speedFactor": 0.56, "baseAlpha": 1.0 },
+    { "fileName": "Layer_08_BrookWater.png",     "sortingOrder": -40,  "speedFactor": 0.72, "baseAlpha": 1.0, "ambientDriftSpeed": 0.16 },
+    { "fileName": "Layer_09_Wildflowers.png",    "sortingOrder": -25,  "speedFactor": 0.86, "baseAlpha": 1.0, "swayAmplitude": 0.02, "swayFrequency": 2.2 },
+    { "fileName": "Layer_10_PlayMeadow.png",     "sortingOrder": -10,  "speedFactor": 0.96, "baseAlpha": 1.0 }
+  ],
+  "livingProps": [
+    { "propName": "WindmillSails_Main", "motionType": "Spin", "frames": ["Prop_WindmillSails.png"], "sortingOrder": -65, "localPos": [5.2, -0.3], "scale": 0.92, "spinSpeed": 22, "parallaxSpeedFactor": 0.34, "wrapHalfWidth": 13.34 },
+    { "propName": "Waterwheel_Main",    "motionType": "Spin", "frames": ["Prop_Waterwheel.png"],    "sortingOrder": -45, "localPos": [-6.7, -6.9], "scale": 0.92, "spinSpeed": -28, "parallaxSpeedFactor": 0.56, "wrapHalfWidth": 13.34 },
+    { "propName": "Butterfly_Gold",     "motionType": "GlideAndFlap", "frames": ["Prop_ButterflyGold_0.png", "Prop_ButterflyGold_1.png"], "sortingOrder": -15, "localPos": [-2.2, -5.8], "scale": 1.0, "moveSpeed": [0.65, 0], "bobAmplitude": 0.28, "bobFrequency": 2.8, "frameInterval": 0.14, "parallaxSpeedFactor": 0.72, "wrapHalfWidth": 8.0 },
+    { "propName": "Butterfly_Red",      "motionType": "GlideAndFlap", "frames": ["Prop_ButterflyRed_0.png", "Prop_ButterflyRed_1.png"],   "sortingOrder": -15, "localPos": [2.4, -5.3],  "scale": 1.0, "moveSpeed": [-0.55, 0], "bobAmplitude": 0.24, "bobFrequency": 3.2, "frameInterval": 0.14, "parallaxSpeedFactor": 0.72, "wrapHalfWidth": 8.0 }
+  ]
+}

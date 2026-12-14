@@ -1,0 +1,13 @@
+{
+  "setId": "MagicPillar",
+  "element": "Water",
+  "cellWidth": 128,
+  "cellHeight": 192,
+  "frameCount": 22,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.15,
+  "sortingOrder": 28,
+  "loop": false
+}

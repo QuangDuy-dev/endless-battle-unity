@@ -1,0 +1,36 @@
+{
+  "assetName": "Eq_PillarStaff",
+  "equipmentId": "eq_pillar_staff",
+  "equipmentName": "Trượng Cột Nguyên Tố",
+  "description": "Mục tiêu: Nhắm kẻ địch đầu tiên ở tầng Mặt Đất (4 ô dưới), cột ma pháp đánh lan lên 1 mục tiêu ngay phía trên ở tầng Cao.\nĐòn đánh: 1 hit, gây 75% Công Phép của chủ sở hữu.",
+  "category": "Ranged",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 2,
+  "requiredLevel": 1,
+  "primaryStatType": "MagicAttack",
+  "primaryBase": 30,
+  "primaryPerLevel": 5.5,
+  "iconPath": "Assets/Sprites/UI/Items/staff10.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    { "assetName": "Impact_MagicPillar", "kind": "Damage", "multiplier": 0.75, "damageType": "Magic", "element": "None" }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_MagicPillar",
+    "skillId": "sk_magic_pillar",
+    "skillName": "Cột Ma Pháp",
+    "description": "Triệu hồi cột ma pháp đánh 1 mục tiêu đầu ở Ground và 1 mục tiêu phía trên ở High (75% Công Phép).",
+    "category": "Ranged",
+    "weight": 2,
+    "castDuration": 0.7,
+    "cooldown": 5.0,
+    "hitCount": 1,
+    "filterAsset": "Filter_GroundFrontAndAbove",
+    "deliveryAsset": "Delivery_RadialBlast",
+    "impactAssets": ["Impact_MagicPillar"],
+    "vabAsset": "VAB_MagicPillar",
+    "iconPath": "Assets/Sprites/UI/Items/staff10.png"
+  }
+}

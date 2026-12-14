@@ -1,0 +1,53 @@
+{
+  "assetName": "Eq_CataclysmStunSeal",
+  "equipmentId": "eq_cataclysm_stun_seal",
+  "equipmentName": "Ấn Chấn Khung Thời Gian",
+  "category": "Special",
+  "rarity": "Mythic",
+  "weight": 3,
+  "ownerScope": "HeroOnly",
+  "randomizeElementOnDrop": true,
+  "element": "Lightning",
+  "elements": [
+    "Lightning"
+  ],
+  "iconPath": "Assets/Sprites/UI/Icons/Icon_Charm.png",
+  "description": "[Trang bị Hiếm 3W] Kích nổ Impact Frame toàn sân (80% MAtk) gây Choáng 2.5s cho toàn bộ kẻ địch (khựng + cộng +2.0s hồi chiêu vũ khí của toàn bộ Boss & Quái).",
+  "bonusStats": {
+    "maxHP": 60,
+    "physicalAttack": 0,
+    "magicAttack": 18,
+    "physicalDefense": 10,
+    "magicDefense": 10
+  },
+  "skill": {
+    "assetName": "Skill_CataclysmStunSeal",
+    "skillId": "eq_cataclysm_stun_seal_skill",
+    "skillName": "Chấn Khung Toàn Sân",
+    "element": "Lightning",
+    "castDuration": 0.65,
+    "cooldownDuration": 20,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_AllEnemies",
+    "deliveryAsset": "Delivery_RadialBlast",
+    "visualAudioAsset": "VAB_CataclysmStunSeal",
+    "impacts": [
+      {
+        "assetName": "Imp_CataclysmStun_Dmg",
+        "kind": "Damage",
+        "multiplier": 0.8,
+        "damageType": "Magic",
+        "element": "None"
+      },
+      {
+        "assetName": "Imp_CataclysmStun_Stun",
+        "kind": "ApplyState",
+        "stateAsset": "State_Stun",
+        "duration": 2.5,
+        "magnitude": 1,
+        "chance": 1,
+        "isPercentage": false
+      }
+    ]
+  }
+}

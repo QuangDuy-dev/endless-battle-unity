@@ -1,0 +1,44 @@
+{
+  "assetName": "Eq_RainBow",
+  "equipmentId": "eq_rain_bow",
+  "equipmentName": "Cung Mưa Tên",
+  "description": "Mục tiêu: 2 kẻ địch ngẫu nhiên ở mọi tầng.\nĐòn đánh: 2 hit, gây 40% Công Vật Lý mỗi hit trên từng mục tiêu (tổng 80%/mục tiêu).",
+  "category": "Ranged",
+  "element": "None",
+  "randomizeElementOnDrop": true,
+  "ownerScope": "Shared",
+  "weight": 2,
+  "requiredLevel": 1,
+  "primaryStatType": "PhysicalAttack",
+  "primaryBase": 27,
+  "primaryPerLevel": 4.8,
+  "iconPath": "Assets/Sprites/UI/Items/bow.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_RainBowArrow",
+      "kind": "Damage",
+      "multiplier": 0.4,
+      "damageType": "Physical",
+      "element": "None"
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_RainBowVolley",
+    "skillId": "sk_rain_bow",
+    "skillName": "Mưa Tên Liên Xạ",
+    "description": "Bắn 2 hit (40% Công VL/hit) vào 2 mục tiêu ngẫu nhiên.",
+    "category": "Ranged",
+    "weight": 2,
+    "castDuration": 0.65,
+    "cooldown": 5.5,
+    "hitCount": 2,
+    "filterAsset": "Filter_Random2Enemies",
+    "deliveryAsset": "Delivery_ProjectileFlight",
+    "impactAssets": [
+      "Impact_RainBowArrow"
+    ],
+    "vabAsset": "VAB_HunterArrow",
+    "iconPath": "Assets/Sprites/UI/Items/bow.png"
+  }
+}

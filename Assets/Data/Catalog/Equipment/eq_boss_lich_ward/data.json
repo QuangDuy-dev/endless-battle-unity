@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_BossLichWard",
+  "equipmentId": "eq_boss_lich_ward",
+  "equipmentName": "Kết Giới Hồn Ma",
+  "category": "Defense",
+  "rarity": "Legendary",
+  "weight": 2,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Nature",
+  "elements": [
+    "Nature"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/shield.png",
+  "description": "[Độc quyền Boss Lich Lord] Vòm linh hồn 9% MaxHP (5s) + Debuff -20% Kháng Phép của Hero (5s).",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossLichWard",
+    "skillId": "eq_boss_lich_ward_skill",
+    "skillName": "Kết Giới Hồn Ma",
+    "element": "Nature",
+    "castDuration": 0.5,
+    "cooldownDuration": 7,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "visualAudioAsset": "VAB_BossLichWard",
+    "impacts": [
+      {
+        "assetName": "Imp_BossLichWard_Sh",
+        "kind": "ApplyState",
+        "stateAsset": "State_Shield",
+        "duration": 5,
+        "magnitude": 0.09,
+        "chance": 1,
+        "isPercentage": true
+      }
+    ]
+  }
+}

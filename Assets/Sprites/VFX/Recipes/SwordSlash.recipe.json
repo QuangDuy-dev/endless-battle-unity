@@ -1,0 +1,43 @@
+{
+  "setId": "SwordSlash",
+  "size": [160, 112],
+  "origin": [72, 68],
+  "duration": 0.75,
+  "fps": 24,
+  "pixelsPerUnit": 48,
+  "pivot": [0.5, 0.45],
+  "sortingOrder": 28,
+  "elements": ["Fire", "Water", "Earth", "Lightning", "Nature", "Neutral"],
+  "layers": [
+    {
+      "effect": "melee/sword-slash",
+      "startTime": 0.0,
+      "offset": [0, 0],
+      "seed": 11,
+      "light": 1.0,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "water",
+        "Earth": "earth",
+        "Lightning": "arcane",
+        "Nature": "leaf",
+        "Neutral": "metal"
+      }
+    },
+    {
+      "effect": "impacts/hit-spark",
+      "startTime": 0.06,
+      "offset": [16, -6],
+      "seed": 29,
+      "light": 0.85,
+      "palettes": {
+        "Fire": "gold",
+        "Water": "ice",
+        "Earth": "lava",
+        "Lightning": "volt",
+        "Nature": "heal",
+        "Neutral": "holy"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "setId": "BossOrcWarcry",
+  "size": [
+    208,
+    176
+  ],
+  "origin": [
+    104,
+    120
+  ],
+  "duration": 1.15,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.32
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Earth"
+  ],
+  "layers": [
+    {
+      "effect": "scifi/emp-blast",
+      "startTime": 0,
+      "offset": [
+        0,
+        -10
+      ],
+      "seed": 411,
+      "light": 1,
+      "palettes": {
+        "Earth": "fire"
+      }
+    },
+    {
+      "effect": "impacts/ground-slam",
+      "startTime": 0.04,
+      "offset": [
+        0,
+        12
+      ],
+      "seed": 412,
+      "light": 0.95,
+      "palettes": {
+        "Earth": "earth"
+      }
+    }
+  ]
+}

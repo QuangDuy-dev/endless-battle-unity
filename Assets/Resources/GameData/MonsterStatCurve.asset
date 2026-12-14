@@ -12,7 +12,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b79fdaed623c6754aa00df3dac66ed7e, type: 3}
   m_Name: MonsterStatCurve
   m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterStatCurveSO
-  hpGrowthPerRound: 0.25
-  atkGrowthPerRound: 0.18
-  defGrowthPerRound: 0.12
-  waveMultiplier: 0.03
+  hpCompoundPerRound: 1.65
+  atkCompoundPerRound: 1.46
+  defScaleFactor: 0.48
+  defPowerExponent: 1.15
+  waveMultiplier: 0.045
+  endgameStartRound: 9
+  endgameExtraHpCompound: 1.38
+  endgameExtraAtkCompound: 1.28
+  baseExpMultiplier: 1.55
+  expRoundExponent: 2.02
+  baseGoldMultiplier: 1.2
+  goldRoundExponent: 1.42
+  rewardWaveBonus: 0.05
+  roundsPerBonusWeight: 2
+  maxBonusWeight: 6
+  roundsPerBonusSlot: 3
+  maxBonusSlots: 3
+  cooldownReductionPerRound: 0.03
+  minCooldownScale: 0.7

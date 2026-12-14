@@ -1,0 +1,436 @@
+{
+  "assetName": "Round_09",
+  "roundIndex": 9,
+  "bossAsset": "Monster_LichLord",
+  "backgroundAsset": "BG_FantasyCitadel",
+  "equipmentPoolAssets": [
+    "Eq_Greatsword",
+    "Eq_PiercingSpear",
+    "Eq_SoulScythe",
+    "Eq_PillarStaff",
+    "Eq_ReflectShield",
+    "Eq_FrostOrb",
+    "Eq_VitalityCharm",
+    "Eq_TwinDaggers",
+    "Eq_ClothRobe"
+  ],
+  "waves": [
+    {
+      "assetName": "Wave_R09_01",
+      "waveIndex": 1,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 1
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R09_02",
+      "waveIndex": 2,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 2
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R09_03",
+      "waveIndex": 3,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 2
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R09_04",
+      "waveIndex": 4,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonArcher",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonArcher",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R09_05",
+      "waveIndex": 5,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonArcher",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonArcher",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R09_06",
+      "waveIndex": 6,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_SkeletonArcher",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_SkeletonArcher",
+              "slotIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R09_07",
+      "waveIndex": 7,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_SkeletonArcher",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_GrimReaper",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R09_08",
+      "waveIndex": 8,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_SkeletonArcher",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_GrimReaper",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R09_09",
+      "waveIndex": 9,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_SkeletonArcher",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_SkeletonHalberdier",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_GrimReaper",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R09_10",
+      "waveIndex": 10,
+      "isBossWave": true,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_LichLord",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_SkeletonFootman",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_SkeletonArcher",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

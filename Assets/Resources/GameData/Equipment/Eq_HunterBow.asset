@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98fa3f86192e7b943910eecdd2e2f348, type: 3}
+  m_Name: Eq_HunterBow
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Equipment.EquipmentDataSO
+  equipmentId: eq_hunter_bow
+  equipmentName: "Cung S\u0103n Nh\u1EB9"
+  description: "M\u1EE5c ti\xEAu: \u01AFu ti\xEAn 1 k\u1EBB \u0111\u1ECBch \u1EDF t\u1EA7ng Cao nh\u1EA5t v\xE0 Xa nh\u1EA5t.\n\u0110\xF2n \u0111\xE1nh: 1 hit, g\xE2y 100% C\xF4ng V\u1EADt L\xFD c\u1EE7a ch\u1EE7 s\u1EDF h\u1EEFu."
+  icon: {fileID: 21300000, guid: 92d7d72748002844ebaf609beb919b5b, type: 3}
+  ownerScope: 0
+  category: 1
+  elementalType: 0
+  additionalElements: 
+  randomizeElementOnDrop: 1
+  weight: 1
+  requiredLevel: 1
+  primaryStat:
+    statType: 1
+    baseValue: 18
+    growthPerLevel: 3.2
+  grantedSkill: {fileID: 11400000, guid: 9a4a3feab88e37a4f95c8858094f41e6, type: 2}
+  passives: []
+  subStatRollTable: {fileID: 11400000, guid: 8f2ba267a1e20094e858de881141d74d, type: 2}
+  customBehaviorType: 

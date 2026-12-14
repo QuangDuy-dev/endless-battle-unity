@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_ShieldDomeFull
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: ShieldDomeFull
+  defaultPrefab: {fileID: 4900810019119329737, guid: c84885ddcfdf8e0458a75b249b14dd95, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 458598488515182030, guid: d625a8956731e6b4198492370cea63dd, type: 3}
+  - Element: 1
+    Prefab: {fileID: 4356587937000705385, guid: f879c8586c3df1347977dbf70b8f094e, type: 3}
+  - Element: 4
+    Prefab: {fileID: 3672530465633276742, guid: d4bc32d781a1da04c99f943f80ca8c0e, type: 3}
+  - Element: 5
+    Prefab: {fileID: 7450371639926835093, guid: 92b95bf716970f143909e8c1adb1bf8d, type: 3}
+  - Element: 2
+    Prefab: {fileID: 7758195363727030562, guid: 496e0dda3d36a0048a6d10127a6536a5, type: 3}

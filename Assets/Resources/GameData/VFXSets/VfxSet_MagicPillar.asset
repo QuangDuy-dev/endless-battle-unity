@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_MagicPillar
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: MagicPillar
+  defaultPrefab: {fileID: 972253640964398742, guid: 4fe7e5664b7b28444921254bd0247471, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 8015631689958756194, guid: 0217d35b4c57d6d468ad1ee6ae534369, type: 3}
+  - Element: 1
+    Prefab: {fileID: 4983229464767159760, guid: 4b60f0011adcc9340a151ec7e3c6155a, type: 3}
+  - Element: 4
+    Prefab: {fileID: 7065476447525633006, guid: f57d8c3d5e9e2014eadd963fbb2278eb, type: 3}
+  - Element: 5
+    Prefab: {fileID: 8280750286796657975, guid: 2cfc6388db5ec144f8f06a84716f11a4, type: 3}
+  - Element: 2
+    Prefab: {fileID: 9181808652006969973, guid: f3b9e3baa00532946926c7c6d9f36bb8, type: 3}

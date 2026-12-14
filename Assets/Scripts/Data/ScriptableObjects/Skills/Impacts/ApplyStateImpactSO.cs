@@ -11,6 +11,7 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Impacts
         [SerializeField] private StateEffectSO stateEffect;
         [SerializeField] private float duration = 3.0f;
         [SerializeField] private float potency = 1.0f;
+        [SerializeField] private float potencyPerItemLevel = 0f;
         [SerializeField] [Range(0f, 100f)] private float chancePercent = 100f;
         [SerializeField] private bool applyToCaster = false;
 
@@ -27,6 +28,20 @@ namespace EndlessBattle.Data.ScriptableObjects.Skills.Impacts
             potency = pot;
             chancePercent = chance;
             applyToCaster = toCaster;
+        }
+
+        public override void ExecuteImpact(SkillExecutionContext context)
+        {
+            if (context == null || stateEffect == null) return;
+            if (Random.Range(0f, 100f) > chancePercent) return;
+
+            var destination = applyToCaster ? context.Caster : context.Target;
+            if (destination != null && destination.IsAlive && destination.StatusEffects != null)
+            {
+                float scaledPotency = potency + potencyPerItemLevel * Mathf.Max(0, context.SourceItemLevel - 1);
+                destination.StatusEffects.ApplyState(stateEffect, context.Caster, duration, scaledPotency);
+                context.TriggeredStateId = stateEffect.StateId;
+            }
         }
 
         public override void ExecuteImpact(

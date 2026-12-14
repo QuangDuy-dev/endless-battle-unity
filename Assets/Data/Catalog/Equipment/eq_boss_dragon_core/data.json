@@ -1,0 +1,46 @@
+{
+  "assetName": "Eq_BossDragonCore",
+  "equipmentId": "eq_boss_dragon_core",
+  "equipmentName": "Lôi Hạch Cộng Hưởng",
+  "description": "[Boss Bùa Chú] Mục tiêu: Bản thân. Nạp Lôi Hạch cộng hưởng (Sát thương chuẩn xuyên giáp ảo Hero, CD 12s).",
+  "category": "Accessory",
+  "element": "Lightning",
+  "randomizeElementOnDrop": false,
+  "ownerScope": "EnemyOnly",
+  "weight": 2,
+  "requiredLevel": 1,
+  "primaryStatType": "MagicAttack",
+  "primaryBase": 30,
+  "primaryPerLevel": 5,
+  "iconPath": "Assets/Sprites/UI/Items/amulet.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_BossDragonCoreCharge",
+      "kind": "ApplyState",
+      "stateAsset": "State_MeteorTrueDamageCharge",
+      "duration": 10,
+      "magnitude": 1,
+      "chance": 100,
+      "isPercentage": false
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_BossDragonCore",
+    "skillId": "sk_boss_dragon_core",
+    "skillName": "Lôi Hạch Cộng Hưởng",
+    "description": "Nạp Lôi Hạch cường hóa sát thương chuẩn.",
+    "category": "Accessory",
+    "weight": 2,
+    "castDuration": 0.5,
+    "cooldown": 12,
+    "hitCount": 1,
+    "filterAsset": "Filter_Self",
+    "deliveryAsset": "Delivery_InstantAura",
+    "impactAssets": [
+      "Impact_BossDragonCoreCharge"
+    ],
+    "vabAsset": "VAB_BossDragonCore",
+    "iconPath": "Assets/Sprites/UI/Items/amulet.png"
+  }
+}

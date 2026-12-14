@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f2a06df3dbcbcf438a6e92564e89cd2, type: 3}
+  m_Name: VfxSet_DaggerFlurry
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Visuals.ElementalVfxSetSO
+  setId: DaggerFlurry
+  defaultPrefab: {fileID: 2071744975617044810, guid: 4efff2e6ce89b294dbdea72e31cbe714, type: 3}
+  variants:
+  - Element: 3
+    Prefab: {fileID: 815564713271365009, guid: 8a8ca6bbbb6e2e6419952560a4dfdea2, type: 3}
+  - Element: 1
+    Prefab: {fileID: 66114340267316343, guid: 85a5307356e06054382efccc75573156, type: 3}
+  - Element: 4
+    Prefab: {fileID: 1665181369735749807, guid: 23fb61c277f34fc45a0ae0f6d039fbe2, type: 3}
+  - Element: 5
+    Prefab: {fileID: 272529727471602401, guid: 45902971ccd56f24c8fc09f56ab08f34, type: 3}
+  - Element: 2
+    Prefab: {fileID: 4127794459772220106, guid: 7d7a0171bc90e414094351d6d3aa96e3, type: 3}

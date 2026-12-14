@@ -1,0 +1,54 @@
+{
+  "assetName": "Eq_BossDragonTalon",
+  "equipmentId": "eq_boss_dragon_talon",
+  "equipmentName": "Lôi Trảo Quét Mây",
+  "description": "[Boss Độc Quyền] Mục tiêu: Hàng trước phe Hero. Đòn đánh: 1 hit (100% Công Phép) + 20% Choáng 0.6s.",
+  "category": "Ranged",
+  "element": "Lightning",
+  "randomizeElementOnDrop": false,
+  "ownerScope": "EnemyOnly",
+  "weight": 2,
+  "requiredLevel": 1,
+  "primaryStatType": "MagicAttack",
+  "primaryBase": 35,
+  "primaryPerLevel": 6,
+  "iconPath": "Assets/Sprites/UI/Items/staff10.png",
+  "customBehaviorType": "",
+  "inlineImpacts": [
+    {
+      "assetName": "Impact_BossDragonTalonDmg",
+      "kind": "Damage",
+      "multiplier": 1,
+      "damageType": "Magic",
+      "element": "Lightning"
+    },
+    {
+      "assetName": "Impact_BossDragonTalonStun",
+      "kind": "ApplyState",
+      "stateAsset": "State_Stun",
+      "duration": 0.6,
+      "magnitude": 1,
+      "chance": 20,
+      "isPercentage": false
+    }
+  ],
+  "inlineSkill": {
+    "assetName": "Skill_BossDragonTalon",
+    "skillId": "sk_boss_dragon_talon",
+    "skillName": "Lôi Trảo Quét Mây",
+    "description": "Quét tia sét 100% Công Phép + 20% Choáng.",
+    "category": "Ranged",
+    "weight": 2,
+    "castDuration": 0.75,
+    "cooldown": 5,
+    "hitCount": 1,
+    "filterAsset": "Filter_FrontmostEnemy",
+    "deliveryAsset": "Delivery_RadialBlast",
+    "impactAssets": [
+      "Impact_BossDragonTalonDmg",
+      "Impact_BossDragonTalonStun"
+    ],
+    "vabAsset": "VAB_BossDragonTalon",
+    "iconPath": "Assets/Sprites/UI/Items/staff10.png"
+  }
+}

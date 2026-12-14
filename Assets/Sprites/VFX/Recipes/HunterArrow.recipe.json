@@ -1,0 +1,28 @@
+{
+  "setId": "HunterArrow",
+  "size": [128, 48],
+  "origin": [64, 24],
+  "duration": 0.6,
+  "fps": 24,
+  "pixelsPerUnit": 48,
+  "pivot": [0.5, 0.5],
+  "sortingOrder": 28,
+  "elements": ["Fire", "Water", "Earth", "Lightning", "Nature", "Neutral"],
+  "layers": [
+    {
+      "effect": "projectiles/arrow",
+      "startTime": 0.0,
+      "offset": [0, 0],
+      "seed": 31,
+      "light": 0.9,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "water",
+        "Earth": "earth",
+        "Lightning": "volt",
+        "Nature": "leaf",
+        "Neutral": "metal"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "setId": "GreatswordSweep",
+  "element": "Water",
+  "cellWidth": 224,
+  "cellHeight": 104,
+  "frameCount": 18,
+  "fps": 24,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.35,
+  "sortingOrder": 28,
+  "loop": false
+}

@@ -1,0 +1,47 @@
+{
+  "setId": "ScytheReap",
+  "size": [
+    192,
+    120
+  ],
+  "origin": [
+    96,
+    76
+  ],
+  "duration": 1,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.36
+  ],
+  "sortingOrder": 28,
+  "elements": [
+    "Fire",
+    "Water",
+    "Earth",
+    "Lightning",
+    "Nature",
+    "Neutral"
+  ],
+  "layers": [
+    {
+      "effect": "melee/scythe-reap",
+      "startTime": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "seed": 19,
+      "light": 0.95,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "ice",
+        "Earth": "earth",
+        "Lightning": "arcane",
+        "Nature": "heal",
+        "Neutral": "holy"
+      }
+    }
+  ]
+}

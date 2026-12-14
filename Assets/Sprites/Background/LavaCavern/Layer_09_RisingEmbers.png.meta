@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: 082a32dbf71dc754884eb2a31f668861
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5291902190819578891
+    second: Layer_09_RisingEmbers_0
+  - first:
+      213: -8112432186626523172
+    second: Layer_09_RisingEmbers_1
+  - first:
+      213: 5601072363550566241
+    second: Layer_09_RisingEmbers_2
+  - first:
+      213: 7487274994918098127
+    second: Layer_09_RisingEmbers_3
+  - first:
+      213: -914918129425181439
+    second: Layer_09_RisingEmbers_4
+  - first:
+      213: 4213562950183388509
+    second: Layer_09_RisingEmbers_5
+  - first:
+      213: -1378689303870467928
+    second: Layer_09_RisingEmbers_6
+  - first:
+      213: -5929270009481601289
+    second: Layer_09_RisingEmbers_7
+  - first:
+      213: -7332607479334459243
+    second: Layer_09_RisingEmbers_8
+  - first:
+      213: -1442206746319007579
+    second: Layer_09_RisingEmbers_9
+  - first:
+      213: -1799392947969763553
+    second: Layer_09_RisingEmbers_10
+  - first:
+      213: -1230034655697768950
+    second: Layer_09_RisingEmbers_11
+  - first:
+      213: -6279469089610944676
+    second: Layer_09_RisingEmbers_12
+  - first:
+      213: -3638565275481947126
+    second: Layer_09_RisingEmbers_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 105
+        width: 40
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb6612cef26f86b0800000000000000
+      internalID: -5291902190819578891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 225
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf3ea368e9da6f80800000000000000
+      internalID: -8112432186626523172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_2
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 155
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16760be83a10bbd40800000000000000
+      internalID: 5601072363550566241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_3
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 157
+        width: 112
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc402c740f428e760800000000000000
+      internalID: 7487274994918098127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_4
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 105
+        width: 222
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1051c090fce8d43f0800000000000000
+      internalID: -914918129425181439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_5
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 107
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d558d64cd25997a30800000000000000
+      internalID: 4213562950183388509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_6
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 203
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a09b2bf169eddce0800000000000000
+      internalID: -1378689303870467928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_7
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 215
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fed87b475007bda0800000000000000
+      internalID: -5929270009481601289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_8
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 141
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598a5ece8585d3a90800000000000000
+      internalID: -7332607479334459243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_9
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 69
+        width: 302
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0dbf8fa904cfbe0800000000000000
+      internalID: -1442206746319007579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_10
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f175becb5a54707e0800000000000000
+      internalID: -1799392947969763553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_11
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ee6b56ff90eeee0800000000000000
+      internalID: -1230034655697768950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_12
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 67
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fa1bf0228dad8a0800000000000000
+      internalID: -6279469089610944676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Layer_09_RisingEmbers_13
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 69
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04c3dee828318dc0800000000000000
+      internalID: -3638565275481947126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Layer_09_RisingEmbers_0: -5291902190819578891
+      Layer_09_RisingEmbers_1: -8112432186626523172
+      Layer_09_RisingEmbers_10: -1799392947969763553
+      Layer_09_RisingEmbers_11: -1230034655697768950
+      Layer_09_RisingEmbers_12: -6279469089610944676
+      Layer_09_RisingEmbers_13: -3638565275481947126
+      Layer_09_RisingEmbers_2: 5601072363550566241
+      Layer_09_RisingEmbers_3: 7487274994918098127
+      Layer_09_RisingEmbers_4: -914918129425181439
+      Layer_09_RisingEmbers_5: 4213562950183388509
+      Layer_09_RisingEmbers_6: -1378689303870467928
+      Layer_09_RisingEmbers_7: -5929270009481601289
+      Layer_09_RisingEmbers_8: -7332607479334459243
+      Layer_09_RisingEmbers_9: -1442206746319007579
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

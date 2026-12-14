@@ -1,0 +1,45 @@
+{
+  "setId": "ThunderSkyStrike",
+  "size": [224, 240],
+  "origin": [112, 206],
+  "duration": 1.05,
+  "fps": 24,
+  "pixelsPerUnit": 48,
+  "pivot": [0.5, 0.16],
+  "sortingOrder": 28,
+  "elements": ["Fire", "Water", "Earth", "Lightning", "Nature", "Neutral"],
+  "layers": [
+    {
+      "effect": "lightning/lightning-strike",
+      "startTime": 0.0,
+      "timeScale": 2.3,
+      "offset": [0, 0],
+      "seed": 19,
+      "light": 1.0,
+      "palettes": {
+        "Fire": "fire",
+        "Water": "water",
+        "Earth": "earth",
+        "Lightning": "arcane",
+        "Nature": "leaf",
+        "Neutral": "electric"
+      }
+    },
+    {
+      "effect": "lightning/zap-hit",
+      "startTime": 0.28,
+      "timeScale": 1.35,
+      "offset": [0, -6],
+      "seed": 43,
+      "light": 0.9,
+      "palettes": {
+        "Fire": "ember",
+        "Water": "ice",
+        "Earth": "lava",
+        "Lightning": "volt",
+        "Nature": "heal",
+        "Neutral": "holy"
+      }
+    }
+  ]
+}

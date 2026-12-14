@@ -1,0 +1,51 @@
+{
+  "assetName": "Eq_BossGolemFist",
+  "equipmentId": "eq_boss_golem_fist",
+  "equipmentName": "Thiết Quyền Nham Thạch",
+  "category": "Melee",
+  "rarity": "Legendary",
+  "weight": 2,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Fire",
+  "elements": [
+    "Fire"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/iron_helmet.png",
+  "description": "[Độc quyền Boss Magma Golem] Đấm dung nham vào Hero (1 hit, 115% PAtk) + gây Thiêu Đốt (5 hit/1s, 5% dmg gốc/hit, cộng dồn độc lập).",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossGolemFist",
+    "skillId": "eq_boss_golem_fist_skill",
+    "skillName": "Thiết Quyền Nham Thạch",
+    "element": "Fire",
+    "castDuration": 0.6,
+    "cooldownDuration": 5,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_FrontmostEnemy",
+    "deliveryAsset": "Delivery_MeleeDash",
+    "visualAudioAsset": "VAB_BossGolemFist",
+    "impacts": [
+      {
+        "assetName": "Imp_BossGolemFist_Dmg",
+        "kind": "Damage",
+        "multiplier": 1.15,
+        "damageType": "Physical",
+        "element": "Fire"
+      },
+      {
+        "assetName": "Imp_BossGolemFist_Burn",
+        "kind": "IndependentDot",
+        "stateAsset": "Burn",
+        "duration": 0,
+        "magnitude": 0
+      }
+    ]
+  }
+}

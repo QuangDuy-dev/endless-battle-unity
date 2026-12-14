@@ -1,6 +1,10 @@
 using UnityEngine;
 using EndlessBattle.Combat.Entities;
+using EndlessBattle.Combat.Queue;
+using EndlessBattle.Core;
 using EndlessBattle.Core.Enums;
+using EndlessBattle.Data.ScriptableObjects.Skills.Impacts;
+using EndlessBattle.Data.ScriptableObjects.Skills.TargetFilters;
 
 namespace EndlessBattle.Visuals
 {
@@ -9,14 +13,15 @@ namespace EndlessBattle.Visuals
         Idle,
         Walk,
         Attack,
+        AttackDefense,
         Hurt,
         Death
     }
 
     /// <summary>
-    /// Static Idle character visual controller with procedural sine bobbing,
-    /// flying undulation for High/SuperHigh units, and Zero-GC MaterialPropertyBlock
-    /// solid-white death flash. Never plays walk/attack swing clips.
+    /// Character sprite-sheet animation controller supporting Idle, Walk, Attack, AttackDefense,
+    /// Hurt, and Death clips with procedural breathing/flying motion (damped during Attack/AttackDefense/Death)
+    /// and Zero-GC MaterialPropertyBlock solid-white hurt/death flash.
     /// </summary>
     public class SpriteSheetAnimator : MonoBehaviour
     {
@@ -26,14 +31,16 @@ namespace EndlessBattle.Visuals
         [SerializeField] private SpriteRenderer targetRenderer;
         [SerializeField] private bool flipX = false;
 
-        [Header("Static Idle Sprite")]
+        [Header("Animation Clips")]
         [SerializeField] private Sprite[] idleFrames;
         [SerializeField] private Sprite[] walkFrames;
         [SerializeField] private Sprite[] attackFrames;
+        [SerializeField] private Sprite[] attackDefenseFrames;
         [SerializeField] private Sprite[] hurtFrames;
         [SerializeField] private Sprite[] deathFrames;
 
         [Header("Procedural Motion & Playback")]
+        [SerializeField] private GameFeelConfigSO feelConfig;
         [SerializeField] private float bobFrequency = 10f;
         [SerializeField] private float bobAmplitude = 0.04f;
         [SerializeField] private float flyFrequency = 3.2f;
@@ -53,24 +60,39 @@ namespace EndlessBattle.Visuals
         private float motionTimer;
         private float animTimer;
         private int frameIndex;
+        private float activeAttackFpsOverride = -1f;
         private float flashTimer;
         private float flashDuration;
         private float hurtFlashTimer;
+        private float lastWhiteFlash = -1f;
+        private float lastKnownHealth = -1f;
         private float hitStopTimer;
         private float knockbackTimer;
         private float knockbackDuration;
         private float knockbackOffsetX;
         private float squashTimer;
+        private Vector3 lastAppliedPosOffset;
+        private Vector3 lastAppliedScaleMult = Vector3.one;
+        private float lastAppliedRotZ;
+        private float phaseOffset;
 
         public CharacterAnimState CurrentState => currentState;
         public SpriteRenderer TargetRenderer => targetRenderer;
         public bool IsMoving => isMoving;
+
+        private float HurtFlashDuration => feelConfig != null ? feelConfig.HurtFlashDuration : 0.08f;
+        private float HurtFlashIntensity => feelConfig != null ? feelConfig.HurtFlashIntensity : 0.75f;
+        private float AttackFpsMin => feelConfig != null ? feelConfig.AttackFpsMin : 8f;
+        private float AttackFpsMax => feelConfig != null ? feelConfig.AttackFpsMax : 16f;
+        private float AttackBreathDamp => feelConfig != null ? feelConfig.AttackBreathDamp : 0.15f;
+        private float DeathFlashDuration => feelConfig != null ? feelConfig.DeathFlashDuration : 1.1f;
 
         private void Awake()
         {
             if (targetRenderer == null)
             {
                 targetRenderer = GetComponent<SpriteRenderer>();
+                if (targetRenderer == null) targetRenderer = GetComponentInChildren<SpriteRenderer>();
             }
             if (targetRenderer != null)
             {
@@ -78,9 +100,20 @@ namespace EndlessBattle.Visuals
             }
 
             propBlock = new MaterialPropertyBlock();
+            phaseOffset = Random.Range(0f, Mathf.PI * 2f);
             boundEntity = GetComponent<CombatEntity>();
             BindCombatEvents();
+            SetWhiteFlash(0f);
             ApplyStaticIdleSprite();
+        }
+
+        private void OnDisable()
+        {
+            hurtFlashTimer = 0f;
+            if (!isDead)
+            {
+                SetWhiteFlash(0f);
+            }
         }
 
         private void OnDestroy()
@@ -94,10 +127,17 @@ namespace EndlessBattle.Visuals
 
             if (boundEntity.Health != null)
             {
+                lastKnownHealth = boundEntity.Health.CurrentHP;
                 boundEntity.Health.OnHealthChanged -= HandleHealthChanged;
                 boundEntity.Health.OnHealthChanged += HandleHealthChanged;
                 boundEntity.Health.OnDied -= HandleDied;
                 boundEntity.Health.OnDied += HandleDied;
+            }
+
+            if (boundEntity.SkillQueue != null)
+            {
+                boundEntity.SkillQueue.OnCastStarted -= HandleCastStarted;
+                boundEntity.SkillQueue.OnCastStarted += HandleCastStarted;
             }
         }
 
@@ -109,6 +149,11 @@ namespace EndlessBattle.Visuals
             {
                 boundEntity.Health.OnHealthChanged -= HandleHealthChanged;
                 boundEntity.Health.OnDied -= HandleDied;
+            }
+
+            if (boundEntity.SkillQueue != null)
+            {
+                boundEntity.SkillQueue.OnCastStarted -= HandleCastStarted;
             }
         }
 
@@ -122,10 +167,27 @@ namespace EndlessBattle.Visuals
             ApplyStaticIdleSprite();
         }
 
+        public void SetAttackDefenseClip(Sprite[] frames)
+        {
+            attackDefenseFrames = frames;
+        }
+
+        public void RebindCombatEntity(CombatEntity entity)
+        {
+            if (boundEntity == entity)
+            {
+                BindCombatEvents();
+                return;
+            }
+            UnbindCombatEvents();
+            boundEntity = entity;
+            BindCombatEvents();
+        }
+
         public void SetFlipX(bool flip)
         {
             flipX = flip;
-            if (targetRenderer != null)
+            if (EnsureTargetRenderer() != null)
             {
                 targetRenderer.flipX = flip;
             }
@@ -152,20 +214,52 @@ namespace EndlessBattle.Visuals
         public void Play(CharacterAnimState state, bool restart = false)
         {
             if (isDead && state != CharacterAnimState.Death) return;
-            // Core game design: characters ONLY animate Idle, Walk, and Death (never body Attack swing clips;
-            // attacks are expressed via floating WeaponCastShowcase above the head + skill VFX).
-            if (state == CharacterAnimState.Attack) return;
+            if (state == CharacterAnimState.AttackDefense && (attackDefenseFrames == null || attackDefenseFrames.Length == 0))
+            {
+                state = CharacterAnimState.Attack;
+            }
             if (restart || currentState != state)
             {
                 currentState = state;
                 animTimer = 0f;
                 frameIndex = 0;
+                if (state != CharacterAnimState.Attack && state != CharacterAnimState.AttackDefense)
+                {
+                    activeAttackFpsOverride = -1f;
+                }
             }
             if (state == CharacterAnimState.Death)
             {
-                PlayDeathFlash(1.1f);
+                PlayDeathFlash(DeathFlashDuration);
             }
             ApplyCurrentFrame();
+        }
+
+        public void PlayAttack(bool useDefenseClip = false, float desiredDuration = -1f)
+        {
+            if (isDead) return;
+            bool canUseDefense = useDefenseClip && attackDefenseFrames != null && attackDefenseFrames.Length > 0;
+            CharacterAnimState targetState = canUseDefense ? CharacterAnimState.AttackDefense : CharacterAnimState.Attack;
+            Sprite[] frames = canUseDefense ? attackDefenseFrames : attackFrames;
+
+            if (desiredDuration > 0f && frames != null && frames.Length > 0)
+            {
+                activeAttackFpsOverride = Mathf.Clamp(frames.Length / desiredDuration, AttackFpsMin, AttackFpsMax);
+            }
+            else
+            {
+                activeAttackFpsOverride = -1f;
+            }
+
+            currentState = targetState;
+            animTimer = 0f;
+            frameIndex = 0;
+            ApplyCurrentFrame();
+        }
+
+        public void StepAnimation(float dt)
+        {
+            AdvanceSpriteAnimation(dt);
         }
 
         public void TriggerHitStop(float seconds)
@@ -181,19 +275,20 @@ namespace EndlessBattle.Visuals
             squashTimer = 0.12f;
             if (!isDead)
             {
-                hurtFlashTimer = 0.11f;
+                hurtFlashTimer = HurtFlashDuration;
                 Play(CharacterAnimState.Hurt, true);
             }
         }
 
-        public void PlayDeathFlash(float duration = 1.1f)
+        public void PlayDeathFlash(float duration = -1f)
         {
             isDead = true;
             isMoving = false;
             currentState = CharacterAnimState.Death;
             animTimer = 0f;
             frameIndex = 0;
-            flashDuration = Mathf.Max(0.1f, duration);
+            float resolvedDuration = duration > 0f ? duration : DeathFlashDuration;
+            flashDuration = Mathf.Max(0.1f, resolvedDuration);
             flashTimer = flashDuration;
             SetWhiteFlash(1f);
             ApplyCurrentFrame();
@@ -210,6 +305,7 @@ namespace EndlessBattle.Visuals
             animTimer = 0f;
             frameIndex = 0;
             currentState = CharacterAnimState.Idle;
+            lastKnownHealth = (boundEntity != null && boundEntity.Health != null) ? boundEntity.Health.CurrentHP : -1f;
             SetWhiteFlash(0f);
             ApplyCurrentFrame();
             ResetRendererOffset();
@@ -233,7 +329,7 @@ namespace EndlessBattle.Visuals
                 return;
             }
 
-            // 1. Solid-white death / hurt flash
+            // 1. Solid-white death / hurt flash (tick hurt flash on unscaledDeltaTime so pauses/hit-stop never stick white)
             if (isDead && flashTimer > 0f)
             {
                 flashTimer -= dt;
@@ -241,8 +337,12 @@ namespace EndlessBattle.Visuals
             }
             else if (!isDead && hurtFlashTimer > 0f)
             {
-                hurtFlashTimer -= dt;
-                SetWhiteFlash(hurtFlashTimer > 0f ? 0.75f : 0f);
+                hurtFlashTimer -= Time.unscaledDeltaTime;
+                SetWhiteFlash(hurtFlashTimer > 0f ? HurtFlashIntensity : 0f);
+            }
+            else if (!isDead && lastWhiteFlash > 0f)
+            {
+                SetWhiteFlash(0f);
             }
 
             // 2. Advance real sprite-sheet animation clip
@@ -266,39 +366,83 @@ namespace EndlessBattle.Visuals
             }
 
             float yOffset = 0f;
-            if (!isDead && (isMoving || isFlying))
+            float breathScaleX = 1f;
+            float breathScaleY = 1f;
+            float swayRotZ = 0f;
+            if (!isDead)
             {
                 motionTimer += dt;
-                if (isMoving) yOffset += Mathf.Abs(Mathf.Sin(motionTimer * bobFrequency)) * bobAmplitude;
-                if (isFlying) yOffset += Mathf.Sin(motionTimer * flyFrequency) * flyAmplitude;
+                float t = motionTimer + phaseOffset;
+                bool isAttacking = currentState == CharacterAnimState.Attack || currentState == CharacterAnimState.AttackDefense;
+                float motionDamp = isAttacking ? AttackBreathDamp : 1f;
+                // Procedural breathing squash & stretch + subtle sway (damped during Attack/AttackDefense so clips read cleanly)
+                float breath = Mathf.Sin(t * 3.4f) * motionDamp;
+                breathScaleX = 1f + 0.055f * breath;
+                breathScaleY = 1f - 0.065f * breath;
+                swayRotZ = Mathf.Sin(t * 2.2f) * (isFlying ? 3.2f : 2.0f) * motionDamp;
+                if (isFlying)
+                {
+                    yOffset += Mathf.Sin(t * Mathf.Max(2.8f, flyFrequency)) * Mathf.Max(0.22f, flyAmplitude) * (isAttacking ? 0.35f : 1f);
+                }
+                else
+                {
+                    yOffset += Mathf.Abs(Mathf.Sin(t * 3.4f)) * 0.04f * motionDamp;
+                }
             }
 
-            if (targetRenderer != null && targetRenderer.transform != transform)
+            if (targetRenderer == null)
             {
-                Vector3 lp = targetRenderer.transform.localPosition;
-                lp.x = xOffset;
-                lp.y = yOffset;
-                targetRenderer.transform.localPosition = lp;
+                targetRenderer = GetComponent<SpriteRenderer>();
+                if (targetRenderer == null) targetRenderer = GetComponentInChildren<SpriteRenderer>();
+            }
 
+            if (targetRenderer != null)
+            {
+                Transform visualTf = targetRenderer.transform;
+                // Remove previous frame's procedural offset so external movement (walk-in, slot snap) is never fought
+                Vector3 basePos = visualTf.localPosition - lastAppliedPosOffset;
+                Vector3 newOffset = new Vector3(xOffset, yOffset, 0f);
+                visualTf.localPosition = basePos + newOffset;
+                lastAppliedPosOffset = newOffset;
+
+                Vector3 baseScale = new Vector3(
+                    lastAppliedScaleMult.x != 0f ? visualTf.localScale.x / lastAppliedScaleMult.x : visualTf.localScale.x,
+                    lastAppliedScaleMult.y != 0f ? visualTf.localScale.y / lastAppliedScaleMult.y : visualTf.localScale.y,
+                    visualTf.localScale.z);
+
+                Vector3 newScaleMult = new Vector3(breathScaleX, breathScaleY, 1f);
                 if (squashTimer > 0f)
                 {
                     squashTimer -= dt;
                     float s = Mathf.Clamp01(squashTimer / 0.12f);
-                    targetRenderer.transform.localScale = new Vector3(1f + 0.14f * s, 1f - 0.12f * s, 1f);
+                    newScaleMult = new Vector3(1f + 0.14f * s, 1f - 0.12f * s, 1f);
                 }
-                else if (targetRenderer.transform.localScale != Vector3.one)
-                {
-                    targetRenderer.transform.localScale = Vector3.one;
-                }
+                visualTf.localScale = new Vector3(baseScale.x * newScaleMult.x, baseScale.y * newScaleMult.y, baseScale.z);
+                lastAppliedScaleMult = newScaleMult;
+
+                Vector3 eul = visualTf.localEulerAngles;
+                eul.z = (eul.z - lastAppliedRotZ) + swayRotZ;
+                visualTf.localEulerAngles = eul;
+                lastAppliedRotZ = swayRotZ;
             }
+        }
+
+        private SpriteRenderer EnsureTargetRenderer()
+        {
+            if (targetRenderer == null)
+            {
+                targetRenderer = GetComponent<SpriteRenderer>();
+                if (targetRenderer == null) targetRenderer = GetComponentInChildren<SpriteRenderer>();
+            }
+            return targetRenderer;
         }
 
         private void AdvanceSpriteAnimation(float dt)
         {
-            if (targetRenderer == null) return;
+            if (EnsureTargetRenderer() == null) return;
 
             CharacterAnimState activeState = currentState;
-            if (!isDead && activeState == CharacterAnimState.Idle && isMoving)
+            if (!isDead && currentState == CharacterAnimState.Idle && isMoving)
             {
                 activeState = CharacterAnimState.Walk;
             }
@@ -329,6 +473,7 @@ namespace EndlessBattle.Visuals
                     else
                     {
                         currentState = isMoving ? CharacterAnimState.Walk : CharacterAnimState.Idle;
+                        activeAttackFpsOverride = -1f;
                         frameIndex = 0;
                     }
                 }
@@ -345,8 +490,13 @@ namespace EndlessBattle.Visuals
                     fps = walkFps; loop = true;
                     return (walkFrames != null && walkFrames.Length > 0) ? walkFrames : idleFrames;
                 case CharacterAnimState.Attack:
-                    fps = attackFps; loop = false;
+                    fps = activeAttackFpsOverride > 0f ? activeAttackFpsOverride : attackFps; loop = false;
                     return (attackFrames != null && attackFrames.Length > 0) ? attackFrames : idleFrames;
+                case CharacterAnimState.AttackDefense:
+                    fps = activeAttackFpsOverride > 0f ? activeAttackFpsOverride : attackFps; loop = false;
+                    return (attackDefenseFrames != null && attackDefenseFrames.Length > 0)
+                        ? attackDefenseFrames
+                        : ((attackFrames != null && attackFrames.Length > 0) ? attackFrames : idleFrames);
                 case CharacterAnimState.Hurt:
                     fps = hurtFps; loop = false;
                     return (hurtFrames != null && hurtFrames.Length > 0) ? hurtFrames : idleFrames;
@@ -361,7 +511,7 @@ namespace EndlessBattle.Visuals
 
         private void ApplyCurrentFrame()
         {
-            if (targetRenderer == null) return;
+            if (EnsureTargetRenderer() == null) return;
             CharacterAnimState activeState = (!isDead && currentState == CharacterAnimState.Idle && isMoving)
                 ? CharacterAnimState.Walk
                 : currentState;
@@ -385,16 +535,19 @@ namespace EndlessBattle.Visuals
 
         private void SetWhiteFlash(float amount)
         {
-            if (targetRenderer == null) return;
+            if (EnsureTargetRenderer() == null) return;
+            float clamped = Mathf.Clamp01(amount);
+            if (Mathf.Abs(clamped - lastWhiteFlash) <= 0.0001f) return;
             if (propBlock == null) propBlock = new MaterialPropertyBlock();
             targetRenderer.GetPropertyBlock(propBlock);
-            propBlock.SetFloat(WhiteFlashPropId, Mathf.Clamp01(amount));
+            propBlock.SetFloat(WhiteFlashPropId, clamped);
             targetRenderer.SetPropertyBlock(propBlock);
+            lastWhiteFlash = clamped;
         }
 
         private void ApplyStaticIdleSprite()
         {
-            if (targetRenderer == null) return;
+            if (EnsureTargetRenderer() == null) return;
             if (idleFrames != null && idleFrames.Length > 0 && idleFrames[0] != null)
             {
                 targetRenderer.sprite = idleFrames[0];
@@ -403,15 +556,61 @@ namespace EndlessBattle.Visuals
 
         private void HandleHealthChanged(float current, float max)
         {
-            if (!isDead && current > 0f && current < max)
+            bool tookDamage = lastKnownHealth >= 0f && current < lastKnownHealth - 0.01f;
+            lastKnownHealth = current;
+            if (!isDead && current > 0f && tookDamage)
             {
-                hurtFlashTimer = 0.08f;
+                hurtFlashTimer = HurtFlashDuration;
             }
         }
 
         private void HandleDied(HealthComponent hp)
         {
-            PlayDeathFlash(1.1f);
+            PlayDeathFlash(DeathFlashDuration);
+        }
+
+        private void HandleCastStarted(SkillInstance skill)
+        {
+            if (isDead || skill == null || skill.Definition == null) return;
+            bool isDefense = IsDefenseSkill(skill);
+            bool hasDefenseClip = attackDefenseFrames != null && attackDefenseFrames.Length > 0;
+            PlayAttack(isDefense && hasDefenseClip, skill.Definition.CastDuration);
+        }
+
+        private static bool IsDefenseSkill(SkillInstance skill)
+        {
+            var def = skill != null ? skill.Definition : null;
+            if (def == null) return false;
+
+            if (def.TargetFilter is SelfFilterSO) return true;
+
+            if (def.ImpactActions != null)
+            {
+                for (int i = 0; i < def.ImpactActions.Count; i++)
+                {
+                    var impact = def.ImpactActions[i];
+                    if (impact is ShieldImpactSO) return true;
+                    if (impact is ApplyStateImpactSO stateImpact &&
+                        stateImpact.StateEffect != null &&
+                        !stateImpact.StateEffect.IsDebuff)
+                    {
+                        return true;
+                    }
+                }
+            }
+
+            if (def.VisualAudio != null && !string.IsNullOrEmpty(def.VisualAudio.AnimationTrigger))
+            {
+                string trigger = def.VisualAudio.AnimationTrigger;
+                if (trigger.IndexOf("Defense", System.StringComparison.OrdinalIgnoreCase) >= 0 ||
+                    trigger.IndexOf("Shield", System.StringComparison.OrdinalIgnoreCase) >= 0 ||
+                    trigger.IndexOf("Buff", System.StringComparison.OrdinalIgnoreCase) >= 0)
+                {
+                    return true;
+                }
+            }
+
+            return false;
         }
     }
 }

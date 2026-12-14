@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef27b36816d69e44092521123ac51d04, type: 3}
+  m_Name: Skill_BossDragonAegis
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Skills.SkillDefinitionSO
+  skillId: sk_boss_dragon_aegis
+  skillName: "C\xE1nh B\xE3o H\u1ED9 Th\u1EC3"
+  description: "T\u1EA1o gi\xE1p \u1EA3o 18% MaxHP trong 6s."
+  icon: {fileID: 21300000, guid: 44bcd08a8a5d2474b912ab6dc522cb92, type: 3}
+  category: 3
+  weight: 3
+  castDuration: 0.65
+  cooldownDuration: 14
+  hitCount: 1
+  delayBetweenHits: 0.1
+  reevaluateTargetsPerTick: 0
+  waitIfNoValidTargets: 1
+  targetFilter: {fileID: 11400000, guid: 70b07d30bd04b5e4cb20bc88506cf08d, type: 2}
+  deliveryMethod: {fileID: 11400000, guid: 6f7155ad8ed3895468fe5a04d407d58c, type: 2}
+  impactActions:
+  - {fileID: 11400000, guid: cdd613065f2778149b020ac56f111793, type: 2}
+  visualAudio: {fileID: 11400000, guid: 29a1a8e414038094aa8e9c8bbc7aba16, type: 2}
+  isSummonSkill: 0
+  summonTargetSlot: 2
+  showcaseHoldDuration: 1
+  showcaseScale: 1.9

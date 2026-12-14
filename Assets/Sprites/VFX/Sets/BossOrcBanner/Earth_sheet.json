@@ -1,0 +1,13 @@
+{
+  "setId": "BossOrcBanner",
+  "element": "Earth",
+  "cellWidth": 176,
+  "cellHeight": 176,
+  "frameCount": 23,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivotX": 0.5,
+  "pivotY": 0.28,
+  "sortingOrder": 29,
+  "loop": false
+}

@@ -15,5 +15,6 @@ MonoBehaviour:
   stateEffect: {fileID: 11400000, guid: b780db7f1c038ba44904e494946e0c64, type: 2}
   duration: 1.5
   potency: 1
+  potencyPerItemLevel: 0
   chancePercent: 50
   applyToCaster: 0

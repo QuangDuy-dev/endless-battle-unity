@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50915796a43a3e9459f1030c791a9c27, type: 3}
+  m_Name: Monster_GoblinRaider
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
+  monsterId: mon_goblin_raider
+  monsterName: Goblin Raider
+  sprite: {fileID: -9150489477472823759, guid: c03bbd374aadfac4e89e83744a095ab6, type: 3}
+  visualPrefab: {fileID: 3918324517473722491, guid: 12ac5d54222d5c54e95c5a19bf4e4e13, type: 3}
+  visualScaleMultiplier: 1
+  role: 0
+  coexistPolicy: 0
+  isBoss: 0
+  maxWeightCapacity: 2
+  maxEquipmentSlots: 2
+  enemyCooldownMultiplier: 1
+  equipmentDropChance: 0.06
+  bodySize: 0
+  customFootprint: {x: 0, y: 0}
+  preferredTier: 0
+  baseHP: 85
+  basePAtk: 11
+  baseMAtk: 6
+  basePDef: 4
+  baseMDef: 3
+  elementalType: 3
+  weaknessElementalType: 1
+  skills: []
+  expReward: 25
+  goldReward: 12
+  customBehaviorType: 

@@ -1,0 +1,44 @@
+{
+  "assetName": "Eq_BossLichBolt",
+  "equipmentId": "eq_boss_lich_bolt",
+  "equipmentName": "Hồn Tiễn Tử Khí",
+  "category": "Ranged",
+  "rarity": "Legendary",
+  "weight": 2,
+  "ownerScope": "EnemyOnly",
+  "randomizeElementOnDrop": false,
+  "element": "Nature",
+  "elements": [
+    "Nature"
+  ],
+  "iconPath": "Assets/Sprites/UI/Items/staff15.png",
+  "description": "[Độc quyền Boss Lich Lord] Bắn đạn tử khí vào Hero (1 hit, 120% MAtk).",
+  "bonusStats": {
+    "maxHP": 0,
+    "physicalAttack": 0,
+    "magicAttack": 0,
+    "physicalDefense": 0,
+    "magicDefense": 0
+  },
+  "skill": {
+    "assetName": "Skill_BossLichBolt",
+    "skillId": "eq_boss_lich_bolt_skill",
+    "skillName": "Hồn Tiễn Tử Khí",
+    "element": "Nature",
+    "castDuration": 0.55,
+    "cooldownDuration": 5,
+    "hitCount": 1,
+    "targetFilterAsset": "Filter_FrontmostEnemy",
+    "deliveryAsset": "Delivery_Projectile",
+    "visualAudioAsset": "VAB_BossLichBolt",
+    "impacts": [
+      {
+        "assetName": "Imp_BossLichBolt_Dmg",
+        "kind": "Damage",
+        "multiplier": 1.2,
+        "damageType": "Magic",
+        "element": "Nature"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "setId": "BossOrcFrenzy",
+  "size": [
+    208,
+    160
+  ],
+  "origin": [
+    104,
+    108
+  ],
+  "duration": 1.05,
+  "fps": 22,
+  "pixelsPerUnit": 48,
+  "pivot": [
+    0.5,
+    0.32
+  ],
+  "sortingOrder": 29,
+  "elements": [
+    "Earth"
+  ],
+  "layers": [
+    {
+      "effect": "explosions/big-explosion",
+      "startTime": 0,
+      "offset": [
+        0,
+        -8
+      ],
+      "seed": 403,
+      "light": 1,
+      "palettes": {
+        "Earth": "fire"
+      }
+    },
+    {
+      "effect": "impacts/ground-slam",
+      "startTime": 0.06,
+      "offset": [
+        0,
+        6
+      ],
+      "seed": 404,
+      "light": 0.95,
+      "palettes": {
+        "Earth": "earth"
+      }
+    }
+  ]
+}

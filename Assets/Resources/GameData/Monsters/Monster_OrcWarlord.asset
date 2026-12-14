@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50915796a43a3e9459f1030c791a9c27, type: 3}
+  m_Name: Monster_OrcWarlord
+  m_EditorClassIdentifier: EndlessBattle::EndlessBattle.Data.ScriptableObjects.Monsters.MonsterDataSO
+  monsterId: mon_orc_warlord
+  monsterName: Orc Warlord
+  sprite: {fileID: 6457318276063589823, guid: 9c3e08d559f79a945afefc045923edbd, type: 3}
+  visualPrefab: {fileID: 6708083695196410647, guid: e6aaa914142812343a7dd03ea0afbb10, type: 3}
+  visualScaleMultiplier: 1.3
+  role: 2
+  coexistPolicy: 0
+  isBoss: 1
+  maxWeightCapacity: 20
+  maxEquipmentSlots: 6
+  enemyCooldownMultiplier: 1
+  equipmentDropChance: 0
+  bodySize: 0
+  customFootprint: {x: 0, y: 0}
+  preferredTier: 0
+  baseHP: 1650
+  basePAtk: 48
+  baseMAtk: 20
+  basePDef: 30
+  baseMDef: 20
+  elementalType: 3
+  weaknessElementalType: 5
+  skills:
+  - {fileID: 11400000, guid: 5833b5d6708e34c46bea6efd3188e403, type: 2}
+  - {fileID: 11400000, guid: 6308ae80857aa9847afad6e999750d3e, type: 2}
+  - {fileID: 11400000, guid: 5dc013184639c7f4ca9599193ee1dbac, type: 2}
+  - {fileID: 11400000, guid: c71e9ee3643c50542837769fe78fc92d, type: 2}
+  - {fileID: 11400000, guid: 5f4727d354875f34db707612fdbbe210, type: 2}
+  - {fileID: 11400000, guid: fc35dc45dd1b8554d822e784401a5779, type: 2}
+  expReward: 350
+  goldReward: 180
+  customBehaviorType: 

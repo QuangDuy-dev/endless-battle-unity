@@ -1,0 +1,446 @@
+{
+  "assetName": "Round_11",
+  "roundIndex": 11,
+  "bossAsset": "",
+  "backgroundAsset": "BG_ClockworkTower",
+  "equipmentPoolAssets": [
+    "Eq_Greatsword",
+    "Eq_PiercingSpear",
+    "Eq_RainBow",
+    "Eq_SoulScythe",
+    "Eq_PillarStaff",
+    "Eq_ReflectShield",
+    "Eq_FrostOrb",
+    "Eq_SparkWand",
+    "Eq_PoisonDart",
+    "Eq_VitalityCharm"
+  ],
+  "waves": [
+    {
+      "assetName": "Wave_R11_01",
+      "waveIndex": 1,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 1
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R11_02",
+      "waveIndex": 2,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 1
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R11_03",
+      "waveIndex": 3,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 2
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R11_04",
+      "waveIndex": 4,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R11_05",
+      "waveIndex": 5,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R11_06",
+      "waveIndex": 6,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 6
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R11_07",
+      "waveIndex": 7,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R11_08",
+      "waveIndex": 8,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R11_09",
+      "waveIndex": 9,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assetName": "Wave_R11_10",
+      "waveIndex": 10,
+      "isBossWave": false,
+      "subWaves": [
+        {
+          "index": 1,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 7
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "entries": [
+            {
+              "monsterAsset": "Monster_DarkSpearman",
+              "slotIndex": 0
+            },
+            {
+              "monsterAsset": "Monster_TowerShieldKnight",
+              "slotIndex": 1
+            },
+            {
+              "monsterAsset": "Monster_DeathKnightHorse",
+              "slotIndex": 2
+            },
+            {
+              "monsterAsset": "Monster_DarkCultist",
+              "slotIndex": 8
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
